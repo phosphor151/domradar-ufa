@@ -5,6 +5,8 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -14,7 +16,6 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -24,7 +25,6 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.Chat
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
-import androidx.compose.material3.FilledTonalButton
 import androidx.compose.ui.graphics.Color
 import ru.domradar.ufa.data.Source
 import ru.domradar.ufa.data.hasMax
@@ -93,7 +93,7 @@ fun DomRadarRoot(vm: MainViewModel = viewModel()) {
     }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 private fun ListScreen(
     state: UiState,
@@ -114,8 +114,7 @@ private fun ListScreen(
                     Column {
                         Text("ДомРадар Уфа", fontWeight = FontWeight.SemiBold)
                         Text(
-                            "${state.total} ЖК · скоро сдача: ${state.soonCount} · чат в MAX: ${state.maxCount} · любой чат: ${state.chatCount}" +
-                                (state.updatedAt?.let { " · данные от $it" } ?: ""),
+                            "${state.total} ЖК" + (state.updatedAt?.let { " · обновлено ${prettyDate(it)}" } ?: ""),
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
@@ -138,11 +137,11 @@ private fun ListScreen(
                 shape = RoundedCornerShape(16.dp),
                 modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp),
             )
-            LazyRow(
-                contentPadding = PaddingValues(horizontal = 16.dp),
+            FlowRow(
+                modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp),
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
             ) {
-                items(Filter.entries) { f ->
+                Filter.entries.forEach { f ->
                     FilterChip(selected = state.filter == f, onClick = { onFilter(f) }, label = { Text(f.title) })
                 }
             }
@@ -185,21 +184,18 @@ private fun ComplexCard(c: Complex, onClick: () -> Unit) {
                         Text("MAX", style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold,
                             modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp))
                     }
-                    Spacer(Modifier.size(6.dp))
-                }
-                if (c.chats.any { it.kind != "MAX" }) {
-                    Surface(color = MaterialTheme.colorScheme.primaryContainer, shape = RoundedCornerShape(50)) {
-                        Row(Modifier.padding(horizontal = 10.dp, vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
-                            Icon(Icons.AutoMirrored.Filled.Chat, null, Modifier.size(16.dp))
-                            Spacer(Modifier.size(4.dp))
-                            Text("чат", style = MaterialTheme.typography.labelMedium)
-                        }
-                    }
                 }
             }
         }
     }
 }
+
+/** «2026-12-05» → «5 декабря». */
+private fun prettyDate(iso: String): String = runCatching {
+    val d = java.time.LocalDate.parse(iso.take(10))
+    val months = listOf("января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря")
+    "${d.dayOfMonth} ${months[d.monthValue - 1]}"
+}.getOrDefault(iso)
 
 /** «3 дома, сдано 2 · 558 квартир». */
 private fun housesLine(c: Complex): String? {
@@ -277,40 +273,20 @@ private fun DetailScreen(c: Complex, onBack: () -> Unit) {
                     Text("Открыть чат в MAX", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
                 }
             }
-            if (c.chats.isNotEmpty() && !c.hasMax) {
+            if (c.hasMax) {
                 Text(
-                    "Чата в MAX пока не нашли — ниже чаты в других мессенджерах.",
+                    "Ссылка из каталога novostroykachat.ru.",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
-            }
-
-            if (c.chats.any { it.kind != "MAX" }) {
-                Text(if (c.hasMax) "Другие чаты жильцов" else "Чаты жильцов", style = MaterialTheme.typography.titleSmall)
-                val sorted = c.chats.filter { it.kind != "MAX" }.sortedBy { if (it.kind == "TELEGRAM") 0 else 1 }
-                val sameLabel = sorted.groupingBy { it.kind + it.title }.eachCount()
-                val seen = mutableMapOf<String, Int>()
-                sorted.forEach { ch ->
-                    val key = ch.kind + ch.title
-                    val n = seen.merge(key, 1, Int::plus)!!
-                    val label = "${ch.kindTitle}: ${ch.title}" + if ((sameLabel[key] ?: 0) > 1) " · чат $n" else ""
-                    FilledTonalButton(
-                        onClick = { runCatching { uri.openUri(ch.url) } },
-                        modifier = Modifier.fillMaxWidth(),
-                    ) {
-                        Icon(Icons.AutoMirrored.Filled.Chat, null, Modifier.size(18.dp))
-                        Spacer(Modifier.size(8.dp))
-                        Text(label, Modifier.weight(1f), maxLines = 1)
-                    }
-                }
+            } else {
                 Text(
-                    "Ссылки из каталогов chatnovosela.ru и novostroykachat.ru" +
-                        (if (c.chats.any { it.match == "geo" || it.match == "name~" }) "; часть привязана по адресу — проверьте, что чат именно этого дома." else "."),
-                    style = MaterialTheme.typography.bodySmall,
+                    "Чата в MAX пока нет — появится, приложение пришлёт уведомление.",
+                    style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
-                HorizontalDivider()
             }
+            HorizontalDivider()
 
             Field("Застройщик", c.developer)
             Field("Дома и квартиры", housesLine(c))

@@ -35,7 +35,6 @@ object Notifier {
             diff.added.forEach { add("Новый ЖК: ${it.name}") }
             diff.becameBuilt.forEach { add("Сдан дом: ${it.name}") }
             diff.maxAdded.forEach { add("Чат в MAX: ${it.name}") }
-            diff.chatsAdded.forEach { add("Новый чат жильцов: ${it.name}") }
             diff.completionChanged.forEach { (c, old) ->
                 add("${c.name}: срок ${Quarter.parse(old)?.title ?: old} → ${c.completion?.let { Quarter.parse(it)?.title ?: it } ?: "?"}")
             }

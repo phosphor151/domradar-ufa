@@ -64,7 +64,7 @@ class FeedRepository private constructor(private val context: Context) {
         if (feedUrl.isBlank()) return RefreshResult.NoSource
         return try {
             val text = withContext(Dispatchers.IO) { download(feedUrl) }
-            val fresh = json.decodeFromString(Feed.serializer(), text)
+            val fresh = json.decodeFromString(Feed.serializer(), text).onlyMaxChats()
             mutex.withLock {
                 val old = _feed.value ?: withContext(Dispatchers.IO) { readBest() }
                 withContext(Dispatchers.IO) { cacheFile.writeText(text) }
@@ -77,11 +77,11 @@ class FeedRepository private constructor(private val context: Context) {
     }
 
     private fun readCache(): Feed? = runCatching {
-        if (cacheFile.exists()) json.decodeFromString(Feed.serializer(), cacheFile.readText()) else null
+        if (cacheFile.exists()) json.decodeFromString(Feed.serializer(), cacheFile.readText()).onlyMaxChats() else null
     }.getOrNull()
 
     private fun readSeed(): Feed =
-        context.assets.open("seed_feed.json").bufferedReader().use { json.decodeFromString(Feed.serializer(), it.readText()) }
+        context.assets.open("seed_feed.json").bufferedReader().use { json.decodeFromString(Feed.serializer(), it.readText()) }.onlyMaxChats()
 
     private fun download(url: String): String {
         val conn = URL(url).openConnection() as HttpURLConnection
@@ -116,8 +116,7 @@ class FeedRepository private constructor(private val context: Context) {
                 return c.chats.filter { it.url !in known }
             }
             val maxAdded = new.complexes.filter { c -> newChats(c).any { it.kind == "MAX" } }
-            val chatsAdded = new.complexes.filter { c -> c !in maxAdded && newChats(c).isNotEmpty() }
-            return FeedDiff(added, becameBuilt, completionChanged, chatsAdded, maxAdded)
+            return FeedDiff(added, becameBuilt, completionChanged, maxAdded = maxAdded)
         }
 
         @Volatile private var instance: FeedRepository? = null

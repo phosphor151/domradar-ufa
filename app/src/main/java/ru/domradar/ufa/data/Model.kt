@@ -124,6 +124,9 @@ val Complex.quarter: Quarter? get() = Quarter.parse(completion)
 val Complex.maxChats: List<Chat> get() = chats.filter { it.kind == "MAX" }
 val Complex.hasMax: Boolean get() = chats.any { it.kind == "MAX" }
 
+/** В приложении показываем только чаты в MAX — остальные (Telegram и т.п.) отбрасываем. */
+fun Feed.onlyMaxChats(): Feed = copy(complexes = complexes.map { it.copy(chats = it.maxChats) })
+
 /** Сдаётся «скоро»: не сдан полностью и срок — текущий или один из двух следующих кварталов. */
 fun Complex.isSoon(today: LocalDate = LocalDate.now()): Boolean {
     if (status == Status.BUILT) return false

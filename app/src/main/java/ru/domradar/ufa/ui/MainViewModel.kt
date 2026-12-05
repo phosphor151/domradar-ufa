@@ -21,15 +21,12 @@ import ru.domradar.ufa.data.quarter
 import ru.domradar.ufa.sync.Notifier
 
 enum class Filter(val title: String) {
-    ALL("Все"), WITH_MAX("Чат в MAX"), SOON("Скоро сдача"), WITH_CHAT("Любой чат"), BUILT("Сданы"), BUILDING("Строятся")
+    ALL("Все"), BUILDING("Строится"), SOON("Скоро сдача"), PARTLY_BUILT("Сдан частично"), WITH_MAX("Чат в MAX")
 }
 
 data class UiState(
     val items: List<Complex> = emptyList(),
     val total: Int = 0,
-    val soonCount: Int = 0,
-    val chatCount: Int = 0,
-    val maxCount: Int = 0,
     val updatedAt: String? = null,
     val filter: Filter = Filter.ALL,
     val query: String = "",
@@ -47,11 +44,10 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             .filter { cx ->
                 when (c.filter) {
                     Filter.ALL -> true
+                    Filter.BUILDING -> cx.status == Status.BUILDING
                     Filter.SOON -> cx.isSoon()
-                    Filter.WITH_CHAT -> cx.chats.isNotEmpty()
+                    Filter.PARTLY_BUILT -> cx.status == Status.PARTLY_BUILT
                     Filter.WITH_MAX -> cx.hasMax
-                    Filter.BUILT -> cx.status == Status.BUILT || cx.status == Status.PARTLY_BUILT
-                    Filter.BUILDING -> cx.status == Status.BUILDING || cx.status == Status.PARTLY_BUILT
                 }
             }
             .filter { cx ->
@@ -59,7 +55,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                     .any { it.contains(c.query.trim(), ignoreCase = true) }
             }
             .sortedWith(compareBy<Complex, Quarter?>(nullsLast()) { it.quarter }.thenBy { it.name })
-        c.copy(items = filtered, total = all.size, soonCount = all.count { it.isSoon() }, chatCount = all.count { it.chats.isNotEmpty() }, maxCount = all.count { it.hasMax }, updatedAt = feed?.updatedAt)
+        c.copy(items = filtered, total = all.size, updatedAt = feed?.updatedAt)
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), UiState())
 
     init {
@@ -79,7 +75,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             val msg = when (val r = repo.refresh()) {
                 is RefreshResult.Updated -> {
                     Notifier.notifyDiff(getApplication(), r.diff)
-                    if (r.diff.isEmpty) "Список актуален" else "Обновлено: +${r.diff.added.size} новых"
+                    if (r.diff.isEmpty) (if (silent) null else "Список актуален") else "Обновлено: +${r.diff.added.size} новых"
                 }
                 RefreshResult.NoSource -> if (silent) null else "Онлайн-источник ещё не подключён — показаны встроенные данные"
                 is RefreshResult.Failed -> "Не удалось обновить: ${r.message}"

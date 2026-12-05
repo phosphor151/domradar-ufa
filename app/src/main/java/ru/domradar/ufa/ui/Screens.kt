@@ -65,7 +65,11 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import ru.domradar.ufa.data.Complex
 import ru.domradar.ufa.data.Status
 import ru.domradar.ufa.data.isOverdue
-import ru.domradar.ufa.data.isSoon
+import ru.domradar.ufa.data.builtDate
+import ru.domradar.ufa.data.dayTitle
+import ru.domradar.ufa.data.dueMonth
+import ru.domradar.ufa.data.isJustBuilt
+import ru.domradar.ufa.data.monthTitle
 import ru.domradar.ufa.data.quarter
 import ru.domradar.ufa.data.Quarter
 
@@ -156,7 +160,17 @@ private fun ListScreen(
                     modifier = Modifier.fillMaxSize(),
                 ) {
                     if (state.items.isEmpty()) {
-                        item { Text("Ничего не найдено", color = MaterialTheme.colorScheme.onSurfaceVariant) }
+                        item {
+                            Text(
+                                when {
+                                    state.query.isNotBlank() -> "Ничего не найдено"
+                                    state.filter == Filter.JUST_BUILT -> "За последний месяц домов не сдавали. Как только сдадут — придёт уведомление."
+                                    state.filter == Filter.WITH_MAX -> "У этих ЖК чата в MAX пока нет. Появится — придёт уведомление."
+                                    else -> "Сейчас нет ЖК, которые сдаются в ближайшие 2 месяца."
+                                },
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                        }
                     }
                     items(state.items, key = { it.id }) { ComplexCard(it, onClick = { onOpen(it) }) }
                 }
@@ -225,11 +239,13 @@ private fun plural(n: Int, one: String, few: String, many: String): String {
 
 @Composable
 private fun CompletionLine(c: Complex) {
-    val q = c.quarter ?: return
+    val built = c.builtDate
+    val due = c.dueMonth
     val (label, color) = when {
-        c.isSoon() -> "Скоро сдача · ${q.title}" to MaterialTheme.colorScheme.tertiary
-        c.isOverdue() -> "Срок ${q.title} прошёл — статус уточняется" to MaterialTheme.colorScheme.error
-        else -> "Срок сдачи: ${q.title}" to MaterialTheme.colorScheme.onSurfaceVariant
+        c.isJustBuilt() && built != null -> "Сдан дом · ${dayTitle(built)}" to MaterialTheme.colorScheme.primary
+        due == null -> return
+        c.isOverdue() -> "Срок был: ${monthTitle(due)} — вот-вот сдадут" to MaterialTheme.colorScheme.error
+        else -> "Срок сдачи — ${monthTitle(due)}" to MaterialTheme.colorScheme.tertiary
     }
     Text(label, style = MaterialTheme.typography.labelLarge, color = color)
 }
@@ -290,6 +306,8 @@ private fun DetailScreen(c: Complex, onBack: () -> Unit) {
 
             Field("Застройщик", c.developer)
             Field("Дома и квартиры", housesLine(c))
+            c.builtDate?.takeIf { c.isJustBuilt() }?.let { Field("Дом сдан", dayTitle(it)) }
+            if (c.status != Status.BUILT) c.dueMonth?.let { Field("Ближайшая сдача дома", monthTitle(it)) }
             Field("Срок сдачи последнего дома", c.quarter?.title ?: c.completion)
             Field("Район", listOfNotNull(c.district, c.microdistrict).joinToString(", ").ifBlank { null })
             Field("Адрес / ближайшая улица", c.address)

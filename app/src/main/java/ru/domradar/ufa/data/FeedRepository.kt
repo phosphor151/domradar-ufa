@@ -23,9 +23,11 @@ data class FeedDiff(
     val chatsAdded: List<Complex> = emptyList(),
     /** ЖК, у которых появился чат в MAX. */
     val maxAdded: List<Complex> = emptyList(),
+    /** ЖК, которые только что попали в список «скоро сдача». */
+    val entered: List<Complex> = emptyList(),
 ) {
     val isEmpty get() = added.isEmpty() && becameBuilt.isEmpty() && completionChanged.isEmpty() &&
-        chatsAdded.isEmpty() && maxAdded.isEmpty()
+        chatsAdded.isEmpty() && maxAdded.isEmpty() && entered.isEmpty()
 }
 
 sealed interface RefreshResult {
@@ -116,7 +118,10 @@ class FeedRepository private constructor(private val context: Context) {
                 return c.chats.filter { it.url !in known }
             }
             val maxAdded = new.complexes.filter { c -> newChats(c).any { it.kind == "MAX" } }
-            return FeedDiff(added, becameBuilt, completionChanged, maxAdded = maxAdded)
+            val today = java.time.LocalDate.now()
+            val wasRelevant = old.complexes.filter { it.isRelevant(today) }.map { it.id }.toSet()
+            val entered = new.complexes.filter { it.isRelevant(today) && it.id !in wasRelevant && it !in becameBuilt }
+            return FeedDiff(added, becameBuilt, completionChanged, maxAdded = maxAdded, entered = entered)
         }
 
         @Volatile private var instance: FeedRepository? = null

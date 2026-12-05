@@ -15,6 +15,9 @@ import ru.domradar.ufa.MainActivity
 import ru.domradar.ufa.R
 import ru.domradar.ufa.data.FeedDiff
 import ru.domradar.ufa.data.Quarter
+import ru.domradar.ufa.data.dueMonth
+import ru.domradar.ufa.data.isRelevant
+import ru.domradar.ufa.data.monthTitle
 
 object Notifier {
     private const val CHANNEL_ID = "updates"
@@ -31,14 +34,16 @@ object Notifier {
             ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
         ) return
 
+        // Уведомляем только про ЖК из нашего списка: сдали дом сейчас или сдадут в ближайшие 2 месяца.
         val lines = buildList {
-            diff.added.forEach { add("Новый ЖК: ${it.name}") }
             diff.becameBuilt.forEach { add("Сдан дом: ${it.name}") }
-            diff.maxAdded.forEach { add("Чат в MAX: ${it.name}") }
-            diff.completionChanged.forEach { (c, old) ->
+            diff.entered.forEach { c -> add("Скоро сдача: ${c.name}" + (c.dueMonth?.let { " — ${monthTitle(it)}" } ?: "")) }
+            diff.maxAdded.filter { it.isRelevant() }.forEach { add("Чат в MAX: ${it.name}") }
+            diff.completionChanged.filter { (c, _) -> c.isRelevant() }.forEach { (c, old) ->
                 add("${c.name}: срок ${Quarter.parse(old)?.title ?: old} → ${c.completion?.let { Quarter.parse(it)?.title ?: it } ?: "?"}")
             }
         }
+        if (lines.isEmpty()) return
         val intent = PendingIntent.getActivity(
             context, 0,
             Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP),

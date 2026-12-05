@@ -3,6 +3,7 @@ package ru.domradar.ufa.data
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import java.time.LocalDate
+import java.time.YearMonth
 
 /** Весь список ЖК, который приложение скачивает из интернета (или берёт встроенный). */
 @Serializable
@@ -36,6 +37,12 @@ data class Complex(
     /** Сколько всего домов в ЖК и сколько из них уже сдано. */
     val housesTotal: Int? = null,
     val housesBuilt: Int? = null,
+    /** Год ввода последнего сданного дома (если источник его пишет). */
+    val builtYear: Int? = null,
+    /** Ближайший срок сдачи дома, «2026-12». */
+    val nextDue: String? = null,
+    /** Когда сборщик заметил, что в ЖК сдали дом, «2026-12-06». */
+    val builtAt: String? = null,
     /** Всего квартир в ЖК. */
     val apartments: Int? = null,
     val priceFromRub: Long? = null,
@@ -127,19 +134,48 @@ val Complex.hasMax: Boolean get() = chats.any { it.kind == "MAX" }
 /** В приложении показываем только чаты в MAX — остальные (Telegram и т.п.) отбрасываем. */
 fun Feed.onlyMaxChats(): Feed = copy(complexes = complexes.map { it.copy(chats = it.maxChats) })
 
-/** Сдаётся «скоро»: не сдан полностью и срок — текущий или один из двух следующих кварталов. */
+/** Окна: «скоро сдача» — срок не позже чем через 2 месяца; «только что сдан» — не раньше месяца назад. */
+const val SOON_MONTHS = 2L
+const val JUST_BUILT_DAYS = 30L
+/** Сколько ещё показываем ЖК, у которого срок уже прошёл, а дом не сдан (вот-вот сдадут). */
+const val OVERDUE_MONTHS = 2L
+
+/** Ближайший срок сдачи с точностью до месяца: из nextDue, иначе — последний месяц квартала. */
+val Complex.dueMonth: YearMonth?
+    get() = nextDue?.let { runCatching { YearMonth.parse(it) }.getOrNull() }
+        ?: quarter?.let { YearMonth.of(it.year, it.q * 3) }
+
+val Complex.builtDate: LocalDate?
+    get() = builtAt?.let { runCatching { LocalDate.parse(it) }.getOrNull() }
+
+/** Дом сдадут в ближайшие 2 месяца (или срок только что прошёл). */
 fun Complex.isSoon(today: LocalDate = LocalDate.now()): Boolean {
     if (status == Status.BUILT) return false
-    val now = Quarter.of(today)
-    val qs = buildList {
-        quarter?.let(::add)
-        buildings.filter { it.status != Status.BUILT }.mapNotNull { Quarter.parse(it.completion) }.forEach(::add)
-    }
-    return qs.any { it >= now && it <= now.plus(2) }
+    val due = dueMonth ?: return false
+    val now = YearMonth.from(today)
+    return due >= now.minusMonths(OVERDUE_MONTHS) && due <= YearMonth.from(today.plusMonths(SOON_MONTHS))
 }
 
-/** Срок прошёл, а полностью не сдан — стоит перепроверить. */
-fun Complex.isOverdue(today: LocalDate = LocalDate.now()): Boolean {
-    val q = quarter ?: return false
-    return status != Status.BUILT && q < Quarter.of(today)
+/** Дом в ЖК сдали за последний месяц. */
+fun Complex.isJustBuilt(today: LocalDate = LocalDate.now()): Boolean {
+    val d = builtDate ?: return false
+    return !d.isAfter(today) && !d.isBefore(today.minusDays(JUST_BUILT_DAYS))
 }
+
+/** Только такие ЖК и показываем в приложении. */
+fun Complex.isRelevant(today: LocalDate = LocalDate.now()): Boolean = isSoon(today) || isJustBuilt(today)
+
+/** Срок прошёл, а дом не сдан. */
+fun Complex.isOverdue(today: LocalDate = LocalDate.now()): Boolean {
+    val due = dueMonth ?: return false
+    return status != Status.BUILT && due < YearMonth.from(today)
+}
+
+private val MONTHS = listOf("январь", "февраль", "март", "апрель", "май", "июнь", "июль", "август", "сентябрь", "октябрь", "ноябрь", "декабрь")
+private val MONTHS_GEN = listOf("января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря")
+
+/** «декабрь 2026». */
+fun monthTitle(m: YearMonth): String = "${MONTHS[m.monthValue - 1]} ${m.year}"
+
+/** «3 декабря». */
+fun dayTitle(d: LocalDate): String = "${d.dayOfMonth} ${MONTHS_GEN[d.monthValue - 1]}"

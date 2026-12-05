@@ -90,6 +90,34 @@ def quarter(s: str | None) -> str | None:
     return f"{m.group(2)}-Q{ROMAN[m.group(1)]}" if m else None
 
 
+def load_prev(src: str) -> dict:
+    """Прошлый опубликованный список (URL или файл) — чтобы заметить, какой дом только что сдали."""
+    if src.startswith("http"):
+        req = urllib.request.Request(src, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            data = json.loads(r.read().decode("utf-8"))
+    else:
+        data = json.loads(Path(src).read_text(encoding="utf-8"))
+    return {c["id"]: c for c in data.get("complexes", [])}
+
+
+def mark_built(complexes: list[dict], prev: dict, today: str) -> int:
+    """builtAt — дата, когда сборщик впервые увидел новый сданный дом в ЖК (сайты эту дату не публикуют)."""
+    n = 0
+    for c in complexes:
+        p = prev.get(c["id"])
+        if not p:
+            continue
+        c["builtAt"] = p.get("builtAt")
+        was, now = p.get("housesBuilt"), c.get("housesBuilt")
+        more_houses = was is not None and now is not None and now > was
+        became_built = c["status"] == "BUILT" and p.get("status") in ("BUILDING", "PARTLY_BUILT")
+        if more_houses or became_built:
+            c["builtAt"] = today
+            n += 1
+    return n
+
+
 # ---------------------------------------------------------------- ufa-jk.ru
 
 def catalog_slugs(cache, max_age) -> list[str]:
@@ -152,6 +180,23 @@ def parse_jk(slug: str, page: str) -> dict | None:
     completion = quarter(re.search(r"Последний корпус — ([^.]+)", text).group(1)) if "Последний корпус —" in text else None
     completion = completion or (quarter(top.group(1)) if top else None)
 
+    # Год ввода последнего сданного дома: «Сдача дома: Сдан, 2024» или «последний — в 2024».
+    built_year = None
+    sd = kv.get("Сдача дома") or kv.get("Сдача") or ""
+    by = re.search(r"[Сс]дан\w*,?\s*(20\d\d)", sd) or re.search(r"последний — в (20\d\d)", text)
+    if by:
+        built_year = int(by.group(1))
+
+    # Ближайший срок сдачи дома с точностью до месяца, «2026-12»: перенос «с 09.2026 на 12.2026»
+    # бывает про ближайший дом, а «Последний корпус» — про последний. Берём самый ранний.
+    next_due = None
+    if status != "BUILT":
+        cands = [f"{y}-{m}" for m, y in re.findall(r"с \d\d\.\d{4} на (\d\d)\.(\d{4})", text)]
+        if completion:
+            y, q = completion.split("-Q")
+            cands.append(f"{y}-{int(q) * 3:02d}")
+        next_due = min(cands) if cands else None
+
     delayed = None
     dm = re.search(r"Срок ввода переносился: ([^.]+(?:\.\d+[^.]*)*?)(?:, изменение| Строится|$)", text)
     if dm:
@@ -180,6 +225,9 @@ def parse_jk(slug: str, page: str) -> dict | None:
         "completion": completion,
         "housesTotal": houses,
         "housesBuilt": built,
+        "builtYear": built_year,
+        "nextDue": next_due,
+        "builtAt": None,
         "apartments": int(flats) if flats else None,
         "priceFromRub": int(float(price.group(1).replace(",", ".")) * 1_000_000) if price else None,
         "pricePerM2": int(num(ppm.group(1))) if ppm else None,
@@ -409,6 +457,7 @@ def main() -> int:
     ap.add_argument("--cache", default="collector/.cache", help="папка кэша страниц ('' — без кэша)")
     ap.add_argument("--max-age-hours", type=float, default=20.0)
     ap.add_argument("--limit", type=int, default=0, help="для отладки: только N ЖК")
+    ap.add_argument("--prev", default="", help="прошлый feed.json (URL или файл) — для дат сдачи домов")
     a = ap.parse_args()
     cache = Path(a.cache) if a.cache else None
 
@@ -450,8 +499,17 @@ def main() -> int:
     chats += nsc
     print(f"novostroykachat: {len(nsc)} ЖК с чатами", file=sys.stderr)
 
+    today = dt.date.today().isoformat()
+    if a.prev:
+        try:
+            prev = load_prev(a.prev)
+        except Exception as e:  # noqa: BLE001 — без прошлого списка потеряем даты сдачи, лучше не публиковать
+            print(f"  ! не удалось загрузить прошлый список {a.prev}: {e}", file=sys.stderr)
+            return 2
+        print(f"сдано новых домов с прошлого сбора: {mark_built(complexes, prev, today)}", file=sys.stderr)
+
     feed = {
-        "schemaVersion": 2,
+        "schemaVersion": 3,
         "updatedAt": dt.date.today().isoformat(),
         "generatedAt": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "complexes": sorted(complexes, key=lambda c: c["name"]),
@@ -474,6 +532,7 @@ def main() -> int:
         "chat_objects_with_links": sum(bool(c["links"]) for c in chats),
         "chat_links_attached": attached,
         "complexes_with_chats": with_chats,
+        "just_built": sorted(c["name"] for c in complexes if c.get("builtAt") == today),
         "complexes_with_max": sum(any(ch["kind"] == "MAX" for ch in c["chats"]) for c in complexes),
     }
     report = {

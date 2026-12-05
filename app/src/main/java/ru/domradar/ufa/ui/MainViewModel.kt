@@ -12,16 +12,17 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import ru.domradar.ufa.data.Complex
 import ru.domradar.ufa.data.FeedRepository
-import ru.domradar.ufa.data.Quarter
 import ru.domradar.ufa.data.RefreshResult
-import ru.domradar.ufa.data.Status
 import ru.domradar.ufa.data.hasMax
+import ru.domradar.ufa.data.dueMonth
+import ru.domradar.ufa.data.isJustBuilt
+import ru.domradar.ufa.data.isRelevant
 import ru.domradar.ufa.data.isSoon
-import ru.domradar.ufa.data.quarter
+import java.time.LocalDate
 import ru.domradar.ufa.sync.Notifier
 
 enum class Filter(val title: String) {
-    ALL("Все"), BUILDING("Строится"), SOON("Скоро сдача"), PARTLY_BUILT("Сдан частично"), WITH_MAX("Чат в MAX")
+    ALL("Все"), SOON("Скоро сдача"), JUST_BUILT("Только что сданы"), WITH_MAX("Чат в MAX")
 }
 
 data class UiState(
@@ -39,14 +40,15 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     private val controls = MutableStateFlow(UiState())
 
     val state: StateFlow<UiState> = combine(repo.feed, controls) { feed, c ->
-        val all = feed?.complexes.orEmpty()
+        val today = LocalDate.now()
+        // В приложении только ЖК, где дом сдали за последний месяц или сдадут в ближайшие 2 месяца.
+        val all = feed?.complexes.orEmpty().filter { it.isRelevant(today) }
         val filtered = all
             .filter { cx ->
                 when (c.filter) {
                     Filter.ALL -> true
-                    Filter.BUILDING -> cx.status == Status.BUILDING
-                    Filter.SOON -> cx.isSoon()
-                    Filter.PARTLY_BUILT -> cx.status == Status.PARTLY_BUILT
+                    Filter.SOON -> cx.isSoon(today)
+                    Filter.JUST_BUILT -> cx.isJustBuilt(today)
                     Filter.WITH_MAX -> cx.hasMax
                 }
             }
@@ -54,7 +56,13 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                 c.query.isBlank() || (listOfNotNull(cx.name, cx.developer, cx.address, cx.district, cx.microdistrict) + cx.altNames)
                     .any { it.contains(c.query.trim(), ignoreCase = true) }
             }
-            .sortedWith(compareBy<Complex, Quarter?>(nullsLast()) { it.quarter }.thenBy { it.name })
+            // Сначала только что сданные (свежие выше), потом по сроку сдачи.
+            .sortedWith(
+                compareByDescending<Complex> { it.isJustBuilt(today) }
+                    .thenByDescending { it.builtAt ?: "" }
+                    .thenBy(nullsLast()) { it.dueMonth }
+                    .thenBy { it.name }
+            )
         c.copy(items = filtered, total = all.size, updatedAt = feed?.updatedAt)
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), UiState())
 
@@ -75,7 +83,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             val msg = when (val r = repo.refresh()) {
                 is RefreshResult.Updated -> {
                     Notifier.notifyDiff(getApplication(), r.diff)
-                    if (r.diff.isEmpty) (if (silent) null else "Список актуален") else "Обновлено: +${r.diff.added.size} новых"
+                    if (r.diff.isEmpty) (if (silent) null else "Список актуален") else null
                 }
                 RefreshResult.NoSource -> if (silent) null else "Онлайн-источник ещё не подключён — показаны встроенные данные"
                 is RefreshResult.Failed -> "Не удалось обновить: ${r.message}"

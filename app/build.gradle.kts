@@ -18,8 +18,8 @@ android {
         applicationId = "ru.domradar.ufa"
         minSdk = 26
         targetSdk = 37
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "0.2.0"
 
         buildConfigField("String", "FEED_URL", "\"$feedUrl\"")
     }

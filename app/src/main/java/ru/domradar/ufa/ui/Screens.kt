@@ -22,8 +22,13 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.Chat
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.FilledTonalButton
+import androidx.compose.ui.graphics.Color
 import ru.domradar.ufa.data.Source
+import ru.domradar.ufa.data.hasMax
+import ru.domradar.ufa.data.maxChats
 import androidx.compose.material.icons.automirrored.filled.OpenInNew
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Search
@@ -63,6 +68,9 @@ import ru.domradar.ufa.data.isOverdue
 import ru.domradar.ufa.data.isSoon
 import ru.domradar.ufa.data.quarter
 import ru.domradar.ufa.data.Quarter
+
+/** Фирменный синий цвет MAX. */
+private val MaxBlue = Color(0xFF2B6BFF)
 
 @Composable
 fun DomRadarRoot(vm: MainViewModel = viewModel()) {
@@ -106,7 +114,7 @@ private fun ListScreen(
                     Column {
                         Text("ДомРадар Уфа", fontWeight = FontWeight.SemiBold)
                         Text(
-                            "${state.total} ЖК · скоро сдача: ${state.soonCount} · с чатом: ${state.chatCount}" +
+                            "${state.total} ЖК · скоро сдача: ${state.soonCount} · чат в MAX: ${state.maxCount} · любой чат: ${state.chatCount}" +
                                 (state.updatedAt?.let { " · данные от $it" } ?: ""),
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -172,7 +180,14 @@ private fun ComplexCard(c: Complex, onClick: () -> Unit) {
             housesLine(c)?.let { Text(it, style = MaterialTheme.typography.bodyMedium) }
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) { CompletionLine(c) }
-                if (c.chats.isNotEmpty()) {
+                if (c.hasMax) {
+                    Surface(color = MaxBlue, contentColor = Color.White, shape = RoundedCornerShape(50)) {
+                        Text("MAX", style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold,
+                            modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp))
+                    }
+                    Spacer(Modifier.size(6.dp))
+                }
+                if (c.chats.any { it.kind != "MAX" }) {
                     Surface(color = MaterialTheme.colorScheme.primaryContainer, shape = RoundedCornerShape(50)) {
                         Row(Modifier.padding(horizontal = 10.dp, vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
                             Icon(Icons.AutoMirrored.Filled.Chat, null, Modifier.size(16.dp))
@@ -249,9 +264,30 @@ private fun DetailScreen(c: Complex, onBack: () -> Unit) {
         ) {
             StatusBadge(c.status)
 
-            if (c.chats.isNotEmpty()) {
-                Text("Чаты жильцов", style = MaterialTheme.typography.titleSmall)
-                val sorted = c.chats.sortedBy { if (it.kind == "TELEGRAM") 0 else 1 }
+            // Главное — чат в MAX: отдельная крупная кнопка.
+            c.maxChats.forEach { ch ->
+                Button(
+                    onClick = { runCatching { uri.openUri(ch.url) } },
+                    colors = ButtonDefaults.buttonColors(containerColor = MaxBlue, contentColor = Color.White),
+                    contentPadding = PaddingValues(vertical = 16.dp, horizontal = 20.dp),
+                    modifier = Modifier.fillMaxWidth(),
+                ) {
+                    Icon(Icons.AutoMirrored.Filled.Chat, null, Modifier.size(22.dp))
+                    Spacer(Modifier.size(10.dp))
+                    Text("Открыть чат в MAX", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
+                }
+            }
+            if (c.chats.isNotEmpty() && !c.hasMax) {
+                Text(
+                    "Чата в MAX пока не нашли — ниже чаты в других мессенджерах.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+
+            if (c.chats.any { it.kind != "MAX" }) {
+                Text(if (c.hasMax) "Другие чаты жильцов" else "Чаты жильцов", style = MaterialTheme.typography.titleSmall)
+                val sorted = c.chats.filter { it.kind != "MAX" }.sortedBy { if (it.kind == "TELEGRAM") 0 else 1 }
                 val sameLabel = sorted.groupingBy { it.kind + it.title }.eachCount()
                 val seen = mutableMapOf<String, Int>()
                 sorted.forEach { ch ->
@@ -268,7 +304,7 @@ private fun DetailScreen(c: Complex, onBack: () -> Unit) {
                     }
                 }
                 Text(
-                    "Ссылки из каталога chatnovosela.ru" +
+                    "Ссылки из каталогов chatnovosela.ru и novostroykachat.ru" +
                         (if (c.chats.any { it.match == "geo" || it.match == "name~" }) "; часть привязана по адресу — проверьте, что чат именно этого дома." else "."),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,

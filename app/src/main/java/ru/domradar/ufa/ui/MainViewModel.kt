@@ -15,12 +15,13 @@ import ru.domradar.ufa.data.FeedRepository
 import ru.domradar.ufa.data.Quarter
 import ru.domradar.ufa.data.RefreshResult
 import ru.domradar.ufa.data.Status
+import ru.domradar.ufa.data.hasMax
 import ru.domradar.ufa.data.isSoon
 import ru.domradar.ufa.data.quarter
 import ru.domradar.ufa.sync.Notifier
 
 enum class Filter(val title: String) {
-    ALL("Все"), SOON("Скоро сдача"), WITH_CHAT("Есть чат"), BUILT("Сданы"), BUILDING("Строятся")
+    ALL("Все"), WITH_MAX("Чат в MAX"), SOON("Скоро сдача"), WITH_CHAT("Любой чат"), BUILT("Сданы"), BUILDING("Строятся")
 }
 
 data class UiState(
@@ -28,6 +29,7 @@ data class UiState(
     val total: Int = 0,
     val soonCount: Int = 0,
     val chatCount: Int = 0,
+    val maxCount: Int = 0,
     val updatedAt: String? = null,
     val filter: Filter = Filter.ALL,
     val query: String = "",
@@ -47,6 +49,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                     Filter.ALL -> true
                     Filter.SOON -> cx.isSoon()
                     Filter.WITH_CHAT -> cx.chats.isNotEmpty()
+                    Filter.WITH_MAX -> cx.hasMax
                     Filter.BUILT -> cx.status == Status.BUILT || cx.status == Status.PARTLY_BUILT
                     Filter.BUILDING -> cx.status == Status.BUILDING || cx.status == Status.PARTLY_BUILT
                 }
@@ -56,7 +59,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                     .any { it.contains(c.query.trim(), ignoreCase = true) }
             }
             .sortedWith(compareBy<Complex, Quarter?>(nullsLast()) { it.quarter }.thenBy { it.name })
-        c.copy(items = filtered, total = all.size, soonCount = all.count { it.isSoon() }, chatCount = all.count { it.chats.isNotEmpty() }, updatedAt = feed?.updatedAt)
+        c.copy(items = filtered, total = all.size, soonCount = all.count { it.isSoon() }, chatCount = all.count { it.chats.isNotEmpty() }, maxCount = all.count { it.hasMax }, updatedAt = feed?.updatedAt)
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), UiState())
 
     init {

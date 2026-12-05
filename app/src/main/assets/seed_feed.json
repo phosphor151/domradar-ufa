@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "updatedAt": "2026-12-06",
- "generatedAt": "2026-12-05T19:55:27+00:00",
+ "updatedAt": "2026-12-05",
+ "generatedAt": "2026-12-05T20:44:50+00:00",
  "complexes": [
   {
    "id": "unikum",
@@ -129,7 +129,22 @@
      "url": "https://ufa-jk.ru/zhk/8-nebo/"
     }
    ],
-   "chats": [],
+   "chats": [
+    {
+     "title": "8 NEBO",
+     "url": "https://max.ru/join/wAhX608qQ9qqpG7Z6HBmQyByZesCieC3-pW9wvubWXY",
+     "kind": "MAX",
+     "via": "https://novostroykachat.ru/novostroyki/460-jk8nebo",
+     "match": "name"
+    },
+    {
+     "title": "8 NEBO",
+     "url": "https://t.me/jk8nebo",
+     "kind": "TELEGRAM",
+     "via": "https://novostroykachat.ru/novostroyki/460-jk8nebo",
+     "match": "name"
+    }
+   ],
    "verified": false
   },
   {
@@ -1130,7 +1145,22 @@
      "url": "https://ufa-jk.ru/zhk/atlantis/"
     }
    ],
-   "chats": [],
+   "chats": [
+    {
+     "title": "ATLANTIS (Атлантис)",
+     "url": "https://max.ru/join/ApJYhSBNkXNYTo0G8yYz4WffeOXASZfJyDpaOlzTQcs",
+     "kind": "MAX",
+     "via": "https://novostroykachat.ru/novostroyki/402-atlantis_ufa",
+     "match": "name"
+    },
+    {
+     "title": "ATLANTIS (Атлантис)",
+     "url": "https://t.me/atlantis_ufa",
+     "kind": "TELEGRAM",
+     "via": "https://novostroykachat.ru/novostroyki/402-atlantis_ufa",
+     "match": "name"
+    }
+   ],
    "verified": false
   },
   {
@@ -1965,7 +1995,22 @@
      "url": "https://ufa-jk.ru/zhk/volna/"
     }
    ],
-   "chats": [],
+   "chats": [
+    {
+     "title": "Волна",
+     "url": "https://max.ru/join/vrWWbLmoPaLRqFkuLuq9UPRkZueKIOj_sg4etuGWjx4",
+     "kind": "MAX",
+     "via": "https://novostroykachat.ru/novostroyki/489-volna_ufa",
+     "match": "name"
+    },
+    {
+     "title": "Волна",
+     "url": "https://t.me/volna_ufa",
+     "kind": "TELEGRAM",
+     "via": "https://novostroykachat.ru/novostroyki/489-volna_ufa",
+     "match": "name"
+    }
+   ],
    "verified": false
   },
   {
@@ -4419,7 +4464,22 @@
      "url": "https://ufa-jk.ru/zhk/lesnaya-simfoniya/"
     }
    ],
-   "chats": [],
+   "chats": [
+    {
+     "title": "Лесная симфония",
+     "url": "https://max.ru/join/5BXr5PGxadyrEuEi-Jsy1wup6mlCvZIylOEKiQSNpO0",
+     "kind": "MAX",
+     "via": "https://novostroykachat.ru/novostroyki/367-lesnayasimfoniya",
+     "match": "name"
+    },
+    {
+     "title": "Лесная симфония",
+     "url": "https://t.me/lesnayasimfoniya",
+     "kind": "TELEGRAM",
+     "via": "https://novostroykachat.ru/novostroyki/367-lesnayasimfoniya",
+     "match": "name"
+    }
+   ],
    "verified": false
   },
   {
@@ -6237,7 +6297,22 @@
      "url": "https://ufa-jk.ru/zhk/pervyj-ostrov/"
     }
    ],
-   "chats": [],
+   "chats": [
+    {
+     "title": "Первый Остров",
+     "url": "https://max.ru/join/hPjAhbkvZbRPlJwSUcGSuhNdthFXNqo3v6Ru_n0Z-ug",
+     "kind": "MAX",
+     "via": "https://novostroykachat.ru/novostroyki/468-pervyjostrov",
+     "match": "name"
+    },
+    {
+     "title": "Первый Остров",
+     "url": "https://t.me/pervyjostrov",
+     "kind": "TELEGRAM",
+     "via": "https://novostroykachat.ru/novostroyki/468-pervyjostrov",
+     "match": "name"
+    }
+   ],
    "verified": false
   },
   {
@@ -7987,7 +8062,22 @@
      "url": "https://ufa-jk.ru/zhk/urban-marten/"
     }
    ],
-   "chats": [],
+   "chats": [
+    {
+     "title": "Урбан Мартен",
+     "url": "https://max.ru/join/xFfxJSNcG2Xa0n6eCSGfqjefdSHALx1PkDihENCnf7g",
+     "kind": "MAX",
+     "via": "https://novostroykachat.ru/novostroyki/401-urbanmarten",
+     "match": "name"
+    },
+    {
+     "title": "Урбан Мартен",
+     "url": "https://t.me/urbanmarten",
+     "kind": "TELEGRAM",
+     "via": "https://novostroykachat.ru/novostroyki/401-urbanmarten",
+     "match": "name"
+    }
+   ],
    "verified": false
   },
   {
@@ -8020,7 +8110,22 @@
      "url": "https://ufa-jk.ru/zhk/urban-tau/"
     }
    ],
-   "chats": [],
+   "chats": [
+    {
+     "title": "Урбан Тау",
+     "url": "https://max.ru/join/MXa4C3DI36ZciS3mDK49bKdmYJH_nG2d5fpbZ3LMPPM",
+     "kind": "MAX",
+     "via": "https://novostroykachat.ru/novostroyki/465-urban_tau",
+     "match": "name"
+    },
+    {
+     "title": "Урбан Тау",
+     "url": "https://t.me/urban_tau",
+     "kind": "TELEGRAM",
+     "via": "https://novostroykachat.ru/novostroyki/465-urban_tau",
+     "match": "name"
+    }
+   ],
    "verified": false
   },
   {
@@ -8524,6 +8629,13 @@
      "kind": "SOSEDI",
      "via": "https://ufa.chatnovosela.ru/object/holmogory_l14",
      "match": "name~"
+    },
+    {
+     "title": "Холмогоры",
+     "url": "https://t.me/zhkholmogory",
+     "kind": "TELEGRAM",
+     "via": "https://novostroykachat.ru/novostroyki/4646-zhkholmogory",
+     "match": "name"
     }
    ],
    "verified": false

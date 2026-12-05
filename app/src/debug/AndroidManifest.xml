@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Только для отладочной сборки: разрешаем http к компьютеру разработчика (эмулятор видит его как 10.0.2.2).
+     С Android 17 доступ к локальной сети (10.x, 192.168.x) требует ACCESS_LOCAL_NETWORK. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
+    <application android:networkSecurityConfig="@xml/network_security_config">
+        <receiver
+            android:name=".DebugSyncReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="ru.domradar.ufa.DEBUG_SYNC" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

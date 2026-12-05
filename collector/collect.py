@@ -242,6 +242,69 @@ def chat_details(obj: dict, cache, max_age) -> dict:
     return {**obj, "name": name, "links": links, "page": f"{CN_BASE}/object/{obj['oid']}"}
 
 
+# ------------------------------------------------------- novostroykachat.ru
+
+NSC_BASE = "https://novostroykachat.ru"
+
+
+def nsc_items(cache, max_age) -> list[dict]:
+    """Каталог чатов ЖК Уфы: у каждого ЖК ссылка на Telegram и резервный чат в MAX."""
+    page = fetch(f"{NSC_BASE}/novostroyki/ufa", cache, max_age)
+    m = re.search(r'<script[^>]*id="__NUXT_DATA__"[^>]*>(.*?)</script>', page, re.S)
+    if not m:
+        return []
+    data = json.loads(m.group(1))
+
+    def res(v, depth=0):  # формат Nuxt: значения — индексы в общем массиве
+        if depth > 8 or isinstance(v, bool) or not isinstance(v, int) or not (0 <= v < len(data)):
+            return v
+        v = data[v]
+        if isinstance(v, dict):
+            return {k: res(x, depth + 1) for k, x in v.items()}
+        if isinstance(v, list):
+            if v and v[0] in ("ShallowReactive", "Reactive", "Ref"):
+                return res(v[1], depth + 1)
+            return [res(x, depth + 1) for x in v]
+        return v
+
+    root = res(1)
+    items = []
+    for block in (root.get("data") or {}).values():
+        if isinstance(block, dict) and isinstance(block.get("items"), list):
+            items += [i for i in block["items"] if isinstance(i, dict) and i.get("region") == "ufa"]
+    out = []
+    for it in items:
+        name = re.sub(r"^ЖК\s+", "", it.get("name") or "").strip()
+        links = [u for u in (it.get("max"), it.get("tg")) if isinstance(u, str) and u.startswith("http")]
+        if name and links:
+            out.append({"name": name, "links": links, "page": NSC_BASE + (it.get("url") or ""), "lat": None, "lon": None})
+    return out
+
+
+def attach_by_name(complexes: list[dict], chats: list[dict]) -> int:
+    """Привязка без координат: точное название или совпадение слов (в т.ч. «8 NEBO» ↔ «8 Небо»)."""
+    attached = 0
+    for ch in chats:
+        variants = [ch["name"], *[p for p in re.split(r"[/(),]", ch["name"]) if p.strip()]]
+        target = None
+        for v in variants:
+            vt = tokens(v)
+            for c in complexes:
+                if any(tokens(n) == vt for n in [c["name"], *c.get("altNames", [])]):
+                    target = c
+                    break
+            if target:
+                break
+        if not target:
+            ch["unmatched"] = True
+            continue
+        for u in ch["links"]:
+            if all(x["url"] != u for x in target["chats"]):
+                target["chats"].append({"title": ch["name"], "url": u, "kind": chat_kind(u), "via": ch["page"], "match": "name"})
+                attached += 1
+    return attached
+
+
 # ------------------------------------------------------------------ match
 
 def norm(s: str) -> str:
@@ -250,7 +313,10 @@ def norm(s: str) -> str:
     return re.sub(r"[^a-zа-я0-9]+", "", s)
 
 
-SYNONYMS = {"village": "вилладж", "park": "парк", "house": "хаус", "city": "сити"}
+SYNONYMS = {
+    "village": "вилладж", "park": "парк", "house": "хаус", "city": "сити",
+    "nebo": "небо", "atlantis": "атлантис", "urban": "урбан", "tau": "тау",
+}
 
 
 def tokens(s: str) -> list[str]:
@@ -375,6 +441,15 @@ def main() -> int:
             print(f"  {n}/{len(objs)}", file=sys.stderr)
     attached = attach_chats(complexes, chats)
 
+    try:
+        nsc = nsc_items(cache, a.max_age_hours)
+    except Exception as e:  # noqa: BLE001 — второй источник не должен ронять весь сбор
+        print(f"  ! novostroykachat: {e}", file=sys.stderr)
+        nsc = []
+    attached += attach_by_name(complexes, nsc)
+    chats += nsc
+    print(f"novostroykachat: {len(nsc)} ЖК с чатами", file=sys.stderr)
+
     feed = {
         "schemaVersion": 2,
         "updatedAt": dt.date.today().isoformat(),
@@ -399,6 +474,7 @@ def main() -> int:
         "chat_objects_with_links": sum(bool(c["links"]) for c in chats),
         "chat_links_attached": attached,
         "complexes_with_chats": with_chats,
+        "complexes_with_max": sum(any(ch["kind"] == "MAX" for ch in c["chats"]) for c in complexes),
     }
     report = {
         "stats": stats,

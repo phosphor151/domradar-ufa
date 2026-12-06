@@ -15,7 +15,7 @@ import ru.domradar.ufa.data.FeedRepository
 import ru.domradar.ufa.data.RefreshResult
 import ru.domradar.ufa.data.builtDate
 import ru.domradar.ufa.data.dueMonth
-import ru.domradar.ufa.data.hasMax
+import ru.domradar.ufa.data.hasCentralAc
 import ru.domradar.ufa.data.isRecentlyBuilt
 import ru.domradar.ufa.data.isRelevant
 import ru.domradar.ufa.data.isSoon
@@ -24,7 +24,7 @@ import ru.domradar.ufa.sync.Notifier
 import java.time.LocalDate
 
 enum class Filter(val title: String) {
-    ALL("Все"), SOON("Скоро сдача"), BUILT("Сданы недавно"), WITH_MAX("Чат в MAX")
+    ALL("Все"), SOON("Скоро сдача"), BUILT("Сданы недавно")
 }
 
 data class UiState(
@@ -36,12 +36,8 @@ data class UiState(
     val query: String = "",
     val refreshing: Boolean = false,
     val message: String? = null,
-    /** Вкладки: «Чат в MAX» появляется сама, когда чаты есть хотя бы у [MIN_MAX_CHATS] ЖК из списка. */
-    val filters: List<Filter> = Filter.entries - Filter.WITH_MAX,
+    val filters: List<Filter> = Filter.entries,
 )
-
-/** Пока чатов в MAX единицы, отдельная вкладка для них не нужна. */
-const val MIN_MAX_CHATS = 5
 
 class MainViewModel(app: Application) : AndroidViewModel(app) {
     private val repo = FeedRepository.get(app)
@@ -50,15 +46,14 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     val state: StateFlow<UiState> = combine(repo.feed, controls) { feed, c ->
         val today = LocalDate.now()
         // В приложении только ЖК, где дом сдадут в ближайшие 2 недели (или уже сдают), либо сдали в этом или прошлом году.
-        val all = feed?.complexes.orEmpty().filter { it.isRelevant(today) }
+        // ЖК с центральным кондиционированием не показываем: приложение для монтажников кондиционеров.
+        val all = feed?.complexes.orEmpty().filter { it.isRelevant(today) && !it.hasCentralAc }
         fun match(f: Filter, cx: Complex) = when (f) {
             Filter.ALL -> true
             Filter.SOON -> cx.isSoon(today)
             Filter.BUILT -> cx.isRecentlyBuilt(today) && !cx.isSoon(today)
-            Filter.WITH_MAX -> cx.hasMax
         }
-        val withMax = all.count { it.hasMax }
-        val active = if (c.filter == Filter.WITH_MAX && withMax < MIN_MAX_CHATS) Filter.ALL else c.filter
+        val active = c.filter
         val filtered = all
             .filter { match(active, it) }
             .filter { cx ->
@@ -76,7 +71,6 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         c.copy(
             items = filtered,
             filter = active,
-            filters = Filter.entries.filter { it != Filter.WITH_MAX || (counts[it] ?: 0) >= MIN_MAX_CHATS },
             counts = counts,
             updatedAt = feed?.updatedAt,
             loaded = feed != null,

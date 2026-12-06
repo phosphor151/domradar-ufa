@@ -22,6 +22,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -503,6 +504,216 @@ def complexes_from_houses(houses: list[dict], names: list[str], today: dt.date) 
     return out
 
 
+# ------------------------------------------- фото, координаты, адреса, кондиционирование
+
+NOMINATIM = "https://nominatim.openstreetmap.org/reverse"
+# Серверы Overpass по очереди: основной overpass-api.de часто висит, у зеркал бывают сбои базы.
+OVERPASS = [
+    "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "https://overpass.private.coffee/api/interpreter",
+    "https://overpass-api.de/api/interpreter",
+]
+UFA_BOX = (54.55, 55.0, 55.6, 56.4)  # lat_min, lat_max, lon_min, lon_max — всё, что вне, считаем ошибкой координат
+# Признаки, что в ЖК своя (центральная) система кондиционирования — таким ЖК кондиционеры не нужны.
+AC_CENTRAL = re.compile(
+    r"(систем\w*\s+центрально\w*\s+кондиционир\w*|центрально\w*\s+(?:систем\w*\s+)?кондиционир\w*"
+    r"|\bVRF\b|\bVRV\b|чиллер|фанкойл|мультизональн\w*\s+систем\w*\s+кондиционир\w*)",
+    re.I,
+)
+AC_SUBPAGES = re.compile(
+    r'href="([^"#]*(?:about|o-proekte|o_proekte|proekt|project|advant|preimushch|tehnolog|osobenn|harakter|specif)[^"#]*)"',
+    re.I,
+)
+# Проверено вручную, когда сайт застройщика не читается автоматически: id → (CENTRAL|NOT_FOUND, источник).
+AC_KNOWN: dict[str, tuple[str, str]] = {}
+
+
+def in_ufa(lat, lon) -> bool:
+    return lat is not None and lon is not None and UFA_BOX[0] < lat < UFA_BOX[1] and UFA_BOX[2] < lon < UFA_BOX[3]
+
+
+def kv_house_page(url: str, cache) -> dict:
+    """Со страницы дома на 1kvartal: точные координаты и фото (рендер застройщика)."""
+    page = fetch(url, cache, 24 * 30)
+    out: dict = {}
+    m = re.search(r'data-cur_lat="([\d.]+)" data-cur_long="([\d.]+)"', page)
+    if m and in_ufa(float(m.group(1)), float(m.group(2))):
+        out["lat"], out["lon"] = round(float(m.group(1)), 6), round(float(m.group(2)), 6)
+    ph = re.findall(r'property="og:image" content="(https://cdn\.1kvartal\.ru/[^"]+\.(?:jpe?g|png|webp))"', page)
+    if ph:
+        out["photo"] = ph[0]
+    return out
+
+
+def street_address(lat: float, lon: float, cache) -> str | None:
+    """«Уссурийская улица, 31» по OpenStreetMap.
+
+    Сначала Nominatim (здание в этой точке), если у дома ещё нет номера — ближайшее здание с номером
+    в радиусе 150 м: тогда пишем «рядом с д. N», чтобы было понятно, куда ехать.
+    """
+    rev = fetch(f"{NOMINATIM}?format=jsonv2&lat={lat}&lon={lon}&zoom=18&addressdetails=1&accept-language=ru", cache, 24 * 90)
+    try:
+        d = json.loads(rev)
+        a = d.get("address", {})
+        if a.get("road") and a.get("house_number") and dist_m(lat, lon, float(d["lat"]), float(d["lon"])) <= 40:
+            return f"{a['road']}, {a['house_number'].strip(' ?')}"
+    except (json.JSONDecodeError, KeyError, ValueError):
+        pass
+    q = f'[out:json][timeout:25];nwr(around:150,{lat},{lon})["addr:housenumber"]["addr:street"];out center tags 40;'
+    els = overpass(q, cache)
+    if els is None:
+        return None
+    best = None
+    for e in els:
+        la = e.get("lat") or (e.get("center") or {}).get("lat")
+        lo = e.get("lon") or (e.get("center") or {}).get("lon")
+        if la is None:
+            continue
+        dd = dist_m(lat, lon, la, lo)
+        if best is None or dd < best[0]:
+            best = (dd, e["tags"]["addr:street"], e["tags"]["addr:housenumber"].strip(" ?"))
+    if not best:
+        return None
+    dd, street, num = best
+    return f"{street}, {num}" if dd <= 40 else f"{street}, рядом с д. {num}"
+
+
+def overpass(q: str, cache) -> list | None:
+    """Запрос к Overpass: пробуем серверы по очереди, в кэш кладём только настоящий ответ (не страницу ошибки)."""
+    f = cache / ("overpass-" + hashlib.sha1(q.encode()).hexdigest() + ".json") if cache else None
+    if f and f.exists():
+        return json.loads(f.read_text(encoding="utf-8"))
+    for url in OVERPASS:
+        try:
+            time.sleep(DELAY)
+            req = urllib.request.Request(url + "?data=" + urllib.parse.quote(q), headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                els = json.loads(r.read().decode("utf-8")).get("elements")
+            if els is None:
+                continue
+            if f:
+                f.parent.mkdir(parents=True, exist_ok=True)
+                f.write_text(json.dumps(els, ensure_ascii=False), encoding="utf-8")
+            return els
+        except Exception:  # noqa: BLE001 — сервер висит или отдал ошибку: пробуем следующий
+            continue
+    return None
+
+
+def ac_check(c: dict, cache) -> None:
+    """Есть ли в ЖК центральное кондиционирование — ищем на сайте застройщика (главная + разделы о проекте)."""
+    if c["id"] in AC_KNOWN:
+        c["ac"], c["acSource"] = AC_KNOWN[c["id"]]
+        return
+    site = c.get("officialSite")
+    if not site:
+        c["ac"] = "UNKNOWN"
+        return
+    try:
+        p = urllib.parse.urlsplit(site)
+        site = p._replace(netloc=p.netloc.encode("idna").decode()).geturl()
+        pages = [site]
+        home = fetch(site, cache, 24 * 7)
+        host = urllib.parse.urlsplit(site).netloc
+        for h in AC_SUBPAGES.findall(home):
+            u = urllib.parse.urljoin(site, html.unescape(h))
+            if urllib.parse.urlsplit(u).netloc == host and u not in pages:
+                pages.append(u)
+        for u in pages[:5]:
+            raw = home if u == site else fetch(u, cache, 24 * 7)
+            text = re.sub(r"\s+", " ", html.unescape(re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>", " ", raw)))
+            m = AC_CENTRAL.search(text)
+            if m:
+                c["ac"], c["acSource"] = "CENTRAL", u
+                c["acNote"] = clean(text[max(0, m.start() - 60): m.end() + 60])
+                return
+        c["ac"], c["acSource"] = "NOT_FOUND", site
+    except Exception as e:  # noqa: BLE001 — сайт застройщика может не открываться
+        print(f"  ! сайт {c['name']}: {e}", file=sys.stderr)
+        c["ac"] = "UNKNOWN"
+
+
+def _q_index(q: str) -> int:
+    y, n = q.split("-Q")
+    return int(y) * 4 + int(n) - 1
+
+
+def is_relevant(c: dict, today: dt.date) -> bool:
+    """Та же логика, что в приложении: сдача скоро/идёт или дом сдан в этом либо прошлом году."""
+    if c["status"] != "BUILT":
+        due = c.get("nextDue")
+        if not due and c.get("completion"):
+            y, q = c["completion"].split("-Q")
+            due = f"{y}-{int(q) * 3:02d}"
+        if due:
+            y, m = map(int, due.split("-"))
+            opens = dt.date(y, m, 1) - dt.timedelta(days=14)
+            m2 = m + 6
+            closes = dt.date(y + (m2 - 1) // 12, (m2 - 1) % 12 + 1, 28)
+            if opens <= today <= closes:
+                return True
+    bq = c.get("builtQuarter") or (f"{c['builtYear']}-Q4" if c.get("builtYear") and c["status"] != "BUILDING" else None)
+    now_q = f"{today.year}-Q{(today.month - 1) // 3 + 1}"
+    return bool(bq) and f"{today.year - 1}-Q1" <= bq <= now_q
+
+
+def main_house(c: dict, today: dt.date) -> dict | None:
+    """Дом, ради которого ЖК в списке: ближайший к сдаче, иначе последний сданный."""
+    hs = [h for h in c.get("houses", []) if h.get("quarter")]
+    building = sorted((h for h in hs if h["status"] != "BUILT"), key=lambda h: h["quarter"])
+    built = sorted((h for h in hs if h["status"] == "BUILT"), key=lambda h: h["quarter"])
+    if c["status"] != "BUILT" and building and _q_index(building[0]["quarter"]) <= _q_index(f"{today.year}-Q{(today.month - 1) // 3 + 1}") + 1:
+        return building[0]
+    if built:
+        return built[-1]
+    return building[0] if building else None
+
+
+def enrich(complexes: list[dict], prev: dict, cache, today: dt.date) -> dict:
+    """Для ЖК из списка приложения: фото, координаты и адрес домов, проверка кондиционирования."""
+    stats = {"relevant": 0, "with_address": 0, "with_photo": 0, "ac_central": []}
+    since = f"{today.year - 1}-Q1"
+    for c in complexes:
+        if not is_relevant(c, today):
+            continue
+        stats["relevant"] += 1
+        old_houses = {h["url"]: h for h in (prev.get(c["id"]) or {}).get("houses", [])}
+        for h in c.get("houses", []):
+            if (h.get("quarter") or "") < since and h["status"] == "BUILT":
+                continue
+            old = old_houses.get(h["url"], {})
+            if old.get("lat") and old.get("address"):  # уже узнавали — не дёргаем сайты заново
+                for k in ("lat", "lon", "photo", "address"):
+                    if old.get(k) is not None:
+                        h[k] = old[k]
+                continue
+            try:
+                h.update(kv_house_page(h["url"], cache))
+                if h.get("lat"):
+                    h["address"] = street_address(h["lat"], h["lon"], cache)
+            except Exception as e:  # noqa: BLE001
+                print(f"  ! дом {h['url']}: {e}", file=sys.stderr)
+        mh = main_house(c, today)
+        if mh and mh.get("lat"):
+            c["lat"], c["lon"] = mh["lat"], mh["lon"]
+        elif not in_ufa(c.get("lat"), c.get("lon")):
+            c["lat"] = c["lon"] = None
+        if mh and mh.get("address"):
+            c["address"] = mh["address"]
+        elif in_ufa(c.get("lat"), c.get("lon")):
+            try:
+                c["address"] = street_address(c["lat"], c["lon"], cache) or c.get("address")
+            except Exception as e:  # noqa: BLE001
+                print(f"  ! адрес {c['name']}: {e}", file=sys.stderr)
+        c["photo"] = (mh or {}).get("photo") or next((h["photo"] for h in c.get("houses", []) if h.get("photo")), None)
+        ac_check(c, cache)
+        stats["with_address"] += bool(c.get("address") and re.search(r"\d", c["address"]))
+        stats["with_photo"] += bool(c.get("photo"))
+        if c.get("ac") == "CENTRAL":
+            stats["ac_central"].append(c["name"])
+    return stats
+
+
 # ------------------------------------------------------------------ match
 
 def norm(s: str) -> str:
@@ -613,6 +824,13 @@ def main() -> int:
     ap.add_argument("--prev", default="", help="прошлый feed.json (URL или файл) — для дат сдачи домов")
     a = ap.parse_args()
     cache = Path(a.cache) if a.cache else None
+    prev: dict = {}
+    if a.prev:
+        try:
+            prev = load_prev(a.prev)
+        except Exception as e:  # noqa: BLE001 — без прошлого списка потеряем даты сдачи, лучше не публиковать
+            print(f"  ! не удалось загрузить прошлый список {a.prev}: {e}", file=sys.stderr)
+            return 2
 
     slugs = catalog_slugs(cache, a.max_age_hours)
     if a.limit:
@@ -667,15 +885,14 @@ def main() -> int:
 
     today = dt.date.today().isoformat()
     if a.prev:
-        try:
-            prev = load_prev(a.prev)
-        except Exception as e:  # noqa: BLE001 — без прошлого списка потеряем даты сдачи, лучше не публиковать
-            print(f"  ! не удалось загрузить прошлый список {a.prev}: {e}", file=sys.stderr)
-            return 2
         print(f"сдано новых домов с прошлого сбора: {mark_built(complexes, prev, today)}", file=sys.stderr)
 
+    st = enrich(complexes, prev, cache, dt.date.today())
+    print(f"в списке приложения: {st['relevant']} ЖК, с адресом (дом): {st['with_address']}, с фото: {st['with_photo']}, "
+          f"центральное кондиционирование: {st['ac_central']}", file=sys.stderr)
+
     feed = {
-        "schemaVersion": 4,
+        "schemaVersion": 5,
         "updatedAt": dt.date.today().isoformat(),
         "generatedAt": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "complexes": sorted(complexes, key=lambda c: c["name"]),
@@ -698,6 +915,7 @@ def main() -> int:
         "chat_objects_with_links": sum(bool(c["links"]) for c in chats),
         "chat_links_attached": attached,
         "complexes_with_chats": with_chats,
+        "ac_central": st["ac_central"],
         "just_built": sorted(c["name"] for c in complexes if c.get("builtAt") == today),
         "complexes_with_max": sum(any(ch["kind"] == "MAX" for ch in c["chats"]) for c in complexes),
     }

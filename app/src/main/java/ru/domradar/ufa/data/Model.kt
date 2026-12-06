@@ -47,6 +47,13 @@ data class Complex(
     val builtQuarter: String? = null,
     /** Дома ЖК со статусом и кварталом сдачи. */
     val houses: List<House> = emptyList(),
+    /** Фото (рендер застройщика), ссылка. */
+    val photo: String? = null,
+    /** Кондиционирование: CENTRAL — своя центральная система (такие ЖК не показываем), NOT_FOUND — на сайте
+     *  застройщика её нет, кондиционеры ставят жильцы; UNKNOWN — проверить не удалось. */
+    val ac: String? = null,
+    val acSource: String? = null,
+    val acNote: String? = null,
     /** Всего квартир в ЖК. */
     val apartments: Int? = null,
     val priceFromRub: Long? = null,
@@ -99,6 +106,11 @@ data class House(
     val status: Status = Status.UNKNOWN,
     val quarter: String? = null,
     val url: String? = null,
+    /** «Уссурийская улица, 31» (по OpenStreetMap). */
+    val address: String? = null,
+    val lat: Double? = null,
+    val lon: Double? = null,
+    val photo: String? = null,
 )
 
 @Serializable
@@ -182,6 +194,9 @@ fun Complex.isRecentlyBuilt(today: LocalDate = LocalDate.now()): Boolean {
     val q = lastBuiltQuarter ?: return false
     return q.year >= today.year - BUILT_YEARS_BACK && q <= Quarter.of(today)
 }
+
+/** В ЖК своя центральная система кондиционирования — монтажникам там делать нечего. */
+val Complex.hasCentralAc: Boolean get() = ac == "CENTRAL"
 
 /** Только такие ЖК и показываем в приложении. */
 fun Complex.isRelevant(today: LocalDate = LocalDate.now()): Boolean = isSoon(today) || isRecentlyBuilt(today)

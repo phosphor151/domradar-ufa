@@ -38,7 +38,6 @@ object Notifier {
         val lines = buildList {
             diff.becameBuilt.forEach { add("Сдан дом: ${it.name}") }
             diff.entered.forEach { c -> add("Скоро сдача: ${c.name}" + (c.dueMonth?.let { " — ${monthTitle(it)}" } ?: "")) }
-            diff.maxAdded.filter { it.isRelevant() }.forEach { add("Чат в MAX: ${it.name}") }
             diff.completionChanged.filter { (c, _) -> c.isRelevant() }.forEach { (c, old) ->
                 add("${c.name}: срок ${Quarter.parse(old)?.title ?: old} → ${c.completion?.let { Quarter.parse(it)?.title ?: it } ?: "?"}")
             }

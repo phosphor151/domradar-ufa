@@ -1,7 +1,7 @@
 {
- "schemaVersion": 4,
- "updatedAt": "2026-12-06",
- "generatedAt": "2026-12-06T15:17:03+00:00",
+ "schemaVersion": 5,
+ "updatedAt": "2026-12-07",
+ "generatedAt": "2026-12-06T19:09:37+00:00",
  "complexes": [
   {
    "id": "unikum",
@@ -75,7 +75,7 @@
    "developer": "АРХСТРОЙ ГРУПП",
    "district": "Ленинский р-н",
    "microdistrict": "8 Марта",
-   "address": null,
+   "address": "Природная улица, 24",
    "housingClass": "эконом",
    "floors": "до 26 этажей",
    "status": "PARTLY_BUILT",
@@ -91,8 +91,8 @@
    "soldPercent": 31.3,
    "salesStart": "31.05.2019",
    "note": null,
-   "lat": 54.7831,
-   "lon": 55.9623,
+   "lat": 54.7813,
+   "lon": 55.9653,
    "officialSite": "https://gkaci.ru/projects/8m",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/64453",
    "sources": [
@@ -123,31 +123,51 @@
      "house": "Корпус 10",
      "status": "BUILDING",
      "quarter": "2027-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-10-v-zhk-8-marta/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-10-v-zhk-8-marta/",
+     "lat": 54.779,
+     "lon": 55.9632,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-64453001.jpg",
+     "address": "Ярмарочная улица, рядом с д. 15"
     },
     {
      "house": "Корпус 9",
      "status": "BUILDING",
      "quarter": "2027-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-9-v-zhk-8-marta/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-9-v-zhk-8-marta/",
+     "lat": 54.7795,
+     "lon": 55.964,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-64451001.jpg",
+     "address": "Ярмарочная улица, 17/1"
     },
     {
      "house": "Корпус 8",
      "status": "BUILDING",
      "quarter": "2027-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-8-v-zhk-8-marta/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-8-v-zhk-8-marta/",
+     "lat": 54.7802,
+     "lon": 55.9648,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-64450001.jpg",
+     "address": "Ярмарочная улица, 17/2"
     },
     {
      "house": "Корпус 12",
      "status": "BUILT",
      "quarter": "2025-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-12-v-zhk-8-marta/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-12-v-zhk-8-marta/",
+     "lat": 54.7804,
+     "lon": 55.9651,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-49370001.jpg",
+     "address": "Природная улица, рядом с д. 28/1"
     },
     {
      "house": "Корпус 11",
      "status": "BUILT",
      "quarter": "2025-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-11-v-zhk-8-marta/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-11-v-zhk-8-marta/",
+     "lat": 54.7813,
+     "lon": 55.9653,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-49372001.jpg",
+     "address": "Природная улица, 24"
     },
     {
      "house": "Корпус 7",
@@ -192,7 +212,10 @@
      "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-8-marta/"
     }
    ],
-   "builtQuarter": "2025-Q2"
+   "builtQuarter": "2025-Q2",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-49372001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://gkaci.ru/projects/8m"
   },
   {
    "id": "8-nebo",
@@ -430,7 +453,7 @@
    "developer": "Prime Development",
    "district": "Кировский р-н",
    "microdistrict": "Кузнецовский Затон",
-   "address": "Армавирская улица",
+   "address": "Армавирская улица, 1",
    "housingClass": "бизнес",
    "floors": "до 27 этажей",
    "status": "BUILT",
@@ -446,8 +469,8 @@
    "soldPercent": null,
    "salesStart": "26.07.2023",
    "note": null,
-   "lat": 54.6922,
-   "lon": 55.9876,
+   "lat": 54.6919,
+   "lon": 55.9877,
    "officialSite": "https://divo-residence.ru",
    "domrfUrl": null,
    "sources": [
@@ -478,10 +501,17 @@
      "house": "Дом 15а",
      "status": "BUILT",
      "quarter": "2026-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/dom-15a-v-zhk-divo-residence/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-15a-v-zhk-divo-residence/",
+     "lat": 54.6919,
+     "lon": 55.9877,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-53402001.jpg",
+     "address": "Армавирская улица, 1"
     }
    ],
-   "builtQuarter": "2026-Q2"
+   "builtQuarter": "2026-Q2",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-53402001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://divo-residence.ru"
   },
   {
    "id": "elementum",
@@ -492,7 +522,7 @@
    "developer": "СЗ СЗ и ТН",
    "district": "Кировский р-н",
    "microdistrict": "Зелёная Роща",
-   "address": "Бакалинская улица",
+   "address": "улица Менделеева, рядом с д. 128",
    "housingClass": "комфорт",
    "floors": "до 29 этажей",
    "status": "BUILT",
@@ -508,8 +538,8 @@
    "soldPercent": null,
    "salesStart": "08.08.2022",
    "note": null,
-   "lat": 54.7132,
-   "lon": 55.9996,
+   "lat": 54.7133,
+   "lon": 55.9978,
    "officialSite": "https://element-um.ru",
    "domrfUrl": null,
    "sources": [
@@ -540,13 +570,21 @@
      "house": "Корпус 4",
      "status": "BUILDING",
      "quarter": "2027-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-elementum/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-elementum/",
+     "lat": 54.7136,
+     "lon": 55.9985,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-47462001.jpg",
+     "address": "улица Менделеева, 128"
     },
     {
      "house": "Корпус 3",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-elementum/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-elementum/",
+     "lat": 54.7133,
+     "lon": 55.9978,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-47463001.jpg",
+     "address": "улица Менделеева, рядом с д. 128"
     },
     {
      "house": "Корпус 5",
@@ -561,7 +599,10 @@
      "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-elementum/"
     }
    ],
-   "builtQuarter": "2025-Q4"
+   "builtQuarter": "2025-Q4",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-47463001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://element-um.ru"
   },
   {
    "id": "kv-e7ff6632e9",
@@ -911,7 +952,7 @@
    "developer": "АО СЗ ИСК г. Уфы",
    "district": "Ленинский р-н",
    "microdistrict": null,
-   "address": "улица Майора Доставалова",
+   "address": "Садовничевская улица, 30",
    "housingClass": "комфорт",
    "floors": "до 26 этажей",
    "status": "PARTLY_BUILT",
@@ -927,8 +968,8 @@
    "soldPercent": null,
    "salesStart": "03.09.2026",
    "note": null,
-   "lat": 54.7693,
-   "lon": 55.9046,
+   "lat": 54.6129,
+   "lon": 56.098,
    "officialSite": "https://novaland.iskufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/73407",
    "sources": [
@@ -973,31 +1014,51 @@
      "house": "Литер 15",
      "status": "BUILT",
      "quarter": "2026-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/liter-15-v-zhk-novaland/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-15-v-zhk-novaland/",
+     "lat": 54.6129,
+     "lon": 56.098,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-61131001.jpg",
+     "address": "Садовничевская улица, 30"
     },
     {
      "house": "Литер 22",
      "status": "BUILT",
      "quarter": "2025-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/liter-22-v-zhk-novaland/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-22-v-zhk-novaland/",
+     "lat": 54.7669,
+     "lon": 55.8989,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-51241001.jpg",
+     "address": "Волжская улица, рядом с д. 77"
     },
     {
      "house": "Литер 18",
      "status": "BUILT",
      "quarter": "2025-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/liter-18-v-zhk-novaland/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-18-v-zhk-novaland/",
+     "lat": 54.7669,
+     "lon": 55.8989,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-50529001.jpg",
+     "address": "Волжская улица, рядом с д. 77"
     },
     {
      "house": "Литер 20",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-20-v-zhk-novaland/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-20-v-zhk-novaland/",
+     "lat": 54.7669,
+     "lon": 55.8989,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-50513001.jpg",
+     "address": "Волжская улица, рядом с д. 77"
     },
     {
      "house": "Литер 24",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-24-v-zhk-novaland/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-24-v-zhk-novaland/",
+     "lat": 54.769,
+     "lon": 55.9034,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-49747001.jpg",
+     "address": "улица Майора Доставалова, рядом с д. 3"
     },
     {
      "house": "Литер 12",
@@ -1021,7 +1082,11 @@
      "house": "Литер 12 квартал 21",
      "status": "BUILT",
      "quarter": "2025-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/liter-12-kvartal-21-v-zhk-novaland/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-12-kvartal-21-v-zhk-novaland/",
+     "lat": 54.7351,
+     "lon": 55.9587,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-50806001.jpg",
+     "address": "улица 50-летия Октября, рядом с д. 3В"
     },
     {
      "house": "Литер 21",
@@ -1114,7 +1179,10 @@
      "url": "https://ufa.1kvartal.ru/realty/liter-2-v-zhk-novaland/"
     }
    ],
-   "builtQuarter": "2026-Q2"
+   "builtQuarter": "2026-Q2",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-61131001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://novaland.iskufa.ru"
   },
   {
    "id": "kv-8d44150811",
@@ -1123,7 +1191,7 @@
    "developer": "СУ №1",
    "district": "Ленинский р-н",
    "microdistrict": null,
-   "address": "улица Султанова",
+   "address": "улица Султанова, 35",
    "status": "BUILDING",
    "completion": "2027-Q4",
    "housesTotal": 2,
@@ -1132,8 +1200,8 @@
    "nextDue": "2026-12",
    "builtAt": null,
    "apartments": null,
-   "lat": null,
-   "lon": null,
+   "lat": 54.7324,
+   "lon": 55.9268,
    "sources": [
     {
      "title": "ufa.1kvartal.ru",
@@ -1145,13 +1213,21 @@
      "house": "Дом 1",
      "status": "BUILDING",
      "quarter": "2027-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-the-sky/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-the-sky/",
+     "lat": 54.7327,
+     "lon": 55.9273,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-58368001.jpg",
+     "address": "улица Султанова, 35"
     },
     {
      "house": "Дом 2",
      "status": "BUILDING",
      "quarter": "2026-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-the-sky/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-the-sky/",
+     "lat": 54.7324,
+     "lon": 55.9268,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-53141001.jpg",
+     "address": "улица Султанова, 35"
     }
    ],
    "chats": [
@@ -1170,7 +1246,9 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-53141001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "tau-house",
@@ -1253,7 +1331,7 @@
    "developer": "Садовое кольцо",
    "district": "Кировский р-н",
    "microdistrict": "Зелёная Роща",
-   "address": null,
+   "address": "Коровий спуск, 5",
    "housingClass": "комфорт",
    "floors": "до 29 этажей",
    "status": "PARTLY_BUILT",
@@ -1269,8 +1347,8 @@
    "soldPercent": 75.0,
    "salesStart": "14.06.2022",
    "note": "Срок переносили: на 3 месяца, с 09.2026 на 12.2026 (1 дом из 1)",
-   "lat": 54.7097,
-   "lon": 56.0117,
+   "lat": 54.7099,
+   "lon": 56.0126,
    "officialSite": "https://sadovoe-kolco.ru/projects/ufa/terlepark",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/51915",
    "sources": [
@@ -1301,16 +1379,27 @@
      "house": "Дом 2",
      "status": "BUILDING",
      "quarter": "2026-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-terle-park/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-terle-park/",
+     "lat": 54.7099,
+     "lon": 56.0126,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-51915001.jpg",
+     "address": "Коровий спуск, 5"
     },
     {
      "house": "Дом 1",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-terle-park/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-terle-park/",
+     "lat": 54.7092,
+     "lon": 56.0109,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-46557001.jpg",
+     "address": "улица Авроры, рядом с д. 18/1"
     }
    ],
-   "builtQuarter": "2025-Q4"
+   "builtQuarter": "2025-Q4",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-51915001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://sadovoe-kolco.ru/projects/ufa/terlepark"
   },
   {
    "id": "aviator",
@@ -1724,7 +1813,7 @@
    "developer": "ДОМ-ИНВЕСТИЦИИ",
    "district": "Октябрьский р-н",
    "microdistrict": null,
-   "address": "улица Адмирала Макарова",
+   "address": "улица Генерала Панфилова, рядом с д. 9",
    "status": "PARTLY_BUILT",
    "completion": "2026-Q4",
    "housesTotal": 5,
@@ -1733,8 +1822,8 @@
    "nextDue": "2026-12",
    "builtAt": null,
    "apartments": null,
-   "lat": null,
-   "lon": null,
+   "lat": 54.7956,
+   "lon": 56.0571,
    "sources": [
     {
      "title": "ufa.1kvartal.ru",
@@ -1746,19 +1835,31 @@
      "house": "Корпус 2",
      "status": "BUILDING",
      "quarter": "2026-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-apartamenty-ideja/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-apartamenty-ideja/",
+     "lat": 54.7956,
+     "lon": 56.0571,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-56930001.jpg",
+     "address": "улица Генерала Панфилова, рядом с д. 9"
     },
     {
      "house": "Корпус 3",
      "status": "BUILT",
      "quarter": "2026-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-apartamenty-ideja/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-apartamenty-ideja/",
+     "lat": 54.7956,
+     "lon": 56.0571,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-56928001.jpg",
+     "address": "улица Генерала Панфилова, рядом с д. 9"
     },
     {
      "house": "Корпус 5",
      "status": "BUILDING",
      "quarter": "2026-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-5-v-zhk-apartamenty-ideja/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-5-v-zhk-apartamenty-ideja/",
+     "lat": 54.7956,
+     "lon": 56.0571,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-56929001.jpg",
+     "address": "улица Генерала Панфилова, рядом с д. 9"
     },
     {
      "house": "Корпус 1",
@@ -1775,7 +1876,9 @@
    ],
    "chats": [],
    "verified": false,
-   "builtQuarter": "2026-Q1"
+   "builtQuarter": "2026-Q1",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-56930001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "kv-e8aebdeb69",
@@ -1784,7 +1887,7 @@
    "developer": null,
    "district": "Калининский р-н",
    "microdistrict": "Инорс",
-   "address": "улица Ферина",
+   "address": "улица Ферина, 15 к2",
    "status": "BUILT",
    "completion": "2025-Q2",
    "housesTotal": 1,
@@ -1793,8 +1896,8 @@
    "nextDue": null,
    "builtAt": null,
    "apartments": null,
-   "lat": null,
-   "lon": null,
+   "lat": 54.7827,
+   "lon": 56.1317,
    "sources": [
     {
      "title": "ufa.1kvartal.ru",
@@ -1806,12 +1909,18 @@
      "house": "Корпус 2",
      "status": "BUILT",
      "quarter": "2025-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-apartamenty-ferin/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-apartamenty-ferin/",
+     "lat": 54.7827,
+     "lon": 56.1317,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-58990001.jpg",
+     "address": "улица Ферина, 15 к2"
     }
    ],
    "chats": [],
    "verified": false,
-   "builtQuarter": "2025-Q2"
+   "builtQuarter": "2025-Q2",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-58990001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "arbat",
@@ -2055,7 +2164,7 @@
    "developer": "СУ №1",
    "district": "Ленинский р-н",
    "microdistrict": "Затон",
-   "address": "улица Сержанта Пашкова",
+   "address": "улица Лётчиков, 2/10",
    "housingClass": "комфорт",
    "floors": "до 27 этажей",
    "status": "PARTLY_BUILT",
@@ -2071,8 +2180,8 @@
    "soldPercent": 75.0,
    "salesStart": "19.10.2023",
    "note": null,
-   "lat": 54.7944,
-   "lon": 55.8597,
+   "lat": 54.7933,
+   "lon": 55.8601,
    "officialSite": "https://veter-ufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/55049",
    "sources": [
@@ -2103,16 +2212,27 @@
      "house": "Корпус 2",
      "status": "BUILT",
      "quarter": "2026-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-veter/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-veter/",
+     "lat": 54.7933,
+     "lon": 55.8601,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-55048001.jpg",
+     "address": "улица Лётчиков, 2/10"
     },
     {
      "house": "Корпус 1",
      "status": "BUILDING",
      "quarter": "2027-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-veter/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-veter/",
+     "lat": 54.7943,
+     "lon": 55.8595,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-55049001.jpg",
+     "address": "улица Сержанта Пашкова, 5"
     }
    ],
-   "builtQuarter": "2026-Q2"
+   "builtQuarter": "2026-Q2",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-55048001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://veter-ufa.ru"
   },
   {
    "id": "aurika",
@@ -2365,7 +2485,7 @@
    "developer": "ООО СЗ ФЖС — УФА №1",
    "district": "Советский р-н",
    "microdistrict": "Зелёная Роща",
-   "address": "Красноводская улица",
+   "address": "Красноводская улица, 18",
    "status": "BUILDING",
    "completion": "2026-Q4",
    "housesTotal": 1,
@@ -2374,8 +2494,8 @@
    "nextDue": "2026-12",
    "builtAt": null,
    "apartments": null,
-   "lat": null,
-   "lon": null,
+   "lat": 54.7172,
+   "lon": 56.0003,
    "sources": [
     {
      "title": "ufa.1kvartal.ru",
@@ -2387,11 +2507,17 @@
      "house": "Дом 18",
      "status": "BUILDING",
      "quarter": "2026-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/dom-18-v-zhk-bibliotechnyj/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-18-v-zhk-bibliotechnyj/",
+     "lat": 54.7172,
+     "lon": 56.0003,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-60909001.jpg",
+     "address": "Красноводская улица, 18"
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-60909001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "bio-park",
@@ -2447,7 +2573,7 @@
    "developer": "Талан",
    "district": "Октябрьский р-н",
    "microdistrict": "Глумилино",
-   "address": "улица Клавдии Абрамовой",
+   "address": "улица 50 лет СССР, 43Б",
    "housingClass": "комфорт",
    "floors": "до 26 этажей",
    "status": "PARTLY_BUILT",
@@ -2463,8 +2589,8 @@
    "soldPercent": 12.0,
    "salesStart": "21.06.2023",
    "note": null,
-   "lat": 54.7505,
-   "lon": 56.0226,
+   "lat": 54.7485,
+   "lon": 56.0221,
    "officialSite": "https://talan.ru/ufa/apartment-complex/bionika-park",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/52697",
    "sources": [
@@ -2495,16 +2621,27 @@
      "house": "Корпус 1",
      "status": "BUILT",
      "quarter": "2026-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-bionika-park/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-bionika-park/",
+     "lat": 54.7485,
+     "lon": 56.0221,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-52696001.jpg",
+     "address": "улица 50 лет СССР, 43Б"
     },
     {
      "house": "Корпус 2",
      "status": "BUILDING",
      "quarter": "2026-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-bionika-park/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-bionika-park/",
+     "lat": 54.7485,
+     "lon": 56.0221,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-52697001.jpg",
+     "address": "улица 50 лет СССР, 43Б"
     }
    ],
-   "builtQuarter": "2026-Q1"
+   "builtQuarter": "2026-Q1",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-52697001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://talan.ru/ufa/apartment-complex/bionika-park"
   },
   {
    "id": "biosfera",
@@ -3649,7 +3786,7 @@
    "developer": "DARS Development",
    "district": "Дёмский р-н",
    "microdistrict": null,
-   "address": "улица Ивана Спатара",
+   "address": "улица Ивана Спатара, рядом с д. 16",
    "housingClass": "комфорт",
    "floors": "до 25 этажей",
    "status": "PARTLY_BUILT",
@@ -3665,8 +3802,8 @@
    "soldPercent": 44.1,
    "salesStart": "31.05.2019",
    "note": "Срок переносили: на 3 месяца, с 03.2027 на 06.2027 (1 дом из 5)",
-   "lat": 54.7392,
-   "lon": 55.815,
+   "lat": 54.7396,
+   "lon": 55.8166,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/72549",
    "sources": [
@@ -3697,61 +3834,101 @@
      "house": "Дом 7.10",
      "status": "BUILDING",
      "quarter": "2028-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/dom-7-10-v-zhk-gorod-prirody/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-7-10-v-zhk-gorod-prirody/",
+     "lat": 54.7398,
+     "lon": 55.807,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-72548001.jpg",
+     "address": null
     },
     {
      "house": "Дом 7.11",
      "status": "BUILDING",
      "quarter": "2028-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/dom-7-11-v-zhk-gorod-prirody/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-7-11-v-zhk-gorod-prirody/",
+     "lat": 54.7395,
+     "lon": 55.8058,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-72549001.jpg",
+     "address": null
     },
     {
      "house": "Дом 11.1",
      "status": "BUILDING",
      "quarter": "2029-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/dom-11-1-v-zhk-gorod-prirody/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-11-1-v-zhk-gorod-prirody/",
+     "lat": 54.7391,
+     "lon": 55.808,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-72459001.jpg",
+     "address": "Ольховая улица, рядом с д. 9В"
     },
     {
      "house": "Дом 11",
      "status": "BUILDING",
      "quarter": "2028-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/dom-11-v-zhk-gorod-prirody/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-11-v-zhk-gorod-prirody/",
+     "lat": 54.7336,
+     "lon": 55.8184,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-64170001.jpg",
+     "address": "улица Романовка, 1А"
     },
     {
      "house": "Дом 12",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/dom-12-v-zhk-gorod-prirody/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-12-v-zhk-gorod-prirody/",
+     "lat": 54.7381,
+     "lon": 55.8165,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-61862001.jpg",
+     "address": "Ольховая улица, 29"
     },
     {
      "house": "Дом 13",
      "status": "BUILDING",
      "quarter": "2027-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/dom-13-v-zhk-gorod-prirody/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-13-v-zhk-gorod-prirody/",
+     "lat": 54.7396,
+     "lon": 55.8166,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-61289001.jpg",
+     "address": "улица Ивана Спатара, рядом с д. 16"
     },
     {
      "house": "Дом 18",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/dom-18-v-zhk-gorod-prirody/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-18-v-zhk-gorod-prirody/",
+     "lat": 54.7399,
+     "lon": 55.8025,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-59851001.jpg",
+     "address": "улица Ивана Спатара, 3"
     },
     {
      "house": "Дом 6",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/dom-6-v-zhk-gorod-prirody/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-6-v-zhk-gorod-prirody/",
+     "lat": 54.7396,
+     "lon": 55.8019,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-59849001.jpg",
+     "address": null
     },
     {
      "house": "Дом 15",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/dom-15-v-zhk-gorod-prirody/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-15-v-zhk-gorod-prirody/",
+     "lat": 54.7396,
+     "lon": 55.8166,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-59622001.jpg",
+     "address": "улица Ивана Спатара, рядом с д. 16"
     },
     {
      "house": "Дом 16",
      "status": "BUILT",
      "quarter": "2025-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/dom-16-v-zhk-gorod-prirody/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-16-v-zhk-gorod-prirody/",
+     "lat": 54.7383,
+     "lon": 55.8178,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-58887001.jpg",
+     "address": "Ольховая улица, 31"
     },
     {
      "house": "Дом 14",
@@ -3820,7 +3997,9 @@
      "url": "https://ufa.1kvartal.ru/realty/dom-7-v-zhk-gorod-prirody/"
     }
    ],
-   "builtQuarter": "2025-Q4"
+   "builtQuarter": "2025-Q4",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-61289001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "grand-avenyu",
@@ -4092,7 +4271,7 @@
    "developer": "ООО СЗ ПРОФ-МАСТЕР",
    "district": "Кировский р-н",
    "microdistrict": "Кузнецовский Затон",
-   "address": "улица Пугачёва",
+   "address": "Бородинская улица, рядом с д. 20/1",
    "status": "BUILDING",
    "completion": "2026-Q3",
    "housesTotal": 1,
@@ -4101,8 +4280,8 @@
    "nextDue": "2026-09",
    "builtAt": null,
    "apartments": null,
-   "lat": null,
-   "lon": null,
+   "lat": 54.6863,
+   "lon": 55.9839,
    "sources": [
     {
      "title": "ufa.1kvartal.ru",
@@ -4114,11 +4293,17 @@
      "house": "Корпус 2",
      "status": "BUILDING",
      "quarter": "2026-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-dom-na-borodinskoj/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-dom-na-borodinskoj/",
+     "lat": 54.6863,
+     "lon": 55.9839,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-53806001.jpg",
+     "address": "Бородинская улица, рядом с д. 20/1"
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-53806001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "kv-6c5d4371c7",
@@ -4127,7 +4312,7 @@
    "developer": "АО СЗ ИСК г. Уфы",
    "district": "Ленинский р-н",
    "microdistrict": null,
-   "address": "улица Чернышевского",
+   "address": "улица Чернышевского, рядом с д. 63",
    "status": "BUILDING",
    "completion": "2026-Q4",
    "housesTotal": 1,
@@ -4136,8 +4321,8 @@
    "nextDue": "2026-12",
    "builtAt": null,
    "apartments": null,
-   "lat": null,
-   "lon": null,
+   "lat": 54.73,
+   "lon": 55.9409,
    "sources": [
     {
      "title": "ufa.1kvartal.ru",
@@ -4149,11 +4334,17 @@
      "house": "Дом 1",
      "status": "BUILDING",
      "quarter": "2026-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-dom-po-chernyshevskogo/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-dom-po-chernyshevskogo/",
+     "lat": 54.73,
+     "lon": 55.9409,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-60575001.jpg",
+     "address": "улица Чернышевского, рядом с д. 63"
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-60575001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "kv-5311157497",
@@ -4162,7 +4353,7 @@
    "developer": "ООО СЗ ТРАСТ-ИНВЕСТ",
    "district": "Советский р-н",
    "microdistrict": "Зелёная Роща",
-   "address": "улица Минигали Губайдуллина",
+   "address": "улица Минигали Губайдуллина, 8/1",
    "status": "BUILT",
    "completion": "2025-Q2",
    "housesTotal": 1,
@@ -4171,8 +4362,8 @@
    "nextDue": null,
    "builtAt": null,
    "apartments": null,
-   "lat": null,
-   "lon": null,
+   "lat": 54.7235,
+   "lon": 55.9977,
    "sources": [
     {
      "title": "ufa.1kvartal.ru",
@@ -4184,12 +4375,18 @@
      "house": "Дом 8",
      "status": "BUILT",
      "quarter": "2025-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/dom-8-v-zhk-dom-u-parka/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-8-v-zhk-dom-u-parka/",
+     "lat": 54.7235,
+     "lon": 55.9977,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-42335001.jpg",
+     "address": "улица Минигали Губайдуллина, 8/1"
     }
    ],
    "chats": [],
    "verified": false,
-   "builtQuarter": "2025-Q2"
+   "builtQuarter": "2025-Q2",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-42335001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "dostoevskij",
@@ -4350,7 +4547,7 @@
    "developer": "ПромСтройМонтаж",
    "district": "Кировский р-н",
    "microdistrict": "Зелёная Роща",
-   "address": "улица Менделеева",
+   "address": "улица Менделеева, 134",
    "status": "BUILT",
    "completion": "2025-Q3",
    "housesTotal": 1,
@@ -4359,8 +4556,8 @@
    "nextDue": null,
    "builtAt": null,
    "apartments": null,
-   "lat": null,
-   "lon": null,
+   "lat": 54.7168,
+   "lon": 56.0097,
    "sources": [
     {
      "title": "ufa.1kvartal.ru",
@@ -4372,12 +4569,18 @@
      "house": "Дом 134",
      "status": "BUILT",
      "quarter": "2025-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/dom-134-v-zhk-zelenaja-roshha/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-134-v-zhk-zelenaja-roshha/",
+     "lat": 54.7168,
+     "lon": 56.0097,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-43700001.jpg",
+     "address": "улица Менделеева, 134"
     }
    ],
    "chats": [],
    "verified": false,
-   "builtQuarter": "2025-Q3"
+   "builtQuarter": "2025-Q3",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-43700001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "zapadnyj-zaton",
@@ -4621,7 +4824,7 @@
    "developer": "Талан",
    "district": "Кировский р-н",
    "microdistrict": "Зелёная Роща",
-   "address": "улица Менделеева",
+   "address": "улица Авроры, 30",
    "housingClass": "комфорт",
    "floors": "до 26 этажей",
    "status": "BUILT",
@@ -4637,8 +4840,8 @@
    "soldPercent": null,
    "salesStart": "22.06.2020",
    "note": null,
-   "lat": 54.7161,
-   "lon": 56.0056,
+   "lat": 54.715,
+   "lon": 56.0043,
    "officialSite": null,
    "domrfUrl": null,
    "sources": [
@@ -4669,16 +4872,26 @@
      "house": "Корпус 1",
      "status": "BUILT",
      "quarter": "2025-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-znakovyj-kvartal-kondi-nova/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-znakovyj-kvartal-kondi-nova/",
+     "lat": 54.7158,
+     "lon": 56.0042,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-65982001.jpg",
+     "address": "улица Менделеева, 132"
     },
     {
      "house": "Корпус 2",
      "status": "BUILT",
      "quarter": "2025-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-znakovyj-kvartal-kondi-nova/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-znakovyj-kvartal-kondi-nova/",
+     "lat": 54.715,
+     "lon": 56.0043,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-48359001.jpg",
+     "address": "улица Авроры, 30"
     }
    ],
-   "builtQuarter": "2025-Q3"
+   "builtQuarter": "2025-Q3",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-48359001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "zolotoj-bereg",
@@ -4687,7 +4900,7 @@
    "developer": "Океан",
    "district": null,
    "microdistrict": null,
-   "address": "ул. Бельская",
+   "address": "Прибельская улица, рядом с д. 34",
    "housingClass": "комфорт",
    "floors": null,
    "status": "BUILT",
@@ -4703,8 +4916,8 @@
    "soldPercent": null,
    "salesStart": null,
    "note": null,
-   "lat": 54.6869,
-   "lon": 55.9561,
+   "lat": 54.6868,
+   "lon": 55.9569,
    "officialSite": null,
    "domrfUrl": null,
    "sources": [
@@ -4720,7 +4933,11 @@
      "house": "Дом 32/1",
      "status": "BUILT",
      "quarter": "2025-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/dom-32-1-v-zhk-apartamenty-zolotoj-bereg/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-32-1-v-zhk-apartamenty-zolotoj-bereg/",
+     "lat": 54.6868,
+     "lon": 55.9569,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-52770001.jpg",
+     "address": "Прибельская улица, рядом с д. 34"
     },
     {
      "house": "Дом 34",
@@ -4735,7 +4952,9 @@
      "url": "https://ufa.1kvartal.ru/realty/dom-32-v-zhk-apartamenty-zolotoj-bereg/"
     }
    ],
-   "builtQuarter": "2025-Q3"
+   "builtQuarter": "2025-Q3",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-52770001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "zorge-park-3",
@@ -5241,7 +5460,7 @@
    "developer": "АО СЗ ИСК г. Уфы",
    "district": "Калининский р-н",
    "microdistrict": "Зелёная Роща",
-   "address": "Амурская улица",
+   "address": "Айская улица, 49",
    "housingClass": "комфорт",
    "floors": "до 25 этажей",
    "status": "PARTLY_BUILT",
@@ -5257,8 +5476,8 @@
    "soldPercent": 32.0,
    "salesStart": "28.01.2022",
    "note": null,
-   "lat": 54.7224,
-   "lon": 55.9725,
+   "lat": 54.7227,
+   "lon": 55.9749,
    "officialSite": "https://xn--80apg1alg.xn--p1ai/novostrojki-ot-zastrojshchika/zhk-yondoz",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/66570",
    "sources": [
@@ -5303,13 +5522,21 @@
      "house": "Дом 5",
      "status": "BUILDING",
      "quarter": "2027-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/dom-5-v-zhk-jondoz/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-5-v-zhk-jondoz/",
+     "lat": 54.7225,
+     "lon": 55.9708,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-66570001.jpg",
+     "address": "Новомостовая улица, 60"
     },
     {
      "house": "Дом 6",
      "status": "BUILT",
      "quarter": "2026-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/dom-6-v-zhk-jondoz/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-6-v-zhk-jondoz/",
+     "lat": 54.7227,
+     "lon": 55.9749,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-48073001.jpg",
+     "address": "Айская улица, 49"
     },
     {
      "house": "Дом 2",
@@ -5336,7 +5563,10 @@
      "url": "https://ufa.1kvartal.ru/realty/dom-4-v-zhk-jondoz/"
     }
    ],
-   "builtQuarter": "2026-Q1"
+   "builtQuarter": "2026-Q1",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-48073001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://xn--80apg1alg.xn--p1ai/novostrojki-ot-zastrojshchika/zhk-yondoz"
   },
   {
    "id": "jort",
@@ -5491,7 +5721,7 @@
    "developer": "ПСК-6",
    "district": null,
    "microdistrict": null,
-   "address": "ул. Максима Горького",
+   "address": "улица Валерия Лесунова, 20",
    "housingClass": "комфорт",
    "floors": null,
    "status": "BUILT",
@@ -5507,8 +5737,8 @@
    "soldPercent": null,
    "salesStart": null,
    "note": null,
-   "lat": 54.8248,
-   "lon": 56.0687,
+   "lat": 54.7767,
+   "lon": 56.1378,
    "officialSite": null,
    "domrfUrl": null,
    "sources": [
@@ -5553,7 +5783,11 @@
      "house": "Литер 8",
      "status": "BUILT",
      "quarter": "2026-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/liter-8-v-zhk-kvartal-mira-2/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-8-v-zhk-kvartal-mira-2/",
+     "lat": 54.7767,
+     "lon": 56.1378,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-49305001.jpg",
+     "address": "улица Валерия Лесунова, 20"
     },
     {
      "house": "Литер 9",
@@ -5622,7 +5856,9 @@
      "url": "https://ufa.1kvartal.ru/realty/liter-4-v-zhk-kvartal-mira-2/"
     }
    ],
-   "builtQuarter": "2026-Q1"
+   "builtQuarter": "2026-Q1",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-49305001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "kvartal-novatorov-novaya-dema",
@@ -5950,7 +6186,7 @@
    "developer": "КПД-ДЕВЕЛОПМЕНТ",
    "district": null,
    "microdistrict": null,
-   "address": null,
+   "address": "Исследовательская улица, рядом с д. 34",
    "housingClass": "эконом",
    "floors": null,
    "status": "BUILT",
@@ -5966,8 +6202,8 @@
    "soldPercent": null,
    "salesStart": null,
    "note": null,
-   "lat": 54.7176,
-   "lon": 55.8456,
+   "lat": 54.718,
+   "lon": 55.8446,
    "officialSite": null,
    "domrfUrl": null,
    "sources": [
@@ -5983,16 +6219,26 @@
      "house": "Корпус 2",
      "status": "BUILT",
      "quarter": "2026-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-novaja-dema-kvartal-chempionov/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-novaja-dema-kvartal-chempionov/",
+     "lat": 54.7176,
+     "lon": 55.8456,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-56017001.jpg",
+     "address": "улица Генерала Кусимова, рядом с д. 20"
     },
     {
      "house": "Корпус 1",
      "status": "BUILT",
      "quarter": "2026-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-novaja-dema-kvartal-chempionov/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-novaja-dema-kvartal-chempionov/",
+     "lat": 54.718,
+     "lon": 55.8446,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-56018001.jpg",
+     "address": "Исследовательская улица, рядом с д. 34"
     }
    ],
-   "builtQuarter": "2026-Q1"
+   "builtQuarter": "2026-Q1",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-56018001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "kvartal-entuziastov",
@@ -6357,7 +6603,7 @@
    "developer": "Prime Development",
    "district": "Ленинский р-н",
    "microdistrict": "Затон",
-   "address": null,
+   "address": "улица Шмидта, 164",
    "housingClass": "комфорт",
    "floors": "до 28 этажей",
    "status": "PARTLY_BUILT",
@@ -6373,7 +6619,7 @@
    "soldPercent": 25.7,
    "salesStart": "20.05.2024",
    "note": null,
-   "lat": 54.7894,
+   "lat": 54.7893,
    "lon": 55.8686,
    "officialSite": "https://cvet-ufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/59615",
@@ -6390,22 +6636,37 @@
      "house": "Дом 2",
      "status": "BUILDING",
      "quarter": "2028-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-krasochnyj-kvartal-cvet/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-krasochnyj-kvartal-cvet/",
+     "lat": 54.7893,
+     "lon": 55.8686,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-59614001.jpg",
+     "address": "улица Шмидта, 164"
     },
     {
      "house": "Дом 1",
      "status": "BUILDING",
      "quarter": "2029-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-krasochnyj-kvartal-cvet/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-krasochnyj-kvartal-cvet/",
+     "lat": 54.7893,
+     "lon": 55.8686,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-59615001.jpg",
+     "address": "улица Шмидта, 164"
     },
     {
      "house": "Дом 3",
      "status": "BUILT",
      "quarter": "2026-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/dom-3-v-zhk-krasochnyj-kvartal-cvet/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-3-v-zhk-krasochnyj-kvartal-cvet/",
+     "lat": 54.7893,
+     "lon": 55.8686,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-59613001.jpg",
+     "address": "улица Шмидта, 164"
     }
    ],
-   "builtQuarter": "2026-Q2"
+   "builtQuarter": "2026-Q2",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-59613001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://cvet-ufa.ru"
   },
   {
    "id": "kristall",
@@ -6416,7 +6677,7 @@
    "developer": "СУ №1",
    "district": "Советский р-н",
    "microdistrict": null,
-   "address": "улица Братьев Кадомцевых",
+   "address": "улица Братьев Кадомцевых, 17",
    "housingClass": "бизнес",
    "floors": "до 27 этажей",
    "status": "BUILT",
@@ -6432,8 +6693,8 @@
    "soldPercent": null,
    "salesStart": "02.12.2022",
    "note": null,
-   "lat": 54.7512,
-   "lon": 55.9955,
+   "lat": 54.7511,
+   "lon": 55.9954,
    "officialSite": "https://lecristal.ru",
    "domrfUrl": null,
    "sources": [
@@ -6464,10 +6725,18 @@
      "house": "Дом 1",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-le-cristal/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-le-cristal/",
+     "lat": 54.7511,
+     "lon": 55.9954,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-49279001.jpg",
+     "address": "улица Братьев Кадомцевых, 17"
     }
    ],
-   "builtQuarter": "2025-Q4"
+   "builtQuarter": "2025-Q4",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-49279001.jpg",
+   "ac": "CENTRAL",
+   "acSource": "https://lecristal.ru",
+   "acNote": "gallery_tech\"> Прохлада и свежесть в знойные летние дни бе"
   },
   {
    "id": "krylya",
@@ -7152,7 +7421,7 @@
    "developer": "Гранель",
    "district": "Советский р-н",
    "microdistrict": "Зелёная Роща",
-   "address": null,
+   "address": "улица Менделеева, рядом с д. 158",
    "housingClass": "комфорт",
    "floors": "до 24 этажей",
    "status": "BUILDING",
@@ -7168,8 +7437,8 @@
    "soldPercent": 49.0,
    "salesStart": "04.10.2023",
    "note": "Срок переносили: на 3 месяца, с 09.2026 на 12.2026 (1 дом из 1)",
-   "lat": 54.7244,
-   "lon": 56.0229,
+   "lat": 54.7246,
+   "lon": 56.0225,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/54678",
    "sources": [
@@ -7200,9 +7469,15 @@
      "house": "Дом 158",
      "status": "BUILDING",
      "quarter": "2026-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/dom-158-v-zhk-lesnaja-simfonija/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-158-v-zhk-lesnaja-simfonija/",
+     "lat": 54.7246,
+     "lon": 56.0225,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-54678001.jpg",
+     "address": "улица Менделеева, рядом с д. 158"
     }
-   ]
+   ],
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-54678001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "lesnoe-ozherele",
@@ -7499,7 +7774,7 @@
    "developer": "Новое время Девелопмент",
    "district": "Ленинский р-н",
    "microdistrict": "Затон",
-   "address": "улица Шмидта",
+   "address": "улица Ахметова, 296/3",
    "housingClass": "комфорт",
    "floors": "до 20 этажей",
    "status": "PARTLY_BUILT",
@@ -7515,7 +7790,7 @@
    "soldPercent": null,
    "salesStart": "04.03.2024",
    "note": null,
-   "lat": 54.7813,
+   "lat": 54.781,
    "lon": 55.8909,
    "officialSite": "https://gk-matur.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/73305",
@@ -7532,22 +7807,37 @@
      "house": "Корпус 3",
      "status": "BUILDING",
      "quarter": "2028-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-matur/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-matur/",
+     "lat": 54.7137,
+     "lon": 55.9755,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-67636001.jpg",
+     "address": "улица Бехтерева, рядом с д. 16/2"
     },
     {
      "house": "Корпус 2",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-matur/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-matur/",
+     "lat": 54.7815,
+     "lon": 55.8898,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-58119001.jpg",
+     "address": "улица Ахметова, 296/1"
     },
     {
      "house": "Корпус 1",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-matur/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-matur/",
+     "lat": 54.781,
+     "lon": 55.8909,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-58117001.jpg",
+     "address": "улица Ахметова, 296/3"
     }
    ],
-   "builtQuarter": "2025-Q4"
+   "builtQuarter": "2025-Q4",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-58117001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://gk-matur.ru"
   },
   {
    "id": "mayak",
@@ -7820,7 +8110,7 @@
    "developer": "Крупнопанельное Домостроение",
    "district": "Советский р-н",
    "microdistrict": "Молодёжный",
-   "address": null,
+   "address": "Владивостокская улица, рядом с д. 4А",
    "housingClass": "эконом",
    "floors": "до 22 этажей",
    "status": "PARTLY_BUILT",
@@ -7836,8 +8126,8 @@
    "soldPercent": null,
    "salesStart": "19.10.2022",
    "note": null,
-   "lat": 54.7327,
-   "lon": 55.9886,
+   "lat": 54.7322,
+   "lon": 55.9899,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/59786",
    "sources": [
@@ -7868,19 +8158,31 @@
      "house": "Литера 16, блок-секция Блок Секции Г, Д",
      "status": "BUILT",
      "quarter": "2025-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/litera-16-blok-sekcija-blok-sekcii-g-d-v-zhk-meredian-2/"
+     "url": "https://ufa.1kvartal.ru/realty/litera-16-blok-sekcija-blok-sekcii-g-d-v-zhk-meredian-2/",
+     "lat": 54.7317,
+     "lon": 55.9923,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-7383001.jpg",
+     "address": "Революционная улица, рядом с д. 166"
     },
     {
      "house": "Литера 8",
      "status": "BUILT",
      "quarter": "2026-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/litera-8-v-zhk-meredian/"
+     "url": "https://ufa.1kvartal.ru/realty/litera-8-v-zhk-meredian/",
+     "lat": 54.7322,
+     "lon": 55.9899,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-59786001.jpg",
+     "address": "Владивостокская улица, рядом с д. 4А"
     },
     {
      "house": "Литера 16, блок-секция Блок Секции «Г»,»Д»",
      "status": "BUILT",
      "quarter": "2025-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/litera-16-blok-sekcija-blok-sekcii-g-d-v-zhk-meredian/"
+     "url": "https://ufa.1kvartal.ru/realty/litera-16-blok-sekcija-blok-sekcii-g-d-v-zhk-meredian/",
+     "lat": 54.7317,
+     "lon": 55.9923,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-7383001.jpg",
+     "address": "Революционная улица, рядом с д. 166"
     },
     {
      "house": "Литера 7",
@@ -7913,7 +8215,9 @@
      "url": "https://ufa.1kvartal.ru/realty/litera-10-v-zhk-meredian/"
     }
    ],
-   "builtQuarter": "2026-Q1"
+   "builtQuarter": "2026-Q1",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-59786001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "mechtatelej",
@@ -7922,7 +8226,7 @@
    "developer": "СЗ Новый дом",
    "district": "Дёмский р-н",
    "microdistrict": "Дёма",
-   "address": null,
+   "address": "Дагестанская улица, рядом с д. 12",
    "housingClass": "эконом",
    "floors": "до 14 этажей",
    "status": "PARTLY_BUILT",
@@ -7938,8 +8242,8 @@
    "soldPercent": 51.0,
    "salesStart": "07.11.2023",
    "note": "Срок переносили: на 3 месяца, с 09.2026 на 12.2026 (1 дом из 1)",
-   "lat": 54.7103,
-   "lon": 55.8421,
+   "lat": 54.7132,
+   "lon": 55.8452,
    "officialSite": "https://мечтателей.рф",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/55385",
    "sources": [
@@ -7955,28 +8259,47 @@
      "house": "Корпус 1",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-mechtatelej/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-mechtatelej/",
+     "lat": 54.712,
+     "lon": 55.8449,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-55383001.jpg",
+     "address": "улица Мечтателей, 10/1"
     },
     {
      "house": "Корпус 2",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-mechtatelej/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-mechtatelej/",
+     "lat": 54.7126,
+     "lon": 55.8436,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-55388001.jpg",
+     "address": "улица Мечтателей, 10"
     },
     {
      "house": "Корпус 4",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-mechtatelej/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-mechtatelej/",
+     "lat": 54.7132,
+     "lon": 55.8452,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-55385001.jpg",
+     "address": "Дагестанская улица, рядом с д. 12"
     },
     {
      "house": "Корпус 3",
      "status": "BUILT",
      "quarter": "2025-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-mechtatelej/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-mechtatelej/",
+     "lat": 54.7102,
+     "lon": 55.8421,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-55377001.jpg",
+     "address": "Дагестанская улица, 8"
     }
    ],
-   "builtQuarter": "2025-Q4"
+   "builtQuarter": "2025-Q4",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-55385001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://xn--80ajbaukd3cb1c.xn--p1ai"
   },
   {
    "id": "kv-23fe055fca",
@@ -7994,8 +8317,8 @@
    "nextDue": null,
    "builtAt": null,
    "apartments": null,
-   "lat": null,
-   "lon": null,
+   "lat": 54.7571,
+   "lon": 55.8249,
    "sources": [
     {
      "title": "ufa.1kvartal.ru",
@@ -8007,12 +8330,18 @@
      "house": "Дом 1",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-milovskie-prostory/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-milovskie-prostory/",
+     "lat": 54.7571,
+     "lon": 55.8249,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-53350001.jpg",
+     "address": null
     }
    ],
    "chats": [],
    "verified": false,
-   "builtQuarter": "2025-Q4"
+   "builtQuarter": "2025-Q4",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-53350001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "ministr",
@@ -8021,7 +8350,7 @@
    "developer": "Сармат",
    "district": "Ленинский р-н",
    "microdistrict": null,
-   "address": "Сенная улица",
+   "address": "Аральская улица, 11Б",
    "housingClass": "бизнес",
    "floors": "до 4 этажей",
    "status": "BUILDING",
@@ -8048,7 +8377,9 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "photo": null,
+   "ac": "UNKNOWN"
   },
   {
    "id": "mir",
@@ -8409,7 +8740,7 @@
    "developer": "СУ-10",
    "district": "Кировский р-н",
    "microdistrict": "Зелёная Роща",
-   "address": "переулок Некрасова",
+   "address": "улица Софьи Перовской, 22",
    "housingClass": "комфорт",
    "floors": "до 33 этажей",
    "status": "PARTLY_BUILT",
@@ -8426,7 +8757,7 @@
    "salesStart": "21.06.2023",
    "note": null,
    "lat": 54.7005,
-   "lon": 55.978,
+   "lon": 55.9792,
    "officialSite": "https://nekrasovskii-prostor.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/52684",
    "sources": [
@@ -8457,19 +8788,31 @@
      "house": "Корпус 3",
      "status": "BUILT",
      "quarter": "2026-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-nekrasovskij-prostor/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-nekrasovskij-prostor/",
+     "lat": 54.7005,
+     "lon": 55.9792,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-52682001.jpg",
+     "address": "улица Софьи Перовской, 22"
     },
     {
      "house": "Корпус 1",
      "status": "BUILDING",
      "quarter": "2027-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-nekrasovskij-prostor/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-nekrasovskij-prostor/",
+     "lat": 54.7005,
+     "lon": 55.9792,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-52684001.jpg",
+     "address": "улица Софьи Перовской, 22"
     },
     {
      "house": "Корпус 5",
      "status": "BUILDING",
      "quarter": "2027-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-5-v-zhk-nekrasovskij-prostor/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-5-v-zhk-nekrasovskij-prostor/",
+     "lat": 54.7005,
+     "lon": 55.9792,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-52683001.jpg",
+     "address": "улица Софьи Перовской, 22"
     },
     {
      "house": "Корпус 2",
@@ -8484,7 +8827,10 @@
      "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-nekrasovskij-prostor/"
     }
    ],
-   "builtQuarter": "2026-Q1"
+   "builtQuarter": "2026-Q1",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-52684001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://nekrasovskii-prostor.ru"
   },
   {
    "id": "neositi",
@@ -8529,7 +8875,7 @@
    "developer": "АО СЗ ИСК г. Уфы",
    "district": null,
    "microdistrict": null,
-   "address": "ул. Пушкина",
+   "address": "улица Гоголя, 29",
    "housingClass": "бизнес",
    "floors": null,
    "status": "BUILT",
@@ -8545,8 +8891,8 @@
    "soldPercent": null,
    "salesStart": null,
    "note": null,
-   "lat": 54.7251,
-   "lon": 55.9367,
+   "lat": 54.7255,
+   "lon": 55.9362,
    "officialSite": null,
    "domrfUrl": null,
    "sources": [
@@ -8591,7 +8937,11 @@
      "house": "Дом 5",
      "status": "BUILT",
      "quarter": "2025-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/dom-5-v-zhk-nesterovskij/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-5-v-zhk-nesterovskij/",
+     "lat": 54.7255,
+     "lon": 55.9362,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-48483001.jpg",
+     "address": "улица Гоголя, 29"
     },
     {
      "house": "Дом 1",
@@ -8618,7 +8968,9 @@
      "url": "https://ufa.1kvartal.ru/realty/dom-3-v-zhk-nesterovskij/"
     }
    ],
-   "builtQuarter": "2025-Q1"
+   "builtQuarter": "2025-Q1",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-48483001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "nikolskaya",
@@ -8665,7 +9017,7 @@
    "developer": "Первый Трест",
    "district": "Октябрьский р-н",
    "microdistrict": "Глумилино",
-   "address": "улица Энтузиастов",
+   "address": "улица Мусы Гареева, 8/1А",
    "housingClass": "комфорт",
    "floors": "до 26 этажей",
    "status": "PARTLY_BUILT",
@@ -8681,8 +9033,8 @@
    "soldPercent": 37.5,
    "salesStart": "10.09.2019",
    "note": null,
-   "lat": 54.7581,
-   "lon": 56.0285,
+   "lat": 54.7596,
+   "lon": 56.0281,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/69998",
    "sources": [
@@ -8713,25 +9065,41 @@
      "house": "Литер 5 секции ДЕЖЗ",
      "status": "BUILDING",
      "quarter": "2027-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/liter-5-sekcii-dezhz-v-zhk-novator/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-5-sekcii-dezhz-v-zhk-novator/",
+     "lat": 54.7588,
+     "lon": 56.0311,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-67093001.jpg",
+     "address": "улица Рудольфа Нуреева, 6"
     },
     {
      "house": "Литер 5 секции АБВГ",
      "status": "BUILT",
      "quarter": "2026-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/liter-5-sekcii-abvg-v-zhk-novator/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-5-sekcii-abvg-v-zhk-novator/",
+     "lat": 54.7596,
+     "lon": 56.0281,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-39692001.jpg",
+     "address": "улица Мусы Гареева, 8/1А"
     },
     {
      "house": "Литер 1",
      "status": "BUILDING",
      "quarter": "2029-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-novator/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-novator/",
+     "lat": 54.7588,
+     "lon": 56.0311,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-69998001.jpg",
+     "address": "улица Рудольфа Нуреева, 6"
     },
     {
      "house": "Литер 2.2",
      "status": "BUILT",
      "quarter": "2025-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/liter-2-2-v-zhk-novator/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-2-2-v-zhk-novator/",
+     "lat": 54.7588,
+     "lon": 56.0311,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-64150001.jpg",
+     "address": "улица Рудольфа Нуреева, 6"
     },
     {
      "house": "Литер 3",
@@ -8752,7 +9120,9 @@
      "url": "https://ufa.1kvartal.ru/realty/liter-4-v-zhk-novator/"
     }
    ],
-   "builtQuarter": "2026-Q1"
+   "builtQuarter": "2026-Q1",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-39692001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "novaya-dema",
@@ -9074,7 +9444,7 @@
    "developer": "СТРОИТЕЛЬГРУПП",
    "district": "Калининский р-н",
    "microdistrict": "Инорс",
-   "address": "бульвар Тухвата Янаби",
+   "address": "улица имени Фронтовых Бригад, 1",
    "housingClass": "эконом",
    "floors": "до 27 этажей",
    "status": "BUILT",
@@ -9090,8 +9460,8 @@
    "soldPercent": null,
    "salesStart": "19.01.2023",
    "note": null,
-   "lat": 54.776,
-   "lon": 56.1235,
+   "lat": 54.7746,
+   "lon": 56.1222,
    "officialSite": "https://szvisota1.ru",
    "domrfUrl": null,
    "sources": [
@@ -9122,7 +9492,11 @@
      "house": "Корпус 1",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-novyj-inors/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-novyj-inors/",
+     "lat": 54.7746,
+     "lon": 56.1222,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-50092001.jpg",
+     "address": "улица имени Фронтовых Бригад, 1"
     },
     {
      "house": "блок-секция В, Г, Д",
@@ -9131,7 +9505,10 @@
      "url": "https://ufa.1kvartal.ru/realty/blok-sekcija-v-g-d-v-zhk-novyj-inors/"
     }
    ],
-   "builtQuarter": "2025-Q4"
+   "builtQuarter": "2025-Q4",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-50092001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://szvisota1.ru"
   },
   {
    "id": "novyj-familnyj",
@@ -9140,7 +9517,7 @@
    "developer": "ИСК Агидель-ИнвестСтрой",
    "district": null,
    "microdistrict": null,
-   "address": "ул. Акназарова",
+   "address": "улица Акназарова, 20",
    "housingClass": "комфорт",
    "floors": null,
    "status": "BUILT",
@@ -9156,7 +9533,7 @@
    "soldPercent": null,
    "salesStart": null,
    "note": null,
-   "lat": 54.7154,
+   "lat": 54.715,
    "lon": 55.9994,
    "officialSite": null,
    "domrfUrl": null,
@@ -9173,10 +9550,16 @@
      "house": "Корпус 1",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-novyj-familnyj/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-novyj-familnyj/",
+     "lat": 54.715,
+     "lon": 55.9994,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-53927001.jpg",
+     "address": "улица Акназарова, 20"
     }
    ],
-   "builtQuarter": "2025-Q4"
+   "builtQuarter": "2025-Q4",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-53927001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "nyu-bridzh",
@@ -9187,7 +9570,7 @@
    "developer": "Стратег",
    "district": "Кировский р-н",
    "microdistrict": null,
-   "address": "Новомостовая улица",
+   "address": "Новомостовая улица, 4А",
    "housingClass": "элит",
    "floors": "до 11 этажей",
    "status": "BUILT",
@@ -9203,8 +9586,8 @@
    "soldPercent": null,
    "salesStart": "09.08.2023",
    "note": null,
-   "lat": 54.7163,
-   "lon": 55.952,
+   "lat": 54.7162,
+   "lon": 55.9518,
    "officialSite": null,
    "domrfUrl": null,
    "sources": [
@@ -9220,10 +9603,16 @@
      "house": "Дом 1",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-new-bridge/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-new-bridge/",
+     "lat": 54.7162,
+     "lon": 55.9518,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-53640001.jpg",
+     "address": "Новомостовая улица, 4А"
     }
    ],
-   "builtQuarter": "2025-Q4"
+   "builtQuarter": "2025-Q4",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-53640001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "nyu-lajf",
@@ -9294,7 +9683,7 @@
    "developer": "КПД-ДЕВЕЛОПМЕНТ",
    "district": "Калининский р-н",
    "microdistrict": "Черниковка",
-   "address": "улица Орджоникидзе",
+   "address": "улица Орджоникидзе, 4",
    "housingClass": "комфорт",
    "floors": "до 21 этажей",
    "status": "PARTLY_BUILT",
@@ -9310,8 +9699,8 @@
    "soldPercent": 53.9,
    "salesStart": "09.08.2024",
    "note": "Срок переносили: на 3 месяца, с 09.2026 на 12.2026 (1 дом из 3)",
-   "lat": 54.8054,
-   "lon": 56.1309,
+   "lat": 54.8044,
+   "lon": 56.1147,
    "officialSite": "https://жк-нью-йорт.рф",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/68376",
    "sources": [
@@ -9327,22 +9716,37 @@
      "house": "Корпус 1",
      "status": "BUILDING",
      "quarter": "2027-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-nju-jort/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-nju-jort/",
+     "lat": 54.8038,
+     "lon": 56.1294,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-65145001.jpg",
+     "address": "Уссурийская улица, 31"
     },
     {
      "house": "Корпус 3",
      "status": "BUILDING",
      "quarter": "2026-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-nju-jort/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-nju-jort/",
+     "lat": 54.8044,
+     "lon": 56.1147,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-63524001.jpg",
+     "address": "улица Орджоникидзе, 4"
     },
     {
      "house": "Корпус 2",
      "status": "BUILT",
      "quarter": "2026-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-nju-jort/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-nju-jort/",
+     "lat": 54.8054,
+     "lon": 56.1308,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-61396001.jpg",
+     "address": "улица Орджоникидзе, 34"
     }
    ],
-   "builtQuarter": "2026-Q2"
+   "builtQuarter": "2026-Q2",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-63524001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://xn-----plcoctjqs9gwa.xn--p1ai"
   },
   {
    "id": "omega",
@@ -9457,7 +9861,7 @@
    "developer": "Prime Development",
    "district": "Ленинский р-н",
    "microdistrict": "8 Марта",
-   "address": "Мартовская улица",
+   "address": "Баварская улица, 2/4",
    "housingClass": "эконом",
    "floors": "малоэтажный (до 4 эт.)",
    "status": "BUILT",
@@ -9473,8 +9877,8 @@
    "soldPercent": null,
    "salesStart": "14.04.2025",
    "note": null,
-   "lat": 54.7885,
-   "lon": 55.9512,
+   "lat": 54.7871,
+   "lon": 55.9547,
    "officialSite": "https://8villa.ru",
    "domrfUrl": null,
    "sources": [
@@ -9505,37 +9909,61 @@
      "house": "Корпус 1",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-8-marta-village/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-8-marta-village/",
+     "lat": 54.7873,
+     "lon": 55.9546,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-66288001.jpg",
+     "address": "Баварская улица, 2/4"
     },
     {
      "house": "Корпус 2",
      "status": "BUILDING",
      "quarter": "2026-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-8-marta-village/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-8-marta-village/",
+     "lat": 54.788,
+     "lon": 55.9544,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-66109001.jpg",
+     "address": "Баварская улица, 2/4Ж"
     },
     {
      "house": "Корпус 3",
      "status": "BUILDING",
      "quarter": "2026-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-8-marta-village/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-8-marta-village/",
+     "lat": 54.7882,
+     "lon": 55.9545,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-66110001.jpg",
+     "address": "Молодёжная улица, 25"
     },
     {
      "house": "Корпус 5",
      "status": "BUILDING",
      "quarter": "2026-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-5-v-zhk-8-marta-village/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-5-v-zhk-8-marta-village/",
+     "lat": 54.7879,
+     "lon": 55.9548,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-65390001.jpg",
+     "address": "Молодёжная улица, 25"
     },
     {
      "house": "Корпус 4",
      "status": "BUILDING",
      "quarter": "2026-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-8-marta-village/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-8-marta-village/",
+     "lat": 54.7877,
+     "lon": 55.9548,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-65374001.jpg",
+     "address": "Молодёжная улица, 23"
     },
     {
      "house": "Корпус 6",
      "status": "BUILT",
      "quarter": "2026-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-6-v-zhk-8-marta-village/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-6-v-zhk-8-marta-village/",
+     "lat": 54.7871,
+     "lon": 55.9547,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-62369001.jpg",
+     "address": "Баварская улица, 2/4"
     },
     {
      "house": "Литер 5",
@@ -9628,7 +10056,9 @@
      "url": "https://ufa.1kvartal.ru/realty/liter-13-v-zhk-8-marta-village/"
     }
    ],
-   "builtQuarter": "2026-Q1"
+   "builtQuarter": "2026-Q1",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-62369001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "pt-balanovskaya-sloboda",
@@ -9709,7 +10139,7 @@
    "developer": "АО СЗ ИСК г. Уфы",
    "district": "Ленинский р-н",
    "microdistrict": null,
-   "address": "проспект Дружбы Народов",
+   "address": "проспект Дружбы Народов, рядом с д. 29",
    "housingClass": "комфорт",
    "floors": "до 26 этажей",
    "status": "PARTLY_BUILT",
@@ -9725,8 +10155,8 @@
    "soldPercent": 26.6,
    "salesStart": "20.10.2023",
    "note": null,
-   "lat": 54.7659,
-   "lon": 55.9344,
+   "lat": 54.764527,
+   "lon": 55.936362,
    "officialSite": "https://parusa.iskufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/73103",
    "sources": [
@@ -9742,142 +10172,236 @@
      "house": "Литер 4 квартал 7",
      "status": "BUILDING",
      "quarter": "2026-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-4-kvartal-7-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-4-kvartal-7-v-zhk-parusa/",
+     "lat": 54.764527,
+     "lon": 55.936362,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-73103001.jpg",
+     "address": "проспект Дружбы Народов, рядом с д. 29"
     },
     {
      "house": "Литер 4 квартал 6",
      "status": "BUILDING",
      "quarter": "2029-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/liter-4-kvartal-6-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-4-kvartal-6-v-zhk-parusa/",
+     "lat": 54.7618,
+     "lon": 55.9318,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-72381001.jpg",
+     "address": null
     },
     {
      "house": "Литер 5 квартал 6",
      "status": "BUILDING",
      "quarter": "2029-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/liter-5-kvartal-6-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-5-kvartal-6-v-zhk-parusa/",
+     "lat": 54.7351,
+     "lon": 55.9587,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-72275001.jpg",
+     "address": "улица 50-летия Октября, рядом с д. 3В"
     },
     {
      "house": "Литер 10 квартал 6",
      "status": "BUILDING",
      "quarter": "2029-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-10-kvartal-6-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-10-kvartal-6-v-zhk-parusa/",
+     "lat": 54.6318,
+     "lon": 56.0811,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-70840001.jpg",
+     "address": "улица Молодости, 2"
     },
     {
      "house": "Литер 11 квартал 6",
      "status": "BUILDING",
      "quarter": "2029-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-11-kvartal-6-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-11-kvartal-6-v-zhk-parusa/",
+     "lat": 54.6319,
+     "lon": 56.082,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-70845001.jpg",
+     "address": "улица Молодости, рядом с д. 2"
     },
     {
      "house": "Литер 12 квартал 6",
      "status": "BUILDING",
      "quarter": "2029-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-12-kvartal-6-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-12-kvartal-6-v-zhk-parusa/",
+     "lat": 54.6318,
+     "lon": 56.0811,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-70851001.jpg",
+     "address": "улица Молодости, 2"
     },
     {
      "house": "Литер 8 квартал 6",
      "status": "BUILDING",
      "quarter": "2028-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/liter-8-kvartal-6-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-8-kvartal-6-v-zhk-parusa/",
+     "lat": 54.6318,
+     "lon": 56.0811,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-70815001.jpg",
+     "address": "улица Молодости, 2"
     },
     {
      "house": "Литер 9 квартал 6",
      "status": "BUILDING",
      "quarter": "2029-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-9-kvartal-6-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-9-kvartal-6-v-zhk-parusa/",
+     "lat": 54.6319,
+     "lon": 56.082,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-70822001.jpg",
+     "address": "улица Молодости, рядом с д. 2"
     },
     {
      "house": "Литер 13 квартал 6",
      "status": "BUILDING",
      "quarter": "2029-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-13-kvartal-6-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-13-kvartal-6-v-zhk-parusa/",
+     "lat": 54.6316,
+     "lon": 56.0802,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-70662001.jpg",
+     "address": "улица Молодости, 5"
     },
     {
      "house": "Литер 6 квартал 6",
      "status": "BUILDING",
      "quarter": "2028-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/liter-6-kvartal-6-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-6-kvartal-6-v-zhk-parusa/",
+     "lat": 54.6318,
+     "lon": 56.0811,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-70669001.jpg",
+     "address": "улица Молодости, 2"
     },
     {
      "house": "Литер 7 квартал 6",
      "status": "BUILDING",
      "quarter": "2028-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/liter-7-kvartal-6-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-7-kvartal-6-v-zhk-parusa/",
+     "lat": 54.6319,
+     "lon": 56.082,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-70683001.jpg",
+     "address": "улица Молодости, рядом с д. 2"
     },
     {
      "house": "Литер 16 квартал 6",
      "status": "BUILDING",
      "quarter": "2029-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-16-kvartal-6-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-16-kvartal-6-v-zhk-parusa/",
+     "lat": 54.6971,
+     "lon": 56.0972,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-70584001.jpg",
+     "address": null
     },
     {
      "house": "Литер 14 квартал 6",
      "status": "BUILDING",
      "quarter": "2029-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-14-kvartal-6-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-14-kvartal-6-v-zhk-parusa/",
+     "lat": 54.6315,
+     "lon": 56.0796,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-70602001.jpg",
+     "address": "улица Молодости, 7"
     },
     {
      "house": "Литер 3 квартал 6",
      "status": "BUILDING",
      "quarter": "2029-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-3-kvartal-6-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-3-kvartal-6-v-zhk-parusa/",
+     "lat": 54.6316,
+     "lon": 56.0802,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-70539001.jpg",
+     "address": "улица Молодости, 5"
     },
     {
      "house": "Литер 2 квартал 6",
      "status": "BUILDING",
      "quarter": "2028-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/liter-2-kvartal-6-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-2-kvartal-6-v-zhk-parusa/",
+     "lat": 54.6318,
+     "lon": 56.0811,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-70541001.jpg",
+     "address": "улица Молодости, 2"
     },
     {
      "house": "Литер 15 квартал 6",
      "status": "BUILDING",
      "quarter": "2029-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-15-kvartal-6-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-15-kvartal-6-v-zhk-parusa/",
+     "lat": 54.6735,
+     "lon": 55.9178,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-70554001.jpg",
+     "address": "улица Даяна Мурзина, 11/1"
     },
     {
      "house": "Литер 1 квартал 6",
      "status": "BUILDING",
      "quarter": "2028-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/liter-1-kvartal-6-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-kvartal-6-v-zhk-parusa/",
+     "lat": 54.6319,
+     "lon": 56.082,
+     "address": "улица Молодости, рядом с д. 2"
     },
     {
      "house": "Литер 3 квартал 7",
      "status": "BUILT",
      "quarter": "2026-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/liter-3-kvartal-7-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-3-kvartal-7-v-zhk-parusa/",
+     "lat": 54.7658,
+     "lon": 55.9352,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-59134001.jpg",
+     "address": "проспект Дружбы Народов, 29"
     },
     {
      "house": "Литер 2 квартал 7",
      "status": "BUILT",
      "quarter": "2026-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/liter-2-kvartal-7-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-2-kvartal-7-v-zhk-parusa/",
+     "lat": 54.7657,
+     "lon": 55.9344,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-59030001.jpg",
+     "address": "проспект Дружбы Народов, 31"
     },
     {
      "house": "Литер 5 квартал 7",
      "status": "BUILDING",
      "quarter": "2027-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/liter-5-kvartal-7-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-5-kvartal-7-v-zhk-parusa/",
+     "lat": 54.7648,
+     "lon": 55.9354,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-58590001.jpg",
+     "address": null
     },
     {
      "house": "Литер 1 квартал 7",
      "status": "BUILDING",
      "quarter": "2026-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-1-kvartal-7-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-kvartal-7-v-zhk-parusa/",
+     "lat": 54.7655,
+     "lon": 55.9332,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-58579001.jpg",
+     "address": "проспект Дружбы Народов, рядом с д. 31"
     },
     {
      "house": "Литер 6 квартал 7",
      "status": "BUILDING",
      "quarter": "2026-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-6-kvartal-7-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-6-kvartal-7-v-zhk-parusa/",
+     "lat": 54.7651,
+     "lon": 55.9328,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-58548001.jpg",
+     "address": "проспект Дружбы Народов, рядом с д. 31"
     },
     {
      "house": "Литер 7 квартал 7",
      "status": "BUILDING",
      "quarter": "2026-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-7-kvartal-7-v-zhk-parusa/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-7-kvartal-7-v-zhk-parusa/",
+     "lat": 54.7655,
+     "lon": 55.9376,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-55083001.jpg",
+     "address": "проспект Дружбы Народов, рядом с д. 29"
     }
    ],
-   "builtQuarter": "2026-Q2"
+   "builtQuarter": "2026-Q2",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-73103001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://parusa.iskufa.ru"
   },
   {
    "id": "pervomajskij",
@@ -10121,7 +10645,7 @@
    "developer": "Лист",
    "district": "Кировский р-н",
    "microdistrict": "Зелёная Роща",
-   "address": "Бакалинская улица",
+   "address": "Бакалинская улица, 9/8",
    "housingClass": "комфорт",
    "floors": "до 25 этажей",
    "status": "BUILT",
@@ -10137,8 +10661,8 @@
    "soldPercent": null,
    "salesStart": "31.05.2019",
    "note": null,
-   "lat": 54.7158,
-   "lon": 55.9923,
+   "lat": 54.7161,
+   "lon": 55.9928,
    "officialSite": null,
    "domrfUrl": null,
    "sources": [
@@ -10154,7 +10678,11 @@
      "house": "Дом 1",
      "status": "BUILT",
      "quarter": "2025-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-platinum/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-platinum/",
+     "lat": 54.7161,
+     "lon": 55.9928,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-31014001.jpg",
+     "address": "Бакалинская улица, 9/8"
     },
     {
      "house": "Литер 1",
@@ -10163,7 +10691,9 @@
      "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-platinum/"
     }
    ],
-   "builtQuarter": "2025-Q3"
+   "builtQuarter": "2025-Q3",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-31014001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "polese",
@@ -10284,7 +10814,7 @@
    "developer": "Сармат",
    "district": "Кировский р-н",
    "microdistrict": "Зелёная Роща",
-   "address": "Коммунистическая улица",
+   "address": "Коммунистическая улица, 101",
    "housingClass": "бизнес",
    "floors": "до 4 этажей",
    "status": "BUILDING",
@@ -10311,7 +10841,9 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "photo": null,
+   "ac": "UNKNOWN"
   },
   {
    "id": "dom",
@@ -10527,7 +11059,7 @@
    "developer": "Третий Трест",
    "district": "Октябрьский р-н",
    "microdistrict": "Сипайлово",
-   "address": "Ставропольская улица",
+   "address": "Уфимское шоссе, рядом с д. 18/3",
    "housingClass": "комфорт",
    "floors": "до 26 этажей",
    "status": "BUILDING",
@@ -10544,7 +11076,7 @@
    "salesStart": "04.12.2024",
    "note": "Срок переносили: на 3 месяца, с 09.2026 на 12.2026 (1 дом из 2)",
    "lat": 54.7817,
-   "lon": 56.0493,
+   "lon": 56.0492,
    "officialSite": "https://tretiitrest.ru/projects/rodina-park",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/63610",
    "sources": [
@@ -10560,27 +11092,46 @@
      "house": "Корпус 4",
      "status": "BUILDING",
      "quarter": "2031-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-rodina-park/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-rodina-park/",
+     "lat": 54.7821,
+     "lon": 56.0515,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-70985001.jpg",
+     "address": "Чудская улица, 6А"
     },
     {
      "house": "Корпус 3",
      "status": "BUILDING",
      "quarter": "2029-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-rodina-park/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-rodina-park/",
+     "lat": 54.7819,
+     "lon": 56.0514,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-70412001.jpg",
+     "address": "Чудская улица, 8А"
     },
     {
      "house": "Корпус 1",
      "status": "BUILDING",
      "quarter": "2027-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-rodina-park/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-rodina-park/",
+     "lat": 54.7816,
+     "lon": 56.0506,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-63610001.jpg",
+     "address": "Ставропольская улица, 9"
     },
     {
      "house": "Корпус 2",
      "status": "BUILDING",
      "quarter": "2026-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-rodina-park/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-rodina-park/",
+     "lat": 54.7817,
+     "lon": 56.0492,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-63608001.jpg",
+     "address": "Уфимское шоссе, рядом с д. 18/3"
     }
-   ]
+   ],
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-63608001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://tretiitrest.ru/projects/rodina-park"
   },
   {
    "id": "skaj",
@@ -10625,7 +11176,7 @@
    "developer": "Жилой Квартал",
    "district": "Советский р-н",
    "microdistrict": "Молодёжный",
-   "address": "Комсомольская улица",
+   "address": "Комсомольская улица, 10А",
    "housingClass": "комфорт",
    "floors": "до 25 этажей",
    "status": "BUILT",
@@ -10641,8 +11192,8 @@
    "soldPercent": null,
    "salesStart": "11.05.2023",
    "note": null,
-   "lat": 54.7395,
-   "lon": 55.993,
+   "lat": 54.7401,
+   "lon": 55.9937,
    "officialSite": "https://gkufa.ru/complexes/sapfir",
    "domrfUrl": null,
    "sources": [
@@ -10673,10 +11224,17 @@
      "house": "Дом 1",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-sapfir/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-sapfir/",
+     "lat": 54.7401,
+     "lon": 55.9937,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-51927001.jpg",
+     "address": "Комсомольская улица, 10А"
     }
    ],
-   "builtQuarter": "2025-Q4"
+   "builtQuarter": "2025-Q4",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-51927001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://gkufa.ru/complexes/sapfir"
   },
   {
    "id": "sverdlovskij",
@@ -10780,7 +11338,7 @@
    "developer": "СтроиТЭК",
    "district": "Калининский р-н",
    "microdistrict": "Кузнецовский Затон",
-   "address": "Бородинская улица",
+   "address": "улица Кузнецовский Затон, 5Г",
    "housingClass": "комфорт",
    "floors": "до 27 этажей",
    "status": "BUILT",
@@ -10796,8 +11354,8 @@
    "soldPercent": null,
    "salesStart": "26.10.2021",
    "note": null,
-   "lat": 54.6793,
-   "lon": 55.9791,
+   "lat": 54.682,
+   "lon": 55.9829,
    "officialSite": "https://жксвобода.рф",
    "domrfUrl": null,
    "sources": [
@@ -10828,7 +11386,11 @@
      "house": "Дом 3",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/dom-3-v-zhk-svoboda/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-3-v-zhk-svoboda/",
+     "lat": 54.682,
+     "lon": 55.9829,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-64163001.jpg",
+     "address": "улица Кузнецовский Затон, 5Г"
     },
     {
      "house": "Дом 2",
@@ -10843,7 +11405,10 @@
      "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-svoboda/"
     }
    ],
-   "builtQuarter": "2025-Q4"
+   "builtQuarter": "2025-Q4",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-64163001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://xn--80abcjhy3abx.xn--p1ai"
   },
   {
    "id": "severnaya-zvezda",
@@ -10947,7 +11512,7 @@
    "developer": "СЗ Баштехстрой",
    "district": "Ленинский р-н",
    "microdistrict": "Затон",
-   "address": "улица Лётчиков",
+   "address": "улица Лётчиков, 1/8",
    "housingClass": "комфорт",
    "floors": "до 16 этажей",
    "status": "BUILT",
@@ -10963,8 +11528,8 @@
    "soldPercent": null,
    "salesStart": "25.05.2021",
    "note": null,
-   "lat": 54.791,
-   "lon": 55.8522,
+   "lat": 54.7908,
+   "lon": 55.851,
    "officialSite": "https://семейный-жк.рф",
    "domrfUrl": null,
    "sources": [
@@ -10995,7 +11560,11 @@
      "house": "2 очередь",
      "status": "BUILT",
      "quarter": "2025-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/2-ochered-v-zhk-semejnyj/"
+     "url": "https://ufa.1kvartal.ru/realty/2-ochered-v-zhk-semejnyj/",
+     "lat": 54.7908,
+     "lon": 55.851,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-40266001.jpg",
+     "address": "улица Лётчиков, 1/8"
     },
     {
      "house": "1 очередь",
@@ -11004,7 +11573,10 @@
      "url": "https://ufa.1kvartal.ru/realty/1-ochered-v-zhk-semejnyj/"
     }
    ],
-   "builtQuarter": "2025-Q3"
+   "builtQuarter": "2025-Q3",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-40266001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://xn----itbafnajkl9a1i.xn--p1ai"
   },
   {
    "id": "7-zvezd",
@@ -11439,7 +12011,7 @@
    "developer": "Третий Трест",
    "district": "Советский р-н",
    "microdistrict": "Молодёжный",
-   "address": "Владивостокская улица",
+   "address": "Владивостокская улица, 1/3",
    "housingClass": "комфорт",
    "floors": "до 28 этажей",
    "status": "BUILT",
@@ -11455,8 +12027,8 @@
    "soldPercent": null,
    "salesStart": "23.11.2022",
    "note": null,
-   "lat": 54.7286,
-   "lon": 55.9868,
+   "lat": 54.7289,
+   "lon": 55.9871,
    "officialSite": "https://tretiitrest.ru/projects/edison",
    "domrfUrl": null,
    "sources": [
@@ -11501,7 +12073,11 @@
      "house": "2 очередь",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/2-ochered-v-zhk-jedison/"
+     "url": "https://ufa.1kvartal.ru/realty/2-ochered-v-zhk-jedison/",
+     "lat": 54.7289,
+     "lon": 55.9871,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-49131001.jpg",
+     "address": "Владивостокская улица, 1/3"
     },
     {
      "house": "Дом 1",
@@ -11510,7 +12086,10 @@
      "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-smart-kvartal-jedison/"
     }
    ],
-   "builtQuarter": "2025-Q4"
+   "builtQuarter": "2025-Q4",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-49131001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://tretiitrest.ru/projects/edison"
   },
   {
    "id": "sovetnik",
@@ -11535,8 +12114,8 @@
    "soldPercent": null,
    "salesStart": "03.02.2026",
    "note": null,
-   "lat": 55.7515,
-   "lon": 37.6172,
+   "lat": null,
+   "lon": null,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/70149",
    "sources": [
@@ -11546,7 +12125,9 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "photo": null,
+   "ac": "UNKNOWN"
   },
   {
    "id": "sochinskij",
@@ -12434,7 +13015,7 @@
    "developer": "Первый Трест",
    "district": "Советский р-н",
    "microdistrict": "Зелёная Роща",
-   "address": "улица Минигали Губайдуллина",
+   "address": "улица Минигали Губайдуллина, 2 к3",
    "housingClass": "комфорт",
    "floors": "до 33 этажей",
    "status": "PARTLY_BUILT",
@@ -12450,8 +13031,8 @@
    "soldPercent": 3.4,
    "salesStart": "16.02.2024",
    "note": "Срок переносили: на 3 месяца, с 09.2026 на 12.2026 (1 дом из 3)",
-   "lat": 54.7245,
-   "lon": 55.9936,
+   "lat": 54.7244,
+   "lon": 55.992,
    "officialSite": "https://urbanicaufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/70437",
    "sources": [
@@ -12482,25 +13063,41 @@
      "house": "Литер 3",
      "status": "BUILT",
      "quarter": "2026-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/liter-3-v-zhk-urbanica/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-3-v-zhk-urbanica/",
+     "lat": 54.7244,
+     "lon": 55.992,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-58192001.jpg",
+     "address": "улица Минигали Губайдуллина, 2 к3"
     },
     {
      "house": "Литер 4",
      "status": "BUILDING",
      "quarter": "2028-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-4-v-zhk-urbanica/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-4-v-zhk-urbanica/",
+     "lat": 54.726,
+     "lon": 55.9938,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-70436001.jpg",
+     "address": "улица Художника Позднова, рядом с д. 13"
     },
     {
      "house": "Литер 5",
      "status": "BUILDING",
      "quarter": "2028-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-5-v-zhk-urbanica/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-5-v-zhk-urbanica/",
+     "lat": 54.7259,
+     "lon": 55.9937,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-70437001.jpg",
+     "address": "улица Художника Позднова, рядом с д. 13"
     },
     {
      "house": "Литер 1",
      "status": "BUILT",
      "quarter": "2025-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-urbanica/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-urbanica/",
+     "lat": 54.7253,
+     "lon": 55.9926,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-57837001.jpg",
+     "address": "улица Минигали Губайдуллина, 13"
     },
     {
      "house": "Литер 2",
@@ -12509,7 +13106,10 @@
      "url": "https://ufa.1kvartal.ru/realty/liter-2-v-zhk-urbanica/"
     }
    ],
-   "builtQuarter": "2026-Q1"
+   "builtQuarter": "2026-Q1",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-58192001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://urbanicaufa.ru"
   },
   {
    "id": "urman-siti",
@@ -12521,7 +13121,7 @@
    "developer": "Садовое кольцо",
    "district": "Октябрьский р-н",
    "microdistrict": "Глумилино",
-   "address": "бульвар Давлеткильдеева",
+   "address": "бульвар Давлеткильдеева, рядом с д. 18",
    "housingClass": "бизнес",
    "floors": "до 30 этажей",
    "status": "BUILDING",
@@ -12537,8 +13137,8 @@
    "soldPercent": 63.9,
    "salesStart": "19.10.2023",
    "note": "Срок переносили: на 3 месяца, с 09.2026 на 12.2026 (2 дома из 4)",
-   "lat": 54.7646,
-   "lon": 56.0366,
+   "lat": 54.7645,
+   "lon": 56.0365,
    "officialSite": "https://sadovoe-kolco.ru/projects/ufa/urmancity",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/55058",
    "sources": [
@@ -12554,28 +13154,47 @@
      "house": "Дом 2",
      "status": "BUILT",
      "quarter": "2026-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-urman-city/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-urman-city/",
+     "lat": 54.7645,
+     "lon": 56.0365,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-55058001.jpg",
+     "address": "бульвар Давлеткильдеева, рядом с д. 18"
     },
     {
      "house": "Дом 4",
      "status": "BUILDING",
      "quarter": "2028-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/dom-4-v-zhk-urman-city/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-4-v-zhk-urman-city/",
+     "lat": 54.7645,
+     "lon": 56.0365,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-55056001.jpg",
+     "address": "бульвар Давлеткильдеева, рядом с д. 18"
     },
     {
      "house": "Дом 1",
      "status": "BUILT",
      "quarter": "2026-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-urman-city/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-urman-city/",
+     "lat": 54.7645,
+     "lon": 56.0365,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-55055001.jpg",
+     "address": "бульвар Давлеткильдеева, рядом с д. 18"
     },
     {
      "house": "Дом 3",
      "status": "BUILDING",
      "quarter": "2029-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/dom-3-v-zhk-urman-city/"
+     "url": "https://ufa.1kvartal.ru/realty/dom-3-v-zhk-urman-city/",
+     "lat": 54.7645,
+     "lon": 56.0365,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-55057001.jpg",
+     "address": "бульвар Давлеткильдеева, рядом с д. 18"
     }
    ],
-   "builtQuarter": "2026-Q2"
+   "builtQuarter": "2026-Q2",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-55055001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://sadovoe-kolco.ru/projects/ufa/urmancity"
   },
   {
    "id": "ufimskij-kreml",
@@ -12584,7 +13203,7 @@
    "developer": "Первый Трест",
    "district": null,
    "microdistrict": null,
-   "address": "ул. Цюрупы",
+   "address": "улица 50-летия Октября, рядом с д. 3В",
    "housingClass": "бизнес",
    "floors": null,
    "status": "BUILT",
@@ -12600,8 +13219,8 @@
    "soldPercent": null,
    "salesStart": null,
    "note": null,
-   "lat": 54.7238,
-   "lon": 55.9542,
+   "lat": 54.7351,
+   "lon": 55.9587,
    "officialSite": null,
    "domrfUrl": null,
    "sources": [
@@ -12632,13 +13251,21 @@
      "house": "Литер 22",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-22-v-zhk-ufimskij-kreml/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-22-v-zhk-ufimskij-kreml/",
+     "lat": 54.7284,
+     "lon": 55.9316,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-64099001.jpg",
+     "address": "Коммунистическая улица, 22"
     },
     {
      "house": "Секция Г подъезд 3",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/sekcija-g-podezd-3-v-zhk-ufimskij-kreml/"
+     "url": "https://ufa.1kvartal.ru/realty/sekcija-g-podezd-3-v-zhk-ufimskij-kreml/",
+     "lat": 54.7351,
+     "lon": 55.9587,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-64100001.jpg",
+     "address": "улица 50-летия Октября, рядом с д. 3В"
     },
     {
      "house": "Литер 1",
@@ -12677,7 +13304,9 @@
      "url": "https://ufa.1kvartal.ru/realty/liter-4-klubnyj-dom-soty-v-zhk-ufimskij-kreml/"
     }
    ],
-   "builtQuarter": "2025-Q4"
+   "builtQuarter": "2025-Q4",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-64100001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "ufimskij-krym",
@@ -13008,8 +13637,8 @@
    "soldPercent": 45.4,
    "salesStart": "07.06.2023",
    "note": "Срок переносили: на 3 месяца, с 12.2026 на 03.2027 (1 дом из 6)",
-   "lat": 54.7704,
-   "lon": 56.0418,
+   "lat": 54.7703,
+   "lon": 56.0417,
    "officialSite": "https://gkstrateg.ru/project/zhk-holmogory",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/56112",
    "sources": [
@@ -13075,46 +13704,77 @@
      "house": "Литер 18",
      "status": "BUILDING",
      "quarter": "2028-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-18-v-zhk-holmogory/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-18-v-zhk-holmogory/",
+     "lat": 54.7709,
+     "lon": 56.0451,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-56112001.jpg",
+     "address": null
     },
     {
      "house": "Литер 17",
      "status": "BUILDING",
      "quarter": "2028-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-17-v-zhk-holmogory/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-17-v-zhk-holmogory/",
+     "lat": 54.7698,
+     "lon": 56.0448,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-56111001.jpg",
+     "address": null
     },
     {
      "house": "Литер 16",
      "status": "BUILDING",
      "quarter": "2027-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/liter-16-v-zhk-holmogory/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-16-v-zhk-holmogory/",
+     "lat": 54.7694,
+     "lon": 56.0429,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-56110001.jpg",
+     "address": null
     },
     {
      "house": "Литер 15",
      "status": "BUILDING",
      "quarter": "2026-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-15-v-zhk-holmogory/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-15-v-zhk-holmogory/",
+     "lat": 54.7703,
+     "lon": 56.0417,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-56109001.jpg",
+     "address": null
     },
     {
      "house": "Литер 14",
      "status": "BUILDING",
      "quarter": "2027-Q1",
-     "url": "https://ufa.1kvartal.ru/realty/liter-14-v-zhk-holmogory/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-14-v-zhk-holmogory/",
+     "lat": 54.7717,
+     "lon": 56.0438,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-52364001.jpg",
+     "address": "Южная улица, рядом с д. 3"
     },
     {
      "house": "Литер 13",
      "status": "BUILDING",
      "quarter": "2028-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/liter-13-v-zhk-holmogory/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-13-v-zhk-holmogory/",
+     "lat": 54.7709,
+     "lon": 56.0426,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-52363001.jpg",
+     "address": null
     },
     {
      "house": "Литер 12",
      "status": "BUILT",
      "quarter": "2026-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/liter-12-v-zhk-holmogory/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-12-v-zhk-holmogory/",
+     "lat": 54.7708,
+     "lon": 56.0425,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-52362001.jpg",
+     "address": null
     }
    ],
-   "builtQuarter": "2026-Q2"
+   "builtQuarter": "2026-Q2",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-56109001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://gkstrateg.ru/project/zhk-holmogory"
   },
   {
    "id": "cvety-bashkirii",
@@ -13123,7 +13783,7 @@
    "developer": "АРХСТРОЙ ГРУПП",
    "district": "Кировский р-н",
    "microdistrict": null,
-   "address": "улица Даяна Мурзина",
+   "address": "улица Академика Курчатова, 118",
    "housingClass": "комфорт",
    "floors": "до 9 этажей",
    "status": "PARTLY_BUILT",
@@ -13139,8 +13799,8 @@
    "soldPercent": 33.3,
    "salesStart": "31.05.2019",
    "note": null,
-   "lat": 54.6751,
-   "lon": 55.9188,
+   "lat": 54.6738,
+   "lon": 55.9129,
    "officialSite": "https://gkaci.ru/projects/cb",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/65788",
    "sources": [
@@ -13171,37 +13831,61 @@
      "house": "Корпус 15",
      "status": "BUILDING",
      "quarter": "2027-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-15-v-zhk-cvety-bashkirii/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-15-v-zhk-cvety-bashkirii/",
+     "lat": 54.6749,
+     "lon": 55.9124,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-65788001.jpg",
+     "address": "улица Академика Курчатова, рядом с д. 118"
     },
     {
      "house": "Корпус 14",
      "status": "BUILDING",
      "quarter": "2027-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-14-v-zhk-cvety-bashkirii/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-14-v-zhk-cvety-bashkirii/",
+     "lat": 54.6754,
+     "lon": 55.9143,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-65787001.jpg",
+     "address": "улица Академика Сулейманова, рядом с д. 10"
     },
     {
      "house": "Корпус 13",
      "status": "BUILDING",
      "quarter": "2027-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-13-v-zhk-cvety-bashkirii/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-13-v-zhk-cvety-bashkirii/",
+     "lat": 54.6759,
+     "lon": 55.9161,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-65599001.jpg",
+     "address": "Академика Сулейманова улица, рядом с д. 9"
     },
     {
      "house": "Корпус 1",
      "status": "BUILDING",
      "quarter": "2026-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-cvety-bashkirii/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-cvety-bashkirii/",
+     "lat": 54.6738,
+     "lon": 55.9129,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-59559001.jpg",
+     "address": "улица Академика Курчатова, 118"
     },
     {
      "house": "Корпус 16",
      "status": "BUILT",
      "quarter": "2025-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-16-v-zhk-cvety-bashkirii/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-16-v-zhk-cvety-bashkirii/",
+     "lat": 54.6715,
+     "lon": 55.9151,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-53479001.jpg",
+     "address": "улица Академика Курчатова, рядом с д. 114"
     },
     {
      "house": "Корпус 17",
      "status": "BUILT",
      "quarter": "2025-Q3",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-17-v-zhk-cvety-bashkirii/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-17-v-zhk-cvety-bashkirii/",
+     "lat": 54.6727,
+     "lon": 55.914,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-52787001.jpg",
+     "address": "улица Академика Курчатова, рядом с д. 118"
     },
     {
      "house": "Корпус 2",
@@ -13270,7 +13954,10 @@
      "url": "https://ufa.1kvartal.ru/realty/korpus-11-v-zhk-cvety-bashkirii/"
     }
    ],
-   "builtQuarter": "2025-Q3"
+   "builtQuarter": "2025-Q3",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-59559001.jpg",
+   "ac": "NOT_FOUND",
+   "acSource": "https://gkaci.ru/projects/cb"
   },
   {
    "id": "chajka",
@@ -13396,7 +14083,7 @@
    "developer": "ИСК Агидель-ИнвестСтрой",
    "district": null,
    "microdistrict": null,
-   "address": "ул. Пекинская",
+   "address": "Кремлёвская улица, 50/1",
    "housingClass": "комфорт",
    "floors": null,
    "status": "BUILT",
@@ -13412,8 +14099,8 @@
    "soldPercent": null,
    "salesStart": null,
    "note": null,
-   "lat": 54.8145,
-   "lon": 56.113,
+   "lat": 54.8155,
+   "lon": 56.1123,
    "officialSite": null,
    "domrfUrl": null,
    "sources": [
@@ -13444,7 +14131,11 @@
      "house": "Литер 1",
      "status": "BUILT",
      "quarter": "2026-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-semejnyj-kvartal-chernika/"
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-semejnyj-kvartal-chernika/",
+     "lat": 54.8155,
+     "lon": 56.1123,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-58087001.jpg",
+     "address": "Кремлёвская улица, 50/1"
     },
     {
      "house": "Литер 9/1",
@@ -13477,7 +14168,9 @@
      "url": "https://ufa.1kvartal.ru/realty/liter-8-v-zhk-semejnyj-kvartal-chernika/"
     }
    ],
-   "builtQuarter": "2026-Q2"
+   "builtQuarter": "2026-Q2",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-58087001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "chernikovskie-vysotki",
@@ -13699,7 +14392,7 @@
    "developer": "Третий Трест",
    "district": "Дёмский р-н",
    "microdistrict": "Дёма",
-   "address": "улица Архитектора Калимуллина",
+   "address": "Акварельная улица, 12",
    "status": "PARTLY_BUILT",
    "completion": "2027-Q4",
    "housesTotal": 30,
@@ -13708,8 +14401,8 @@
    "nextDue": "2027-12",
    "builtAt": null,
    "apartments": null,
-   "lat": null,
-   "lon": null,
+   "lat": 54.6933,
+   "lon": 55.8585,
    "sources": [
     {
      "title": "ufa.1kvartal.ru",
@@ -13721,49 +14414,81 @@
      "house": "Корпус 20",
      "status": "BUILDING",
      "quarter": "2027-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-20-v-zhk-jeko/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-20-v-zhk-jeko/",
+     "lat": 54.6977,
+     "lon": 55.8637,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-62912001.jpg",
+     "address": "улица Архитектора Калимуллина, рядом с д. 1"
     },
     {
      "house": "Корпус 19",
      "status": "BUILDING",
      "quarter": "2027-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-19-v-zhk-jeko/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-19-v-zhk-jeko/",
+     "lat": 54.6977,
+     "lon": 55.8636,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-62913001.jpg",
+     "address": "Архитектора Калимуллина, рядом с д. 4"
     },
     {
      "house": "Корпус 21",
      "status": "BUILDING",
      "quarter": "2027-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-21-v-zhk-jeko/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-21-v-zhk-jeko/",
+     "lat": 54.6967,
+     "lon": 55.8648,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-62911001.jpg",
+     "address": null
     },
     {
      "house": "Корпус 30",
      "status": "BUILT",
      "quarter": "2026-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-30-v-zhk-jeko/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-30-v-zhk-jeko/",
+     "lat": 54.6934,
+     "lon": 55.8577,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-60195001.jpg",
+     "address": "Акварельная улица, 10"
     },
     {
      "house": "Корпус 23",
      "status": "BUILT",
      "quarter": "2026-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-23-v-zhk-jeko/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-23-v-zhk-jeko/",
+     "lat": 54.6935,
+     "lon": 55.8569,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-60194001.jpg",
+     "address": "Акварельная улица, 8"
     },
     {
      "house": "Корпус 29",
      "status": "BUILT",
      "quarter": "2026-Q2",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-29-v-zhk-jeko/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-29-v-zhk-jeko/",
+     "lat": 54.6933,
+     "lon": 55.8585,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-60196001.jpg",
+     "address": "Акварельная улица, 12"
     },
     {
      "house": "Корпус 28",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-28-v-zhk-jeko/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-28-v-zhk-jeko/",
+     "lat": 54.6951,
+     "lon": 55.8575,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-39101001.jpg",
+     "address": "улица Евгения Столярова, 13"
     },
     {
      "house": "Корпус 27",
      "status": "BUILT",
      "quarter": "2025-Q4",
-     "url": "https://ufa.1kvartal.ru/realty/korpus-27-v-zhk-jeko/"
+     "url": "https://ufa.1kvartal.ru/realty/korpus-27-v-zhk-jeko/",
+     "lat": 54.6947,
+     "lon": 55.8592,
+     "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-39102001.jpg",
+     "address": "улица Архитектора Калимуллина, 12"
     },
     {
      "house": "Корпус 10",
@@ -13900,7 +14625,9 @@
    ],
    "chats": [],
    "verified": false,
-   "builtQuarter": "2026-Q2"
+   "builtQuarter": "2026-Q2",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-60196001.jpg",
+   "ac": "UNKNOWN"
   },
   {
    "id": "eko-park-sosny",

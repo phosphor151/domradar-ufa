@@ -7,48 +7,57 @@ import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
-/** Фирменные цвета — бирюзовый как у иконки. Одинаковые на любом телефоне (без цветов обоев). */
+/*
+ * Палитра 2026: фон — Cloud Dancer (цвет года Pantone, мягкий молочно-белый), к нему глубокий
+ * шалфейно-бирюзовый как основной и приглушённые тёплые акценты для сроков. Одинаковая на любом телефоне.
+ */
 private val Light = lightColorScheme(
-    primary = Color(0xFF0B6B63),
+    primary = Color(0xFF2F5D58),
     onPrimary = Color.White,
-    primaryContainer = Color(0xFFCDEDE8),
-    onPrimaryContainer = Color(0xFF00201D),
-    secondary = Color(0xFF4A635F),
-    tertiary = Color(0xFFB7791F),
-    background = Color(0xFFF5F7F6),
-    onBackground = Color(0xFF161D1C),
-    surface = Color.White,
-    onSurface = Color(0xFF161D1C),
-    surfaceVariant = Color(0xFFE9EFED),
-    onSurfaceVariant = Color(0xFF5B6664),
-    outlineVariant = Color(0xFFE0E6E4),
+    primaryContainer = Color(0xFFD7E6E1),
+    onPrimaryContainer = Color(0xFF0F2A27),
+    secondary = Color(0xFF6B6A63),
+    tertiary = Color(0xFFB0793A),
+    background = Color(0xFFF0EEE9),
+    onBackground = Color(0xFF1E2120),
+    surface = Color(0xFFFBFAF7),
+    onSurface = Color(0xFF1E2120),
+    surfaceVariant = Color(0xFFE5E2DA),
+    onSurfaceVariant = Color(0xFF6A6862),
+    surfaceContainer = Color(0xFFF7F5F1),
+    outlineVariant = Color(0xFFDDD9D0),
 )
 private val Dark = darkColorScheme(
-    primary = Color(0xFF7FD8CC),
-    onPrimary = Color(0xFF003732),
-    primaryContainer = Color(0xFF00504A),
-    onPrimaryContainer = Color(0xFFCDEDE8),
-    secondary = Color(0xFFB1CCC7),
-    tertiary = Color(0xFFFFC857),
-    background = Color(0xFF0F1413),
-    onBackground = Color(0xFFDEE4E2),
-    surface = Color(0xFF171D1C),
-    onSurface = Color(0xFFDEE4E2),
-    surfaceVariant = Color(0xFF232B2A),
-    onSurfaceVariant = Color(0xFFA9B4B1),
-    outlineVariant = Color(0xFF2C3533),
+    primary = Color(0xFF9DCBC3),
+    onPrimary = Color(0xFF0F2A27),
+    primaryContainer = Color(0xFF244A45),
+    onPrimaryContainer = Color(0xFFD7E6E1),
+    secondary = Color(0xFFB9B6AD),
+    tertiary = Color(0xFFE2B57F),
+    background = Color(0xFF141514),
+    onBackground = Color(0xFFE6E3DC),
+    surface = Color(0xFF1C1D1B),
+    onSurface = Color(0xFFE6E3DC),
+    surfaceVariant = Color(0xFF2A2B28),
+    onSurfaceVariant = Color(0xFFA9A69E),
+    surfaceContainer = Color(0xFF1F201E),
+    outlineVariant = Color(0xFF34352F),
 )
 
 /** Фирменный синий MAX. */
 val MaxBlue = Color(0xFF2B6BFF)
 
-// Плашки сроков: «сдача скоро» — янтарная, «сдан» — зелёная, «срок прошёл» — красноватая.
-val SoonBg @Composable get() = if (isSystemInDarkTheme()) Color(0xFF3D2E0B) else Color(0xFFFFF1D6)
-val SoonFg @Composable get() = if (isSystemInDarkTheme()) Color(0xFFFFD27A) else Color(0xFF8A5A00)
-val BuiltBg @Composable get() = if (isSystemInDarkTheme()) Color(0xFF12301B) else Color(0xFFE2F3E6)
-val BuiltFg @Composable get() = if (isSystemInDarkTheme()) Color(0xFF8BD6A0) else Color(0xFF1E6B34)
-val WarnBg @Composable get() = if (isSystemInDarkTheme()) Color(0xFF3A1A17) else Color(0xFFFDE7E4)
-val WarnFg @Composable get() = if (isSystemInDarkTheme()) Color(0xFFFFB4A9) else Color(0xFFB3261E)
+/** Точки на карте: сдаётся сейчас — янтарная, сдан — шалфейная. */
+val MapSoon = Color(0xFFC98A2E)
+val MapBuilt = Color(0xFF2F5D58)
+
+// Плашки сроков: «сдача скоро» — песочная, «сдан» — шалфейная, «срок прошёл» — терракотовая.
+val SoonBg @Composable get() = if (isSystemInDarkTheme()) Color(0xFF3A2E1A) else Color(0xFFF4E6CC)
+val SoonFg @Composable get() = if (isSystemInDarkTheme()) Color(0xFFF0C98A) else Color(0xFF7A5216)
+val BuiltBg @Composable get() = if (isSystemInDarkTheme()) Color(0xFF1F322C) else Color(0xFFDCE8E2)
+val BuiltFg @Composable get() = if (isSystemInDarkTheme()) Color(0xFFA5D3C4) else Color(0xFF2D5A4D)
+val WarnBg @Composable get() = if (isSystemInDarkTheme()) Color(0xFF3B2520) else Color(0xFFF4DDD5)
+val WarnFg @Composable get() = if (isSystemInDarkTheme()) Color(0xFFF2B5A3) else Color(0xFF9A3E27)
 
 @Composable
 fun DomRadarTheme(content: @Composable () -> Unit) {

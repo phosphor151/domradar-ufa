@@ -18,10 +18,12 @@ android {
         applicationId = "ru.domradar.ufa"
         minSdk = 26
         targetSdk = 37
-        versionCode = 7
-        versionName = "0.6.1"
+        versionCode = 8
+        versionName = "0.7.0"
 
         buildConfigField("String", "FEED_URL", "\"$feedUrl\"")
+        // Карта (MapLibre) тянет нативные библиотеки: оставляем телефоны (ARM) и эмулятор (x86_64).
+        ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86_64") }
     }
 
     buildTypes {
@@ -52,6 +54,9 @@ dependencies {
     implementation(libs.androidx.lifecycle.viewmodel.compose)
     implementation(libs.androidx.work.runtime.ktx)
     implementation(libs.kotlinx.serialization.json)
+    implementation(libs.maplibre.android)
+    implementation(libs.coil.compose)
+    implementation(libs.coil.network)
 
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.compose.ui)

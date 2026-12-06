@@ -2,6 +2,17 @@ package ru.domradar.ufa.ui
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.statusBars
+import androidx.compose.material.icons.automirrored.filled.List
+import androidx.compose.material.icons.filled.Map
+import androidx.compose.material.icons.filled.Place
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.NavigationBarItemDefaults
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.layout.ContentScale
+import coil3.compose.AsyncImage
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -77,10 +88,8 @@ import ru.domradar.ufa.data.builtTitle
 import ru.domradar.ufa.data.House
 import ru.domradar.ufa.data.Status
 import ru.domradar.ufa.data.dueMonth
-import ru.domradar.ufa.data.hasMax
 import ru.domradar.ufa.data.isOverdue
 import ru.domradar.ufa.data.isSoon
-import ru.domradar.ufa.data.maxChats
 import ru.domradar.ufa.data.monthTitle
 import ru.domradar.ufa.data.quarter
 
@@ -90,19 +99,47 @@ fun DomRadarRoot(vm: MainViewModel = viewModel()) {
     var selectedId by rememberSaveable { mutableStateOf<String?>(null) }
     val selected = selectedId?.let(vm::find)
 
+    var tab by rememberSaveable { mutableStateOf(Tab.LIST) }
+
     if (selected != null) {
         BackHandler { selectedId = null }
         DetailScreen(selected, onBack = { selectedId = null })
-    } else {
-        ListScreen(
-            state = state,
-            onFilter = vm::setFilter,
-            onQuery = vm::setQuery,
-            onRefresh = { vm.refresh() },
-            onOpen = { selectedId = it.id },
-            onMessageShown = vm::messageShown,
-        )
+        return
     }
+    Scaffold(
+        contentWindowInsets = WindowInsets(0),
+        bottomBar = {
+            NavigationBar(containerColor = MaterialTheme.colorScheme.surface, tonalElevation = 0.dp) {
+                Tab.entries.forEach { t ->
+                    NavigationBarItem(
+                        selected = tab == t,
+                        onClick = { tab = t },
+                        icon = { Icon(t.icon, null) },
+                        label = { Text(t.title) },
+                        colors = NavigationBarItemDefaults.colors(indicatorColor = MaterialTheme.colorScheme.primaryContainer),
+                    )
+                }
+            }
+        },
+    ) { padding ->
+        when (tab) {
+            Tab.LIST -> ListScreen(
+                state = state,
+                onFilter = vm::setFilter,
+                onQuery = vm::setQuery,
+                onRefresh = { vm.refresh() },
+                onOpen = { selectedId = it.id },
+                onMessageShown = vm::messageShown,
+                modifier = Modifier.padding(padding),
+            )
+            Tab.MAP -> MapScreen(state.items, onOpen = { selectedId = it.id }, modifier = Modifier.padding(padding))
+        }
+    }
+}
+
+private enum class Tab(val title: String, val icon: ImageVector) {
+    LIST("Список", Icons.AutoMirrored.Filled.List),
+    MAP("Карта", Icons.Default.Map),
 }
 
 // ------------------------------------------------------------------ список
@@ -116,6 +153,7 @@ private fun ListScreen(
     onRefresh: () -> Unit,
     onOpen: (Complex) -> Unit,
     onMessageShown: () -> Unit,
+    modifier: Modifier = Modifier,
 ) {
     val snackbar = remember { SnackbarHostState() }
     LaunchedEffect(state.message) {
@@ -124,6 +162,8 @@ private fun ListScreen(
     Scaffold(
         snackbarHost = { SnackbarHost(snackbar) },
         containerColor = MaterialTheme.colorScheme.background,
+        contentWindowInsets = WindowInsets.statusBars,
+        modifier = modifier,
     ) { padding ->
         Column(Modifier.padding(padding).fillMaxSize()) {
             // Шапка
@@ -143,7 +183,7 @@ private fun ListScreen(
                         )
                     }
                     Text(
-                        "Сдаются сейчас и сданы в ${java.time.LocalDate.now().year - 1}–${java.time.LocalDate.now().year}" +
+                        "Без центральных кондиционеров" +
                             (state.updatedAt?.let { " · ${prettyDate(it)}" } ?: ""),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -160,7 +200,7 @@ private fun ListScreen(
                 trailingIcon = {
                     if (state.query.isNotEmpty()) IconButton(onClick = { onQuery("") }) { Icon(Icons.Default.Clear, "Очистить") }
                 },
-                placeholder = { Text("ЖК, застройщик, улица") },
+                placeholder = { Text("ЖК, улица, застройщик") },
                 singleLine = true,
                 shape = RoundedCornerShape(28.dp),
                 colors = TextFieldDefaults.colors(
@@ -241,7 +281,6 @@ private fun EmptyState(state: UiState) {
         state.query.isNotBlank() -> "Ничего не найдено"
         state.filter == Filter.SOON -> "Сейчас ни один дом не сдаётся в ближайшие 2 недели. Появится — придёт уведомление."
         state.filter == Filter.BUILT -> "За последний год сданных ЖК в данных нет."
-        state.filter == Filter.WITH_MAX -> "У этих ЖК чата в MAX пока нет. Появится — придёт уведомление."
         else -> "Сейчас нет ЖК, которые сдаются или недавно сданы."
     }
     Text(
@@ -253,14 +292,15 @@ private fun EmptyState(state: UiState) {
 }
 
 @Composable
-private fun ComplexCard(c: Complex, onClick: () -> Unit) {
+fun ComplexCard(c: Complex, onClick: () -> Unit) {
     Card(
         onClick = onClick,
-        shape = RoundedCornerShape(20.dp),
+        shape = RoundedCornerShape(22.dp),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
         border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
         modifier = Modifier.fillMaxWidth(),
     ) {
+        c.photo?.let { Photo(it, Modifier.fillMaxWidth().height(150.dp)) }
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
@@ -271,12 +311,12 @@ private fun ComplexCard(c: Complex, onClick: () -> Unit) {
                     overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.weight(1f),
                 )
-                if (c.hasMax) MaxBadge()
             }
+            AddressLine(c.address)
             listOfNotNull(c.developer, c.district).takeIf { it.isNotEmpty() }?.let {
                 Text(
                     it.joinToString(" · "),
-                    style = MaterialTheme.typography.bodyMedium,
+                    style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
@@ -294,16 +334,26 @@ private fun ComplexCard(c: Complex, onClick: () -> Unit) {
     }
 }
 
+/** «📍 Уссурийская улица, 31». */
 @Composable
-private fun MaxBadge() {
-    Surface(color = MaxBlue, contentColor = Color.White, shape = RoundedCornerShape(50)) {
-        Text(
-            "MAX",
-            style = MaterialTheme.typography.labelMedium,
-            fontWeight = FontWeight.Bold,
-            modifier = Modifier.padding(horizontal = 10.dp, vertical = 3.dp),
-        )
+private fun AddressLine(address: String?, modifier: Modifier = Modifier) {
+    if (address.isNullOrBlank()) return
+    Row(modifier, verticalAlignment = Alignment.CenterVertically) {
+        Icon(Icons.Default.Place, null, Modifier.size(16.dp), tint = MaterialTheme.colorScheme.primary)
+        Spacer(Modifier.size(4.dp))
+        Text(address, style = MaterialTheme.typography.bodyMedium, maxLines = 2, overflow = TextOverflow.Ellipsis)
     }
+}
+
+/** Фото ЖК; пока грузится — спокойный фон. */
+@Composable
+private fun Photo(url: String, modifier: Modifier) {
+    AsyncImage(
+        model = url,
+        contentDescription = null,
+        contentScale = ContentScale.Crop,
+        modifier = modifier.background(MaterialTheme.colorScheme.surfaceVariant),
+    )
 }
 
 private enum class Tone { Soon, Built, Warn }
@@ -334,6 +384,13 @@ private fun Pill(text: String, tone: Tone, icon: ImageVector) {
         Spacer(Modifier.size(5.dp))
         Text(text, style = MaterialTheme.typography.labelLarge, color = fg)
     }
+}
+
+/** Что известно о кондиционировании (ЖК с центральной системой в списке не показываем). */
+private fun acLine(c: Complex): String = when (c.ac) {
+    "NOT_FOUND" -> "Центральной системы нет — ставят жильцы"
+    "CENTRAL" -> "Центральная система"
+    else -> "Застройщик не указывает"
 }
 
 /** «3 дома · 455 кв.» */
@@ -395,8 +452,15 @@ private fun DetailScreen(c: Complex, onBack: () -> Unit) {
             Modifier.padding(padding).fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
+            c.photo?.let { Photo(it, Modifier.fillMaxWidth().height(220.dp).clip(RoundedCornerShape(22.dp))) }
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Text(c.name, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
+                AddressLine(
+                    c.address,
+                    Modifier.clickable(enabled = c.lat != null) {
+                        runCatching { uri.openUri("https://yandex.ru/maps/?pt=${c.lon},${c.lat}&z=17&l=map") }
+                    },
+                )
                 listOfNotNull(c.developer, c.district).takeIf { it.isNotEmpty() }?.let {
                     Text(it.joinToString(" · "), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
@@ -404,25 +468,9 @@ private fun DetailScreen(c: Complex, onBack: () -> Unit) {
                 DatePill(c)
             }
 
-            // Главное — чат в MAX.
-            if (c.hasMax) {
-                c.maxChats.forEach { ch ->
-                    Button(
-                        onClick = { runCatching { uri.openUri(ch.url) } },
-                        colors = ButtonDefaults.buttonColors(containerColor = MaxBlue, contentColor = Color.White),
-                        shape = RoundedCornerShape(16.dp),
-                        contentPadding = PaddingValues(vertical = 16.dp, horizontal = 20.dp),
-                        modifier = Modifier.fillMaxWidth(),
-                    ) {
-                        Icon(Icons.AutoMirrored.Filled.Chat, null, Modifier.size(22.dp))
-                        Spacer(Modifier.size(10.dp))
-                        Text("Открыть чат в MAX", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
-                    }
-                }
-            }
-
             // Ключевые цифры
             InfoCard {
+                Fact("Кондиционеры", acLine(c))
                 Fact("Дома", housesLine(c))
                 if (c.isSoon()) c.dueMonth?.let { Fact("Ближайшая сдача", monthTitle(it)) }
                 if (!c.isSoon()) Fact("Сдача", c.builtTitle())
@@ -462,7 +510,7 @@ private fun DetailScreen(c: Complex, onBack: () -> Unit) {
                 }
             }
             Text(
-                "Данные собраны автоматически из открытых источников (ЕИСЖС через ufa-jk.ru, сроки домов — ufa.1kvartal.ru) и могут содержать ошибки. Перед сделкой сверяйте с наш.дом.рф и застройщиком.",
+                "Данные собраны автоматически из открытых источников (ЕИСЖС через ufa-jk.ru, сроки и фото домов — ufa.1kvartal.ru, адреса — OpenStreetMap, кондиционирование — сайты застройщиков) и могут содержать ошибки. Перед сделкой сверяйте с наш.дом.рф и застройщиком.",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -488,7 +536,11 @@ private fun HousesCard(c: Complex) {
     InfoCard {
         shown.forEach { h ->
             val q = Quarter.parse(h.quarter)?.title
-            Fact(h.house, if (h.status == Status.BUILT) "Сдан" + (q?.let { " · $it" } ?: "") else "Сдача" + (q?.let { " · $it" } ?: " — срок уточняется"))
+            Fact(
+                h.house,
+                if (h.status == Status.BUILT) "Сдан" + (q?.let { " · $it" } ?: "") else "Сдача" + (q?.let { " · $it" } ?: " — срок уточняется"),
+                sub = h.address,
+            )
         }
         if (sorted.size > shown.size) Fact("И ещё", "${sorted.size - shown.size}")
     }
@@ -510,15 +562,13 @@ private fun InfoCard(content: @Composable () -> Unit) {
 
 /** Строка «подпись — значение»; пустые значения не показываем. */
 @Composable
-private fun Fact(label: String, value: String?) {
+private fun Fact(label: String, value: String?, sub: String? = null) {
     if (value.isNullOrBlank()) return
     Row(Modifier.fillMaxWidth().padding(vertical = 9.dp), verticalAlignment = Alignment.Top) {
-        Text(
-            label,
-            style = MaterialTheme.typography.bodyMedium,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-            modifier = Modifier.weight(0.42f),
-        )
+        Column(Modifier.weight(0.42f)) {
+            Text(label, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            sub?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.8f)) }
+        }
         Text(value, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.Medium, modifier = Modifier.weight(0.58f))
     }
 }

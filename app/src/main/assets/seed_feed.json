@@ -1,7 +1,7 @@
 {
- "schemaVersion": 3,
+ "schemaVersion": 4,
  "updatedAt": "2026-12-06",
- "generatedAt": "2026-12-05T21:12:08+00:00",
+ "generatedAt": "2026-12-06T15:17:03+00:00",
  "complexes": [
   {
    "id": "unikum",
@@ -52,7 +52,21 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2027-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-535-kvartal/"
+    },
+    {
+     "house": "Дом 2",
+     "status": "BUILDING",
+     "quarter": "2027-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-535-kvartal/"
+    }
+   ]
   },
   {
    "id": "8-marta",
@@ -103,7 +117,82 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 10",
+     "status": "BUILDING",
+     "quarter": "2027-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-10-v-zhk-8-marta/"
+    },
+    {
+     "house": "Корпус 9",
+     "status": "BUILDING",
+     "quarter": "2027-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-9-v-zhk-8-marta/"
+    },
+    {
+     "house": "Корпус 8",
+     "status": "BUILDING",
+     "quarter": "2027-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-8-v-zhk-8-marta/"
+    },
+    {
+     "house": "Корпус 12",
+     "status": "BUILT",
+     "quarter": "2025-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-12-v-zhk-8-marta/"
+    },
+    {
+     "house": "Корпус 11",
+     "status": "BUILT",
+     "quarter": "2025-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-11-v-zhk-8-marta/"
+    },
+    {
+     "house": "Корпус 7",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-7-v-zhk-8-marta/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-8-marta/"
+    },
+    {
+     "house": "Корпус 4",
+     "status": "BUILT",
+     "quarter": "2022-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-8-marta/"
+    },
+    {
+     "house": "Корпус 6",
+     "status": "BUILT",
+     "quarter": "2021-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-6-v-zhk-8-marta/"
+    },
+    {
+     "house": "Корпус 5",
+     "status": "BUILT",
+     "quarter": "2021-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-5-v-zhk-8-marta/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2023-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-8-marta/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2023-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-8-marta/"
+    }
+   ],
+   "builtQuarter": "2025-Q2"
   },
   {
    "id": "8-nebo",
@@ -154,7 +243,57 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "6 этап",
+     "status": "BUILDING",
+     "quarter": "2039-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/6-jetap-v-zhk-8-nebo/"
+    },
+    {
+     "house": "7 этап",
+     "status": "BUILDING",
+     "quarter": "2039-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/7-jetap-v-zhk-8-nebo/"
+    },
+    {
+     "house": "8 этап",
+     "status": "BUILDING",
+     "quarter": "2039-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/8-jetap-v-zhk-8-nebo/"
+    },
+    {
+     "house": "5 этап",
+     "status": "BUILDING",
+     "quarter": "2039-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/5-jetap-v-zhk-8-nebo/"
+    },
+    {
+     "house": "3 этап",
+     "status": "BUILDING",
+     "quarter": "2039-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/3-jetap-v-zhk-8-nebo/"
+    },
+    {
+     "house": "4 этап",
+     "status": "BUILDING",
+     "quarter": "2039-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/4-jetap-v-zhk-8-nebo/"
+    },
+    {
+     "house": "1 этап",
+     "status": "BUILDING",
+     "quarter": "2027-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/1-jetap-v-zhk-8-nebo/"
+    },
+    {
+     "house": "2 этап",
+     "status": "BUILDING",
+     "quarter": "2027-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/2-jetap-v-zhk-8-nebo/"
+    }
+   ]
   },
   {
    "id": "art-plaza",
@@ -228,7 +367,22 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 2",
+     "status": "BUILDING",
+     "quarter": "2026-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-apartamenty-central-park/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-apartamenty-central-park/"
+    }
+   ],
+   "builtQuarter": "2021-Q4"
   },
   {
    "id": "semejnyj",
@@ -318,7 +472,16 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 15а",
+     "status": "BUILT",
+     "quarter": "2026-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-15a-v-zhk-divo-residence/"
+    }
+   ],
+   "builtQuarter": "2026-Q2"
   },
   {
    "id": "elementum",
@@ -371,6 +534,68 @@
      "match": "name"
     }
    ],
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 4",
+     "status": "BUILDING",
+     "quarter": "2027-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-elementum/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-elementum/"
+    },
+    {
+     "house": "Корпус 5",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-5-v-zhk-elementum/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-elementum/"
+    }
+   ],
+   "builtQuarter": "2025-Q4"
+  },
+  {
+   "id": "kv-e7ff6632e9",
+   "name": "Grand Avenue",
+   "altNames": [],
+   "developer": "АО СЗ ГРАНД АВЕНЮ",
+   "district": "Советский р-н",
+   "microdistrict": null,
+   "address": "бульвар Ибрагимова",
+   "status": "BUILDING",
+   "completion": "2027-Q1",
+   "housesTotal": 1,
+   "housesBuilt": 0,
+   "builtYear": null,
+   "nextDue": "2027-03",
+   "builtAt": null,
+   "apartments": null,
+   "lat": null,
+   "lon": null,
+   "sources": [
+    {
+     "title": "ufa.1kvartal.ru",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-grand-avenue/"
+    }
+   ],
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2027-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-grand-avenue/"
+    }
+   ],
+   "chats": [],
    "verified": false
   },
   {
@@ -407,7 +632,16 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-grand-family/"
+    }
+   ],
+   "builtQuarter": "2024-Q4"
   },
   {
    "id": "grand",
@@ -657,7 +891,16 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2022-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-lifepark/"
+    }
+   ],
+   "builtQuarter": "2022-Q3"
   },
   {
    "id": "novaland",
@@ -724,6 +967,209 @@
      "match": "name"
     }
    ],
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 15",
+     "status": "BUILT",
+     "quarter": "2026-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-15-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 22",
+     "status": "BUILT",
+     "quarter": "2025-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-22-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 18",
+     "status": "BUILT",
+     "quarter": "2025-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-18-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 20",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-20-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 24",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-24-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 12",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-12-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 13",
+     "status": "BUILT",
+     "quarter": "2024-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-13-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 16",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-16-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 12 квартал 21",
+     "status": "BUILT",
+     "quarter": "2025-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-12-kvartal-21-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 21",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-21-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 17",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-17-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 19",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-19-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 23",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-23-v-zhk-novaland/"
+    },
+    {
+     "house": "Дом 4",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-4-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 6",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-6-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 3",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-3-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 1, блок-секция А,Б,В,Г",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-blok-sekcija-abvg-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 1, блок-секция Д,Е,Ж,И",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-blok-sekcija-dezhi-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 8",
+     "status": "BUILT",
+     "quarter": "2023-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-8-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 7",
+     "status": "BUILT",
+     "quarter": "2023-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-7-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 9",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-9-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 5",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-5-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 11",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-11-v-zhk-novaland/"
+    },
+    {
+     "house": "Литер 2",
+     "status": "BUILT",
+     "quarter": "2021-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-2-v-zhk-novaland/"
+    }
+   ],
+   "builtQuarter": "2026-Q2"
+  },
+  {
+   "id": "kv-8d44150811",
+   "name": "THE SKY",
+   "altNames": [],
+   "developer": "СУ №1",
+   "district": "Ленинский р-н",
+   "microdistrict": null,
+   "address": "улица Султанова",
+   "status": "BUILDING",
+   "completion": "2027-Q4",
+   "housesTotal": 2,
+   "housesBuilt": 0,
+   "builtYear": null,
+   "nextDue": "2026-12",
+   "builtAt": null,
+   "apartments": null,
+   "lat": null,
+   "lon": null,
+   "sources": [
+    {
+     "title": "ufa.1kvartal.ru",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-the-sky/"
+    }
+   ],
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2027-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-the-sky/"
+    },
+    {
+     "house": "Дом 2",
+     "status": "BUILDING",
+     "quarter": "2026-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-the-sky/"
+    }
+   ],
+   "chats": [
+    {
+     "title": "The Sky / Скай",
+     "url": "https://t.me/the_sky_zhk_ufa",
+     "kind": "TELEGRAM",
+     "via": "https://ufa.chatnovosela.ru/object/the_sky_skay",
+     "match": "name"
+    },
+    {
+     "title": "The Sky / Скай",
+     "url": "https://web.sosedi.chat/group/u0MyIhY8",
+     "kind": "SOSEDI",
+     "via": "https://ufa.chatnovosela.ru/object/the_sky_skay",
+     "match": "name"
+    }
+   ],
    "verified": false
   },
   {
@@ -775,7 +1221,28 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Блок-секция С-11, С-12",
+     "status": "BUILT",
+     "quarter": "2024-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/blok-sekcija-s-11-s-12-v-zhk-tau-house/"
+    },
+    {
+     "house": "Блок-секция С-7, С-8, С-9, С-10",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/blok-sekcija-s-7-s-8-s-9-s-10-v-zhk-tau-house/"
+    },
+    {
+     "house": "Блок-секция С-1, С-2, С-3, С-4, С-5, С-6",
+     "status": "BUILT",
+     "quarter": "2023-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/blok-sekcija-s-1-s-2-s-3-s-4-s-5-s-6-v-zhk-tau-house/"
+    }
+   ],
+   "builtQuarter": "2024-Q3"
   },
   {
    "id": "terle-park",
@@ -828,7 +1295,22 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 2",
+     "status": "BUILDING",
+     "quarter": "2026-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-terle-park/"
+    },
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-terle-park/"
+    }
+   ],
+   "builtQuarter": "2025-Q4"
   },
   {
    "id": "aviator",
@@ -879,7 +1361,22 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 2",
+     "status": "BUILT",
+     "quarter": "2018-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-2-v-zhk-aviator/"
+    },
+    {
+     "house": "Литер 1",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-aviator/"
+    }
+   ],
+   "builtQuarter": "2019-Q4"
   },
   {
    "id": "agidel",
@@ -966,7 +1463,136 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 1",
+     "status": "BUILDING",
+     "quarter": "2027-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-akvarel/"
+    },
+    {
+     "house": "Литер 6",
+     "status": "BUILDING",
+     "quarter": "2027-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-6-v-zhk-akvarel/"
+    },
+    {
+     "house": "Литер 7",
+     "status": "BUILDING",
+     "quarter": "2026-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-7-v-zhk-akvarel/"
+    },
+    {
+     "house": "Литер 10",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-10-v-zhk-akvarel/"
+    },
+    {
+     "house": "Литер 18",
+     "status": "BUILT",
+     "quarter": "2018-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-18-v-zhk-akvarel/"
+    },
+    {
+     "house": "Литер 19",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-19-v-zhk-akvarel/"
+    },
+    {
+     "house": "Литер 8",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-8-v-zhk-akvarel/"
+    },
+    {
+     "house": "Литер 9",
+     "status": "BUILT",
+     "quarter": "2022-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-9-v-zhk-akvarel/"
+    },
+    {
+     "house": "Литер 16",
+     "status": "BUILT",
+     "quarter": "2022-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-16-v-zhk-akvarel/"
+    },
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-akvarel/"
+    },
+    {
+     "house": "Дом 2",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-akvarel/"
+    },
+    {
+     "house": "Дом 3",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-3-v-zhk-akvarel/"
+    },
+    {
+     "house": "Дом 4",
+     "status": "BUILT",
+     "quarter": "2024-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-4-v-zhk-akvarel/"
+    },
+    {
+     "house": "Литера 5, блок-секция Г",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/litera-5-blok-sekcija-g-v-zhk-akvarel/"
+    },
+    {
+     "house": "Литера 5, блок-секция Д",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/litera-5-blok-sekcija-d-v-zhk-akvarel/"
+    },
+    {
+     "house": "Литера 5, блок-секция В",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/litera-5-blok-sekcija-v-v-zhk-akvarel/"
+    },
+    {
+     "house": "Литера 5, блок-секция Б",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/litera-5-blok-sekcija-b-v-zhk-akvarel/"
+    },
+    {
+     "house": "Литера 5, блок-секция А",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/litera-5-blok-sekcija-a-v-zhk-akvarel/"
+    },
+    {
+     "house": "Литера 5, блок-секция Е",
+     "status": "BUILT",
+     "quarter": "2022-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/litera-5-blok-sekcija-e-v-zhk-akvarel/"
+    },
+    {
+     "house": "Литера 5, блок-секция И",
+     "status": "BUILT",
+     "quarter": "2022-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/litera-5-blok-sekcija-i-v-zhk-akvarel/"
+    },
+    {
+     "house": "Литера 5, блок-секция Ж",
+     "status": "BUILT",
+     "quarter": "2022-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/litera-5-blok-sekcija-zh-v-zhk-akvarel/"
+    }
+   ],
+   "builtQuarter": "2024-Q4"
   },
   {
    "id": "aksakovskij",
@@ -1017,7 +1643,28 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 3",
+     "status": "BUILT",
+     "quarter": "2024-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-3-v-zhk-aksakovskij/"
+    },
+    {
+     "house": "Литер 2",
+     "status": "BUILT",
+     "quarter": "2024-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-2-v-zhk-aksakovskij/"
+    },
+    {
+     "house": "Литер 1",
+     "status": "BUILT",
+     "quarter": "2020-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-aksakovskij/"
+    }
+   ],
+   "builtQuarter": "2024-Q2"
   },
   {
    "id": "alpijskij-park",
@@ -1071,6 +1718,102 @@
    "verified": false
   },
   {
+   "id": "kv-f81fa8d0ab",
+   "name": "Апартаменты IDEЯ",
+   "altNames": [],
+   "developer": "ДОМ-ИНВЕСТИЦИИ",
+   "district": "Октябрьский р-н",
+   "microdistrict": null,
+   "address": "улица Адмирала Макарова",
+   "status": "PARTLY_BUILT",
+   "completion": "2026-Q4",
+   "housesTotal": 5,
+   "housesBuilt": 3,
+   "builtYear": 2026,
+   "nextDue": "2026-12",
+   "builtAt": null,
+   "apartments": null,
+   "lat": null,
+   "lon": null,
+   "sources": [
+    {
+     "title": "ufa.1kvartal.ru",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-apartamenty-ideja/"
+    }
+   ],
+   "houses": [
+    {
+     "house": "Корпус 2",
+     "status": "BUILDING",
+     "quarter": "2026-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-apartamenty-ideja/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILT",
+     "quarter": "2026-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-apartamenty-ideja/"
+    },
+    {
+     "house": "Корпус 5",
+     "status": "BUILDING",
+     "quarter": "2026-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-5-v-zhk-apartamenty-ideja/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-apartamenty-ideja/"
+    },
+    {
+     "house": "Корпус 4",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-apartamenty-ideja/"
+    }
+   ],
+   "chats": [],
+   "verified": false,
+   "builtQuarter": "2026-Q1"
+  },
+  {
+   "id": "kv-e8aebdeb69",
+   "name": "Апартаменты ФЕРИН",
+   "altNames": [],
+   "developer": null,
+   "district": "Калининский р-н",
+   "microdistrict": "Инорс",
+   "address": "улица Ферина",
+   "status": "BUILT",
+   "completion": "2025-Q2",
+   "housesTotal": 1,
+   "housesBuilt": 1,
+   "builtYear": 2025,
+   "nextDue": null,
+   "builtAt": null,
+   "apartments": null,
+   "lat": null,
+   "lon": null,
+   "sources": [
+    {
+     "title": "ufa.1kvartal.ru",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-apartamenty-ferin/"
+    }
+   ],
+   "houses": [
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2025-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-apartamenty-ferin/"
+    }
+   ],
+   "chats": [],
+   "verified": false,
+   "builtQuarter": "2025-Q2"
+  },
+  {
    "id": "arbat",
    "name": "Арбат",
    "altNames": [],
@@ -1104,7 +1847,16 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-arbat/"
+    }
+   ],
+   "builtQuarter": "2022-Q4"
   },
   {
    "id": "aristokrat",
@@ -1155,7 +1907,22 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2020-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-aristokrat/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2020-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-aristokrat/"
+    }
+   ],
+   "builtQuarter": "2020-Q1"
   },
   {
    "id": "art-kvartal",
@@ -1191,7 +1958,21 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 10",
+     "status": "BUILDING",
+     "quarter": "2030-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-10-v-zhk-art-kvartal/"
+    },
+    {
+     "house": "Литер 9",
+     "status": "BUILDING",
+     "quarter": "2030-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-9-v-zhk-art-kvartal/"
+    }
+   ]
   },
   {
    "id": "atlantis",
@@ -1242,7 +2023,27 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 1",
+     "status": "BUILDING",
+     "quarter": "2034-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-atlantis/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILDING",
+     "quarter": null,
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-atlantis/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILDING",
+     "quarter": "2027-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-atlantis/"
+    }
+   ]
   },
   {
    "id": "veter",
@@ -1296,7 +2097,22 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2026-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-veter/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILDING",
+     "quarter": "2027-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-veter/"
+    }
+   ],
+   "builtQuarter": "2026-Q2"
   },
   {
    "id": "aurika",
@@ -1332,7 +2148,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Секции 1А; 1Б; 2А; 2Б; 3А; 3Б",
+     "status": "BUILDING",
+     "quarter": "2029-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/sekcii-1a-1b-2a-2b-3a-3b-v-zhk-aurika/"
+    }
+   ]
   },
   {
    "id": "aurum",
@@ -1368,7 +2192,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2026-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-aurum/"
+    }
+   ]
   },
   {
    "id": "belaya-reka",
@@ -1419,7 +2251,28 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "блок-секция Г",
+     "status": "BUILDING",
+     "quarter": null,
+     "url": "https://ufa.1kvartal.ru/realty/blok-sekcija-g-v-zhk-belaja-reka/"
+    },
+    {
+     "house": "блок-секция В",
+     "status": "BUILDING",
+     "quarter": null,
+     "url": "https://ufa.1kvartal.ru/realty/blok-sekcija-v-v-zhk-belaja-reka/"
+    },
+    {
+     "house": "блок-секция А, Б",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/blok-sekcija-a-b-v-zhk-belaja-reka/"
+    }
+   ],
+   "builtQuarter": "2020-Q4"
   },
   {
    "id": "belye-rosy",
@@ -1470,6 +2323,74 @@
      "match": "name"
     }
    ],
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 5",
+     "status": "BUILT",
+     "quarter": "2023-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-5-v-zhk-belye-rosy/"
+    },
+    {
+     "house": "Литер 11",
+     "status": "BUILT",
+     "quarter": "2022-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-11-v-zhk-belye-rosy/"
+    },
+    {
+     "house": "Литер 10",
+     "status": "BUILT",
+     "quarter": "2021-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-10-v-zhk-belye-rosy/"
+    },
+    {
+     "house": "Литер 7",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-7-v-zhk-belye-rosy/"
+    },
+    {
+     "house": "Литер 9",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-9-v-zhk-belye-rosy/"
+    }
+   ],
+   "builtQuarter": "2023-Q2"
+  },
+  {
+   "id": "kv-5486c81c8c",
+   "name": "Библиотечный",
+   "altNames": [],
+   "developer": "ООО СЗ ФЖС — УФА №1",
+   "district": "Советский р-н",
+   "microdistrict": "Зелёная Роща",
+   "address": "Красноводская улица",
+   "status": "BUILDING",
+   "completion": "2026-Q4",
+   "housesTotal": 1,
+   "housesBuilt": 0,
+   "builtYear": null,
+   "nextDue": "2026-12",
+   "builtAt": null,
+   "apartments": null,
+   "lat": null,
+   "lon": null,
+   "sources": [
+    {
+     "title": "ufa.1kvartal.ru",
+     "url": "https://ufa.1kvartal.ru/realty/dom-18-v-zhk-bibliotechnyj/"
+    }
+   ],
+   "houses": [
+    {
+     "house": "Дом 18",
+     "status": "BUILDING",
+     "quarter": "2026-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-18-v-zhk-bibliotechnyj/"
+    }
+   ],
+   "chats": [],
    "verified": false
   },
   {
@@ -1506,7 +2427,16 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-bio-park/"
+    }
+   ],
+   "builtQuarter": "2024-Q4"
   },
   {
    "id": "bionika-park",
@@ -1559,7 +2489,22 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2026-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-bionika-park/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILDING",
+     "quarter": "2026-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-bionika-park/"
+    }
+   ],
+   "builtQuarter": "2026-Q1"
   },
   {
    "id": "biosfera",
@@ -1610,7 +2555,16 @@
      "match": "name~"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2021-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-biosfera/"
+    }
+   ],
+   "builtQuarter": "2021-Q2"
   },
   {
    "id": "biosfera-vysota",
@@ -1661,7 +2615,16 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 9",
+     "status": "BUILT",
+     "quarter": "2022-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-9-v-zhk-biosfera-vysota/"
+    }
+   ],
+   "builtQuarter": "2022-Q2"
   },
   {
    "id": "botanika",
@@ -1712,7 +2675,28 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 3",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-botanika/"
+    },
+    {
+     "house": "Корпус 5",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-5-v-zhk-botanika/"
+    },
+    {
+     "house": "Корпус 4",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-botanika/"
+    }
+   ],
+   "builtQuarter": "2021-Q4"
   },
   {
    "id": "botanicheskij-sad",
@@ -1748,7 +2732,22 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 17",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-17-v-zhk-botanicheskij-sad/"
+    },
+    {
+     "house": "Дом 19",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-19-v-zhk-botanicheskij-sad/"
+    }
+   ],
+   "builtQuarter": "2023-Q4"
   },
   {
    "id": "bulvar",
@@ -1856,7 +2855,28 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 3",
+     "status": "BUILT",
+     "quarter": "2019-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-venskij-les/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-venskij-les/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2020-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-venskij-les/"
+    }
+   ],
+   "builtQuarter": "2020-Q4"
   },
   {
    "id": "vershina",
@@ -1892,7 +2912,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2027-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-vershina/"
+    }
+   ]
   },
   {
    "id": "vesennij",
@@ -2053,7 +3081,40 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "литера 3, блок-секция Г,Д,Е",
+     "status": "BUILT",
+     "quarter": "2020-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/litera-3-blok-sekcija-gde-v-zhk-vidnyj/"
+    },
+    {
+     "house": "литера 3, блок-секция А,Б,В",
+     "status": "BUILT",
+     "quarter": "2019-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/litera-3-blok-sekcija-abv-v-zhk-vidnyj/"
+    },
+    {
+     "house": "литера 3, блок-секция К",
+     "status": "BUILT",
+     "quarter": "2020-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/litera-3-blok-sekcija-k-v-zhk-vidnyj/"
+    },
+    {
+     "house": "литера 3, блок-секция Ж,И",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/litera-3-blok-sekcija-zhi-v-zhk-vidnyj/"
+    },
+    {
+     "house": "литера 3, блок-секция Л,М,Н",
+     "status": "BUILT",
+     "quarter": "2021-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/litera-3-blok-sekcija-lmn-v-zhk-vidnyj/"
+    }
+   ],
+   "builtQuarter": "2021-Q2"
   },
   {
    "id": "vishnya",
@@ -2104,7 +3165,76 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 9",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-9-v-zhk-vishnja/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-vishnja/"
+    },
+    {
+     "house": "Корпус 10",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-10-v-zhk-vishnja/"
+    },
+    {
+     "house": "Корпус 11",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-11-v-zhk-vishnja/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-vishnja/"
+    },
+    {
+     "house": "Корпус 4",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-vishnja/"
+    },
+    {
+     "house": "Корпус 5",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-5-v-zhk-vishnja/"
+    },
+    {
+     "house": "Корпус 6",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-6-v-zhk-vishnja/"
+    },
+    {
+     "house": "Корпус 7",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-7-v-zhk-vishnja/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-vishnja/"
+    },
+    {
+     "house": "Корпус 8",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-8-v-zhk-vishnja/"
+    }
+   ],
+   "builtQuarter": "2024-Q4"
   },
   {
    "id": "volna",
@@ -2155,7 +3285,27 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 19",
+     "status": "BUILDING",
+     "quarter": "2027-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-19-v-zhk-volna/"
+    },
+    {
+     "house": "Литер 20",
+     "status": "BUILDING",
+     "quarter": "2027-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-20-v-zhk-volna/"
+    },
+    {
+     "house": "Литер 13",
+     "status": "BUILDING",
+     "quarter": "2027-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-13-v-zhk-volna/"
+    }
+   ]
   },
   {
    "id": "voskresenskij",
@@ -2191,7 +3341,16 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 12",
+     "status": "BUILT",
+     "quarter": "2019-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-12-v-zhk-voskresenskij/"
+    }
+   ],
+   "builtQuarter": "2019-Q2"
   },
   {
    "id": "vremena-goda",
@@ -2242,7 +3401,40 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 33/40",
+     "status": "BUILT",
+     "quarter": "2021-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-33-40-v-zhk-vremena-goda/"
+    },
+    {
+     "house": "Литер 1",
+     "status": "BUILT",
+     "quarter": "2022-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-vremena-goda/"
+    },
+    {
+     "house": "Литер 33/43",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-33-43-v-zhk-vremena-goda/"
+    },
+    {
+     "house": "Литер 33/42",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-33-42-v-zhk-vremena-goda/"
+    },
+    {
+     "house": "Литер 33/41",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-33-41-v-zhk-vremena-goda/"
+    }
+   ],
+   "builtQuarter": "2022-Q2"
   },
   {
    "id": "vybor-pervyh",
@@ -2278,7 +3470,16 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2024-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-vybor-pervyh/"
+    }
+   ],
+   "builtQuarter": "2024-Q2"
   },
   {
    "id": "geos",
@@ -2314,7 +3515,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Секции А; Б",
+     "status": "BUILDING",
+     "quarter": "2029-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/sekcii-a-b-v-zhk-geos/"
+    }
+   ]
   },
   {
    "id": "glumilino",
@@ -2386,7 +3595,16 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 11",
+     "status": "BUILT",
+     "quarter": "2018-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-11-v-zhk-glumilino-2/"
+    }
+   ],
+   "builtQuarter": "2018-Q4"
   },
   {
    "id": "gollandskij-dvorik",
@@ -2473,7 +3691,136 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 7.10",
+     "status": "BUILDING",
+     "quarter": "2028-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-7-10-v-zhk-gorod-prirody/"
+    },
+    {
+     "house": "Дом 7.11",
+     "status": "BUILDING",
+     "quarter": "2028-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-7-11-v-zhk-gorod-prirody/"
+    },
+    {
+     "house": "Дом 11.1",
+     "status": "BUILDING",
+     "quarter": "2029-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-11-1-v-zhk-gorod-prirody/"
+    },
+    {
+     "house": "Дом 11",
+     "status": "BUILDING",
+     "quarter": "2028-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-11-v-zhk-gorod-prirody/"
+    },
+    {
+     "house": "Дом 12",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-12-v-zhk-gorod-prirody/"
+    },
+    {
+     "house": "Дом 13",
+     "status": "BUILDING",
+     "quarter": "2027-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-13-v-zhk-gorod-prirody/"
+    },
+    {
+     "house": "Дом 18",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-18-v-zhk-gorod-prirody/"
+    },
+    {
+     "house": "Дом 6",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-6-v-zhk-gorod-prirody/"
+    },
+    {
+     "house": "Дом 15",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-15-v-zhk-gorod-prirody/"
+    },
+    {
+     "house": "Дом 16",
+     "status": "BUILT",
+     "quarter": "2025-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-16-v-zhk-gorod-prirody/"
+    },
+    {
+     "house": "Дом 14",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-14-v-zhk-gorod-prirody/"
+    },
+    {
+     "house": "Дом 5",
+     "status": "BUILT",
+     "quarter": "2023-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-5-v-zhk-gorod-prirody/"
+    },
+    {
+     "house": "Дом 10",
+     "status": "BUILT",
+     "quarter": "2023-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-10-v-zhk-gorod-prirody/"
+    },
+    {
+     "house": "Дом 17",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-17-v-zhk-gorod-prirody/"
+    },
+    {
+     "house": "Дом 4",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-4-v-zhk-gorod-prirody/"
+    },
+    {
+     "house": "Дом 8",
+     "status": "BUILT",
+     "quarter": "2023-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-8-v-zhk-gorod-prirody/"
+    },
+    {
+     "house": "Дом 9",
+     "status": "BUILT",
+     "quarter": "2023-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-9-v-zhk-gorod-prirody/"
+    },
+    {
+     "house": "Дом 2",
+     "status": "BUILT",
+     "quarter": "2023-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-gorod-prirody/"
+    },
+    {
+     "house": "Дом 3",
+     "status": "BUILT",
+     "quarter": "2023-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-3-v-zhk-gorod-prirody/"
+    },
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-gorod-prirody/"
+    },
+    {
+     "house": "Дом 7",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-7-v-zhk-gorod-prirody/"
+    }
+   ],
+   "builtQuarter": "2025-Q4"
   },
   {
    "id": "grand-avenyu",
@@ -2545,7 +3892,28 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 3, 2А",
+     "status": "BUILDING",
+     "quarter": "2028-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-3-2a-v-zhk-grani/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILDING",
+     "quarter": "2026-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-grani/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2024-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-grani/"
+    }
+   ],
+   "builtQuarter": "2024-Q3"
   },
   {
    "id": "gurevskij",
@@ -2689,7 +4057,139 @@
     }
    ],
    "chats": [],
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 16",
+     "status": "BUILDING",
+     "quarter": "2028-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-16-v-zhk-dinamika/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILDING",
+     "quarter": "2029-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-dinamika/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILDING",
+     "quarter": "2029-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-dinamika/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILDING",
+     "quarter": "2029-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-dinamika/"
+    }
+   ]
+  },
+  {
+   "id": "kv-288a60cbd8",
+   "name": "Дом на Бородинской",
+   "altNames": [],
+   "developer": "ООО СЗ ПРОФ-МАСТЕР",
+   "district": "Кировский р-н",
+   "microdistrict": "Кузнецовский Затон",
+   "address": "улица Пугачёва",
+   "status": "BUILDING",
+   "completion": "2026-Q3",
+   "housesTotal": 1,
+   "housesBuilt": 0,
+   "builtYear": null,
+   "nextDue": "2026-09",
+   "builtAt": null,
+   "apartments": null,
+   "lat": null,
+   "lon": null,
+   "sources": [
+    {
+     "title": "ufa.1kvartal.ru",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-dom-na-borodinskoj/"
+    }
+   ],
+   "houses": [
+    {
+     "house": "Корпус 2",
+     "status": "BUILDING",
+     "quarter": "2026-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-dom-na-borodinskoj/"
+    }
+   ],
+   "chats": [],
    "verified": false
+  },
+  {
+   "id": "kv-6c5d4371c7",
+   "name": "Дом по Чернышевского",
+   "altNames": [],
+   "developer": "АО СЗ ИСК г. Уфы",
+   "district": "Ленинский р-н",
+   "microdistrict": null,
+   "address": "улица Чернышевского",
+   "status": "BUILDING",
+   "completion": "2026-Q4",
+   "housesTotal": 1,
+   "housesBuilt": 0,
+   "builtYear": null,
+   "nextDue": "2026-12",
+   "builtAt": null,
+   "apartments": null,
+   "lat": null,
+   "lon": null,
+   "sources": [
+    {
+     "title": "ufa.1kvartal.ru",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-dom-po-chernyshevskogo/"
+    }
+   ],
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2026-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-dom-po-chernyshevskogo/"
+    }
+   ],
+   "chats": [],
+   "verified": false
+  },
+  {
+   "id": "kv-5311157497",
+   "name": "Дом у Парка",
+   "altNames": [],
+   "developer": "ООО СЗ ТРАСТ-ИНВЕСТ",
+   "district": "Советский р-н",
+   "microdistrict": "Зелёная Роща",
+   "address": "улица Минигали Губайдуллина",
+   "status": "BUILT",
+   "completion": "2025-Q2",
+   "housesTotal": 1,
+   "housesBuilt": 1,
+   "builtYear": 2025,
+   "nextDue": null,
+   "builtAt": null,
+   "apartments": null,
+   "lat": null,
+   "lon": null,
+   "sources": [
+    {
+     "title": "ufa.1kvartal.ru",
+     "url": "https://ufa.1kvartal.ru/realty/dom-8-v-zhk-dom-u-parka/"
+    }
+   ],
+   "houses": [
+    {
+     "house": "Дом 8",
+     "status": "BUILT",
+     "quarter": "2025-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-8-v-zhk-dom-u-parka/"
+    }
+   ],
+   "chats": [],
+   "verified": false,
+   "builtQuarter": "2025-Q2"
   },
   {
    "id": "dostoevskij",
@@ -2761,7 +4261,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1: Секции В; Г; Д",
+     "status": "BUILDING",
+     "quarter": "2029-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-sekcii-v-g-d-v-zhk-dostojanie/"
+    }
+   ]
   },
   {
    "id": "dualist",
@@ -2836,6 +4344,42 @@
    "verified": false
   },
   {
+   "id": "kv-512d6e6d28",
+   "name": "ЗЕЛЁНАЯ РОЩА",
+   "altNames": [],
+   "developer": "ПромСтройМонтаж",
+   "district": "Кировский р-н",
+   "microdistrict": "Зелёная Роща",
+   "address": "улица Менделеева",
+   "status": "BUILT",
+   "completion": "2025-Q3",
+   "housesTotal": 1,
+   "housesBuilt": 1,
+   "builtYear": 2025,
+   "nextDue": null,
+   "builtAt": null,
+   "apartments": null,
+   "lat": null,
+   "lon": null,
+   "sources": [
+    {
+     "title": "ufa.1kvartal.ru",
+     "url": "https://ufa.1kvartal.ru/realty/dom-134-v-zhk-zelenaja-roshha/"
+    }
+   ],
+   "houses": [
+    {
+     "house": "Дом 134",
+     "status": "BUILT",
+     "quarter": "2025-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-134-v-zhk-zelenaja-roshha/"
+    }
+   ],
+   "chats": [],
+   "verified": false,
+   "builtQuarter": "2025-Q3"
+  },
+  {
    "id": "zapadnyj-zaton",
    "name": "Западный Затон",
    "altNames": [],
@@ -2905,7 +4449,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпуса 1А; 2Б",
+     "status": "BUILDING",
+     "quarter": "2029-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpusa-1a-2b-v-zhk-zarja/"
+    }
+   ]
   },
   {
    "id": "zaton",
@@ -3007,7 +4559,22 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 5",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-5-v-zhk-zatonskie-zori/"
+    },
+    {
+     "house": "Строение 11",
+     "status": "BUILT",
+     "quarter": "2024-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/stroenie-11-v-zhk-zatonskie-zori/"
+    }
+   ],
+   "builtQuarter": "2024-Q2"
   },
   {
    "id": "zelenyj-bereg",
@@ -3096,7 +4663,22 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2025-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-znakovyj-kvartal-kondi-nova/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2025-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-znakovyj-kvartal-kondi-nova/"
+    }
+   ],
+   "builtQuarter": "2025-Q3"
   },
   {
    "id": "zolotoj-bereg",
@@ -3132,7 +4714,28 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 32/1",
+     "status": "BUILT",
+     "quarter": "2025-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-32-1-v-zhk-apartamenty-zolotoj-bereg/"
+    },
+    {
+     "house": "Дом 34",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-34-v-zhk-apartamenty-zolotoj-bereg/"
+    },
+    {
+     "house": "Дом 32",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-32-v-zhk-apartamenty-zolotoj-bereg/"
+    }
+   ],
+   "builtQuarter": "2025-Q3"
   },
   {
    "id": "zorge-park-3",
@@ -3183,7 +4786,22 @@
      "match": "name~"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 1",
+     "status": "BUILDING",
+     "quarter": "2029-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-zorge-park-3/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILT",
+     "quarter": "2023-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-zorge-park/"
+    }
+   ],
+   "builtQuarter": "2023-Q3"
   },
   {
    "id": "zorge-premer",
@@ -3321,7 +4939,28 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 2",
+     "status": "BUILT",
+     "quarter": "2018-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-2-v-zhk-izumrudnyj/"
+    },
+    {
+     "house": "литера 3, блок-секция А,Б,В,Г",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/litera-3-blok-sekcija-abvg-v-zhk-izumrudnyj/"
+    },
+    {
+     "house": "литера 3, блок-секция Д,Е,Ж,И",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/litera-3-blok-sekcija-dezhi-v-zhk-izumrudnyj/"
+    }
+   ],
+   "builtQuarter": "2021-Q4"
   },
   {
    "id": "imperial",
@@ -3372,7 +5011,40 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 2.4.",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-4-v-zhk-imperial/"
+    },
+    {
+     "house": "Дом 2.3.",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-3-v-zhk-imperial/"
+    },
+    {
+     "house": "Дом 2.5.",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-5-v-zhk-imperial/"
+    },
+    {
+     "house": "Дом 2.2.",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-2-v-zhk-imperial/"
+    },
+    {
+     "house": "Дом 2.1.",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-1-v-zhk-imperial/"
+    }
+   ],
+   "builtQuarter": "2022-Q4"
   },
   {
    "id": "iremel",
@@ -3408,7 +5080,16 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2021-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-iremel/"
+    }
+   ],
+   "builtQuarter": "2021-Q1"
   },
   {
    "id": "iremel-tauer",
@@ -3446,7 +5127,16 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-iremel-tower/"
+    }
+   ],
+   "builtQuarter": "2024-Q4"
   },
   {
    "id": "iskra",
@@ -3533,7 +5223,16 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-ijun/"
+    }
+   ],
+   "builtQuarter": "2021-Q4"
   },
   {
    "id": "jondoz",
@@ -3598,7 +5297,46 @@
      "match": "name~"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 5",
+     "status": "BUILDING",
+     "quarter": "2027-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-5-v-zhk-jondoz/"
+    },
+    {
+     "house": "Дом 6",
+     "status": "BUILT",
+     "quarter": "2026-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-6-v-zhk-jondoz/"
+    },
+    {
+     "house": "Дом 2",
+     "status": "BUILT",
+     "quarter": "2024-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-jondoz/"
+    },
+    {
+     "house": "Дом 3",
+     "status": "BUILT",
+     "quarter": "2022-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-3-v-zhk-jondoz/"
+    },
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2021-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-jondoz/"
+    },
+    {
+     "house": "Дом 4",
+     "status": "BUILT",
+     "quarter": "2020-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-4-v-zhk-jondoz/"
+    }
+   ],
+   "builtQuarter": "2026-Q1"
   },
   {
    "id": "jort",
@@ -3649,7 +5387,22 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 2",
+     "status": "BUILT",
+     "quarter": "2018-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-2-v-zhk-jort/"
+    },
+    {
+     "house": "Литер 3",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-3-v-zhk-jort/"
+    }
+   ],
+   "builtQuarter": "2022-Q4"
   },
   {
    "id": "jort-zh-2",
@@ -3721,7 +5474,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2030-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-karetnaja-51/"
+    }
+   ]
   },
   {
    "id": "kvartal-mira",
@@ -3786,7 +5547,82 @@
      "match": "name~"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 8",
+     "status": "BUILT",
+     "quarter": "2026-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-8-v-zhk-kvartal-mira-2/"
+    },
+    {
+     "house": "Литер 9",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-9-v-zhk-kvartal-mira-2/"
+    },
+    {
+     "house": "Литер 10",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-10-v-zhk-kvartal-mira-2/"
+    },
+    {
+     "house": "Дом 47",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-47-v-zhk-kvartal-mira-2/"
+    },
+    {
+     "house": "Литер 3",
+     "status": "BUILT",
+     "quarter": "2018-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-3-v-zhk-kvartal-mira-2/"
+    },
+    {
+     "house": "Литер 1",
+     "status": "BUILT",
+     "quarter": "2018-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-kvartal-mira-2/"
+    },
+    {
+     "house": "Литер 3А",
+     "status": "BUILT",
+     "quarter": "2018-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-3a-v-zhk-kvartal-mira-2/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2023-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-kvartal-mira-2/"
+    },
+    {
+     "house": "Литер 7",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-7-v-zhk-kvartal-mira-2/"
+    },
+    {
+     "house": "Литер 3Б",
+     "status": "BUILT",
+     "quarter": "2019-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-3b-v-zhk-kvartal-mira-2/"
+    },
+    {
+     "house": "Литер 3В",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-3v-v-zhk-kvartal-mira-2/"
+    },
+    {
+     "house": "Литер 4",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-4-v-zhk-kvartal-mira-2/"
+    }
+   ],
+   "builtQuarter": "2026-Q1"
   },
   {
    "id": "kvartal-novatorov-novaya-dema",
@@ -3822,7 +5658,28 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 3",
+     "status": "BUILT",
+     "quarter": "2023-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-novaja-dema-kvartal-novatorov/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2023-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-novaja-dema-kvartal-novatorov/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2023-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-novaja-dema-kvartal-novatorov/"
+    }
+   ],
+   "builtQuarter": "2023-Q3"
   },
   {
    "id": "kvartal-romantikov-novaya-dema",
@@ -3858,7 +5715,82 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-novaja-dema-kvartal-romantikov/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-novaja-dema-kvartal-romantikov/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-novaja-dema-kvartal-romantikov/"
+    },
+    {
+     "house": "Корпус 4",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-novaja-dema-kvartal-romantikov/"
+    },
+    {
+     "house": "Корпус 5",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-5-v-zhk-novaja-dema-kvartal-romantikov/"
+    },
+    {
+     "house": "Корпус 7",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-7-v-zhk-novaja-dema-kvartal-romantikov/"
+    },
+    {
+     "house": "Корпус 8",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-8-v-zhk-novaja-dema-kvartal-romantikov/"
+    },
+    {
+     "house": "Корпус 9",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-9-v-zhk-novaja-dema-kvartal-romantikov/"
+    },
+    {
+     "house": "Корпус 6",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-6-v-zhk-novaja-dema-kvartal-romantikov/"
+    },
+    {
+     "house": "Корпус 10",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-10-v-zhk-novaja-dema-kvartal-romantikov/"
+    },
+    {
+     "house": "Корпус 11",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-11-v-zhk-novaja-dema-kvartal-romantikov/"
+    },
+    {
+     "house": "Корпус 12",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-12-v-zhk-novaja-dema-kvartal-romantikov/"
+    }
+   ],
+   "builtQuarter": "2024-Q4"
   },
   {
    "id": "samocvety",
@@ -3925,7 +5857,28 @@
      "match": "name~"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом Изумруд",
+     "status": "BUILT",
+     "quarter": "2024-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-izumrud-v-zhk-kvartal-samocvety/"
+    },
+    {
+     "house": "Дом Янтарь",
+     "status": "BUILT",
+     "quarter": "2021-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-jantar-v-zhk-kvartal-samocvety/"
+    },
+    {
+     "house": "Дом Агат",
+     "status": "BUILT",
+     "quarter": "2022-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-agat-v-zhk-kvartal-samocvety/"
+    }
+   ],
+   "builtQuarter": "2024-Q3"
   },
   {
    "id": "kvartal-talantov",
@@ -3961,7 +5914,34 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 3",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-novaja-dema-kvartal-talantov/"
+    },
+    {
+     "house": "Корпус 4",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-novaja-dema-kvartal-talantov/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-novaja-dema-kvartal-talantov/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-novaja-dema-kvartal-talantov/"
+    }
+   ],
+   "builtQuarter": "2024-Q4"
   },
   {
    "id": "kvartal-chempionov",
@@ -3997,7 +5977,22 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2026-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-novaja-dema-kvartal-chempionov/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2026-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-novaja-dema-kvartal-chempionov/"
+    }
+   ],
+   "builtQuarter": "2026-Q1"
   },
   {
    "id": "kvartal-entuziastov",
@@ -4048,7 +6043,40 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 21",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-21-v-zhk-kvartal-jentuziastov/"
+    },
+    {
+     "house": "Дом 2",
+     "status": "BUILT",
+     "quarter": "2019-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-kvartal-jentuziastov/"
+    },
+    {
+     "house": "Дом 14",
+     "status": "BUILT",
+     "quarter": "2018-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-14-v-zhk-kvartal-jentuziastov/"
+    },
+    {
+     "house": "Дом 16",
+     "status": "BUILT",
+     "quarter": "2018-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-16-v-zhk-kvartal-jentuziastov/"
+    },
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-kvartal-jentuziastov/"
+    }
+   ],
+   "builtQuarter": "2020-Q4"
   },
   {
    "id": "progress",
@@ -4086,7 +6114,21 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 1",
+     "status": "BUILDING",
+     "quarter": "2032-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-kvartal-novogo-pokolenija-progress/"
+    },
+    {
+     "house": "Литер 2",
+     "status": "BUILDING",
+     "quarter": "2029-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-2-v-zhk-kvartal-novogo-pokolenija-progress/"
+    }
+   ]
   },
   {
    "id": "kolco",
@@ -4194,7 +6236,16 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 132",
+     "status": "BUILT",
+     "quarter": "2023-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-132-v-zhk-kondi-loft/"
+    }
+   ],
+   "builtQuarter": "2023-Q2"
   },
   {
    "id": "kosmos",
@@ -4230,7 +6281,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2027-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-kosmos/"
+    }
+   ]
   },
   {
    "id": "krasinskij",
@@ -4266,7 +6325,28 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "литера 1, блок-секция А",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/litera-1-blok-sekcija-a-v-zhk-krasinskij/"
+    },
+    {
+     "house": "литера В",
+     "status": "BUILT",
+     "quarter": "2019-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/litera-v-v-zhk-krasinskij/"
+    },
+    {
+     "house": "Литер 14",
+     "status": "BUILT",
+     "quarter": "2022-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-14-v-zhk-krasinskij/"
+    }
+   ],
+   "builtQuarter": "2024-Q4"
   },
   {
    "id": "cvet",
@@ -4304,7 +6384,28 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 2",
+     "status": "BUILDING",
+     "quarter": "2028-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-krasochnyj-kvartal-cvet/"
+    },
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2029-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-krasochnyj-kvartal-cvet/"
+    },
+    {
+     "house": "Дом 3",
+     "status": "BUILT",
+     "quarter": "2026-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-3-v-zhk-krasochnyj-kvartal-cvet/"
+    }
+   ],
+   "builtQuarter": "2026-Q2"
   },
   {
    "id": "kristall",
@@ -4357,7 +6458,16 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-le-cristal/"
+    }
+   ],
+   "builtQuarter": "2025-Q4"
   },
   {
    "id": "krylya",
@@ -4393,7 +6503,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2028-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-krylja/"
+    }
+   ]
   },
   {
    "id": "kuznecovskij",
@@ -4444,7 +6562,22 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 2",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-2-v-zhk-kuznecovskij/"
+    },
+    {
+     "house": "Литер 1",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-kuznecovskij/"
+    }
+   ],
+   "builtQuarter": "2021-Q3"
   },
   {
    "id": "kuznecovskij-zaton",
@@ -4495,7 +6628,202 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 16",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-16-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 29",
+     "status": "BUILT",
+     "quarter": "2020-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-29-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 8",
+     "status": "BUILT",
+     "quarter": "2020-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-8-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 7",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-7-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 6",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-6-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 9",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-9-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 17",
+     "status": "BUILT",
+     "quarter": "2020-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-17-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 23",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-23-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 5",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-5-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 18",
+     "status": "BUILT",
+     "quarter": "2020-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-18-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 14",
+     "status": "BUILT",
+     "quarter": "2020-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-14-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 15",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-15-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2018-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 20",
+     "status": "BUILT",
+     "quarter": "2018-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-20-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 4",
+     "status": "BUILT",
+     "quarter": "2018-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 10",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-10-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 22",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-22-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2018-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 24",
+     "status": "BUILT",
+     "quarter": "2018-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-24-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 11",
+     "status": "BUILT",
+     "quarter": "2018-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-11-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 32",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-32-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 26",
+     "status": "BUILT",
+     "quarter": "2018-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-26-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 12",
+     "status": "BUILT",
+     "quarter": "2018-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-12-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 25",
+     "status": "BUILT",
+     "quarter": "2020-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-25-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 13",
+     "status": "BUILT",
+     "quarter": "2018-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-13-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 21",
+     "status": "BUILT",
+     "quarter": "2019-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-21-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 30",
+     "status": "BUILT",
+     "quarter": "2019-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-30-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 27",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-27-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 28",
+     "status": "BUILT",
+     "quarter": "2020-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-28-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 19",
+     "status": "BUILT",
+     "quarter": "2020-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-19-v-zhk-kuznecovskij-zaton/"
+    },
+    {
+     "house": "Корпус 31",
+     "status": "BUILT",
+     "quarter": "2020-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-31-v-zhk-kuznecovskij-zaton/"
+    }
+   ],
+   "builtQuarter": "2020-Q4"
   },
   {
    "id": "kultura",
@@ -4531,7 +6859,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2028-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-kultura/"
+    }
+   ]
   },
   {
    "id": "kupecheskij",
@@ -4567,7 +6903,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2029-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-kupecheskij/"
+    }
+   ]
   },
   {
    "id": "lazurnyj",
@@ -4639,7 +6983,16 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2022-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-lajt/"
+    }
+   ],
+   "builtQuarter": "2022-Q1"
   },
   {
    "id": "lajf-dema",
@@ -4675,7 +7028,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2027-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-lajf-dema/"
+    }
+   ]
   },
   {
    "id": "lajfpark-2-0",
@@ -4726,7 +7087,16 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2023-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-lajfpark-2-0/"
+    }
+   ],
+   "builtQuarter": "2023-Q2"
   },
   {
    "id": "leninskie-vysotki",
@@ -4762,7 +7132,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2028-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-leninskie-vysotki/"
+    }
+   ]
   },
   {
    "id": "lesnaya-simfoniya",
@@ -4816,7 +7194,15 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 158",
+     "status": "BUILDING",
+     "quarter": "2026-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-158-v-zhk-lesnaja-simfonija/"
+    }
+   ]
   },
   {
    "id": "lesnoe-ozherele",
@@ -4854,7 +7240,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 1",
+     "status": "BUILDING",
+     "quarter": "2028-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-lesnoe-ozherele/"
+    }
+   ]
   },
   {
    "id": "lesotehnikuma",
@@ -4941,7 +7335,46 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2018-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-lilija/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2020-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-lilija/"
+    },
+    {
+     "house": "Корпус 4",
+     "status": "BUILT",
+     "quarter": "2019-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-lilija/"
+    },
+    {
+     "house": "Корпус 7",
+     "status": "BUILT",
+     "quarter": "2018-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-7-v-zhk-lilija/"
+    },
+    {
+     "house": "Корпус 5",
+     "status": "BUILT",
+     "quarter": "2019-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-5-v-zhk-lilija/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILT",
+     "quarter": "2018-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-lilija/"
+    }
+   ],
+   "builtQuarter": "2020-Q1"
   },
   {
    "id": "limonarij",
@@ -5049,7 +7482,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 154/2",
+     "status": "BUILDING",
+     "quarter": "2028-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-154-2-v-zhk-maksimus/"
+    }
+   ]
   },
   {
    "id": "matur",
@@ -5085,7 +7526,28 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 3",
+     "status": "BUILDING",
+     "quarter": "2028-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-matur/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-matur/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-matur/"
+    }
+   ],
+   "builtQuarter": "2025-Q4"
   },
   {
    "id": "mayak",
@@ -5136,7 +7598,16 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2019-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-majak/"
+    }
+   ],
+   "builtQuarter": "2019-Q2"
   },
   {
    "id": "mayakovskij",
@@ -5172,7 +7643,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 1",
+     "status": "BUILDING",
+     "quarter": "2027-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-majakovskij/"
+    }
+   ]
   },
   {
    "id": "megapolis",
@@ -5210,7 +7689,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2029-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-megapolis/"
+    }
+   ]
   },
   {
    "id": "mendeleev-siti",
@@ -5297,7 +7784,34 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2022-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-mendeleevskij/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILT",
+     "quarter": "2023-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-mendeleevskij/"
+    },
+    {
+     "house": "Корпус 4",
+     "status": "BUILT",
+     "quarter": "2022-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-mendeleevskij/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-mendeleevskij/"
+    }
+   ],
+   "builtQuarter": "2023-Q3"
   },
   {
    "id": "meridian",
@@ -5332,8 +7846,74 @@
      "url": "https://ufa-jk.ru/zhk/meridian/"
     }
    ],
-   "chats": [],
-   "verified": false
+   "chats": [
+    {
+     "title": "Мередиан",
+     "url": "https://t.me/+MlzPg4fWee05NTZi",
+     "kind": "TELEGRAM",
+     "via": "https://ufa.chatnovosela.ru/object/meredian_12385",
+     "match": "name~"
+    },
+    {
+     "title": "Мередиан",
+     "url": "https://web.sosedi.chat/group/P8Wn8vnj",
+     "kind": "SOSEDI",
+     "via": "https://ufa.chatnovosela.ru/object/meredian_12385",
+     "match": "name~"
+    }
+   ],
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литера 16, блок-секция Блок Секции Г, Д",
+     "status": "BUILT",
+     "quarter": "2025-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/litera-16-blok-sekcija-blok-sekcii-g-d-v-zhk-meredian-2/"
+    },
+    {
+     "house": "Литера 8",
+     "status": "BUILT",
+     "quarter": "2026-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/litera-8-v-zhk-meredian/"
+    },
+    {
+     "house": "Литера 16, блок-секция Блок Секции «Г»,»Д»",
+     "status": "BUILT",
+     "quarter": "2025-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/litera-16-blok-sekcija-blok-sekcii-g-d-v-zhk-meredian/"
+    },
+    {
+     "house": "Литера 7",
+     "status": "BUILT",
+     "quarter": "2024-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/litera-7-v-zhk-meredian/"
+    },
+    {
+     "house": "Литера 5, блок-секция 7",
+     "status": "BUILT",
+     "quarter": "2024-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/litera-5-blok-sekcija-7-v-zhk-meredian/"
+    },
+    {
+     "house": "Литера 6",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/litera-6-v-zhk-meredian/"
+    },
+    {
+     "house": "Литера 5, блок-секция 5,6",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/litera-5-blok-sekcija-56-v-zhk-meredian/"
+    },
+    {
+     "house": "Литера 10",
+     "status": "BUILT",
+     "quarter": "2022-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/litera-10-v-zhk-meredian/"
+    }
+   ],
+   "builtQuarter": "2026-Q1"
   },
   {
    "id": "mechtatelej",
@@ -5369,7 +7949,70 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-mechtatelej/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-mechtatelej/"
+    },
+    {
+     "house": "Корпус 4",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-mechtatelej/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILT",
+     "quarter": "2025-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-mechtatelej/"
+    }
+   ],
+   "builtQuarter": "2025-Q4"
+  },
+  {
+   "id": "kv-23fe055fca",
+   "name": "Миловские просторы",
+   "altNames": [],
+   "developer": "Уфимское городское АИК",
+   "district": "Ленинский р-н",
+   "microdistrict": null,
+   "address": "Ленинский",
+   "status": "BUILT",
+   "completion": "2025-Q4",
+   "housesTotal": 1,
+   "housesBuilt": 1,
+   "builtYear": 2025,
+   "nextDue": null,
+   "builtAt": null,
+   "apartments": null,
+   "lat": null,
+   "lon": null,
+   "sources": [
+    {
+     "title": "ufa.1kvartal.ru",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-milovskie-prostory/"
+    }
+   ],
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-milovskie-prostory/"
+    }
+   ],
+   "chats": [],
+   "verified": false,
+   "builtQuarter": "2025-Q4"
   },
   {
    "id": "ministr",
@@ -5441,7 +8084,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 1.1",
+     "status": "BUILDING",
+     "quarter": "2028-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-1-v-zhk-mir/"
+    }
+   ]
   },
   {
    "id": "appart-otelem-avtoparkovkoj",
@@ -5528,7 +8179,16 @@
      "match": "name~"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 105-107",
+     "status": "BUILT",
+     "quarter": "2018-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-105-107-v-zhk-smart-park-ufa/"
+    }
+   ],
+   "builtQuarter": "2018-Q4"
   },
   {
    "id": "moskovskij",
@@ -5600,7 +8260,16 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-na-kremlevskoj/"
+    }
+   ],
+   "builtQuarter": "2020-Q4"
   },
   {
    "id": "na-parhomenko",
@@ -5651,7 +8320,34 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 17А",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-17a-v-zhk-na-parhomenko/"
+    },
+    {
+     "house": "Дом 151/2",
+     "status": "BUILT",
+     "quarter": "2024-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-151-2-v-zhk-na-parhomenko/"
+    },
+    {
+     "house": "Дом 151/1",
+     "status": "BUILT",
+     "quarter": "2024-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-151-1-v-zhk-na-parhomenko/"
+    },
+    {
+     "house": "Литер 17",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-17-v-zhk-na-parhomenko/"
+    }
+   ],
+   "builtQuarter": "2024-Q3"
   },
   {
    "id": "na-uspenskoj",
@@ -5755,7 +8451,40 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 3",
+     "status": "BUILT",
+     "quarter": "2026-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-nekrasovskij-prostor/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILDING",
+     "quarter": "2027-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-nekrasovskij-prostor/"
+    },
+    {
+     "house": "Корпус 5",
+     "status": "BUILDING",
+     "quarter": "2027-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-5-v-zhk-nekrasovskij-prostor/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-nekrasovskij-prostor/"
+    },
+    {
+     "house": "Корпус 4",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-nekrasovskij-prostor/"
+    }
+   ],
+   "builtQuarter": "2026-Q1"
   },
   {
    "id": "neositi",
@@ -5856,7 +8585,40 @@
      "match": "name~"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 5",
+     "status": "BUILT",
+     "quarter": "2025-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-5-v-zhk-nesterovskij/"
+    },
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-nesterovskij/"
+    },
+    {
+     "house": "Дом 4",
+     "status": "BUILT",
+     "quarter": "2023-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-4-v-zhk-nesterovskij/"
+    },
+    {
+     "house": "Дом 2",
+     "status": "BUILT",
+     "quarter": "2021-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-nesterovskij/"
+    },
+    {
+     "house": "Дом 3",
+     "status": "BUILT",
+     "quarter": "2020-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-3-v-zhk-nesterovskij/"
+    }
+   ],
+   "builtQuarter": "2025-Q1"
   },
   {
    "id": "nikolskaya",
@@ -5945,7 +8707,52 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 5 секции ДЕЖЗ",
+     "status": "BUILDING",
+     "quarter": "2027-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-5-sekcii-dezhz-v-zhk-novator/"
+    },
+    {
+     "house": "Литер 5 секции АБВГ",
+     "status": "BUILT",
+     "quarter": "2026-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-5-sekcii-abvg-v-zhk-novator/"
+    },
+    {
+     "house": "Литер 1",
+     "status": "BUILDING",
+     "quarter": "2029-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-novator/"
+    },
+    {
+     "house": "Литер 2.2",
+     "status": "BUILT",
+     "quarter": "2025-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-2-2-v-zhk-novator/"
+    },
+    {
+     "house": "Литер 3",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-3-v-zhk-novator/"
+    },
+    {
+     "house": "Литер 2",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-2-v-zhk-novator/"
+    },
+    {
+     "house": "Литер 4",
+     "status": "BUILT",
+     "quarter": "2023-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-4-v-zhk-novator/"
+    }
+   ],
+   "builtQuarter": "2026-Q1"
   },
   {
    "id": "novaya-dema",
@@ -6010,7 +8817,27 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 1",
+     "status": "BUILDING",
+     "quarter": "2026-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-novaja-dema-kvartal-virtuozov/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILDING",
+     "quarter": "2026-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-novaja-dema-kvartal-virtuozov/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILDING",
+     "quarter": "2026-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-novaja-dema-kvartal-virtuozov/"
+    }
+   ]
   },
   {
    "id": "novaya-maksimovka",
@@ -6082,7 +8909,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2028-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-novaja-ufa/"
+    }
+   ]
   },
   {
    "id": "novella",
@@ -6118,7 +8953,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2028-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-novella/"
+    }
+   ]
   },
   {
    "id": "novoselov",
@@ -6169,7 +9012,16 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-novoselov/"
+    }
+   ],
+   "builtQuarter": "2024-Q4"
   },
   {
    "id": "novyj-imperial",
@@ -6205,7 +9057,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2029-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-klubnaja-rezidencija-novyj-imperial/"
+    }
+   ]
   },
   {
    "id": "novyj-inors",
@@ -6256,7 +9116,22 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-novyj-inors/"
+    },
+    {
+     "house": "блок-секция В, Г, Д",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/blok-sekcija-v-g-d-v-zhk-novyj-inors/"
+    }
+   ],
+   "builtQuarter": "2025-Q4"
   },
   {
    "id": "novyj-familnyj",
@@ -6292,7 +9167,16 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-novyj-familnyj/"
+    }
+   ],
+   "builtQuarter": "2025-Q4"
   },
   {
    "id": "nyu-bridzh",
@@ -6330,7 +9214,16 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-new-bridge/"
+    }
+   ],
+   "builtQuarter": "2025-Q4"
   },
   {
    "id": "nyu-lajf",
@@ -6366,7 +9259,33 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 2",
+     "status": "BUILDING",
+     "quarter": "2031-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-nju-lajf/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILDING",
+     "quarter": "2031-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-nju-lajf/"
+    },
+    {
+     "house": "Корпус 4",
+     "status": "BUILDING",
+     "quarter": "2031-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-nju-lajf/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILDING",
+     "quarter": "2031-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-nju-lajf/"
+    }
+   ]
   },
   {
    "id": "nyu-jort",
@@ -6402,7 +9321,28 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 1",
+     "status": "BUILDING",
+     "quarter": "2027-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-nju-jort/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILDING",
+     "quarter": "2026-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-nju-jort/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2026-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-nju-jort/"
+    }
+   ],
+   "builtQuarter": "2026-Q2"
   },
   {
    "id": "omega",
@@ -6438,7 +9378,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 3",
+     "status": "BUILDING",
+     "quarter": "2029-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-3-v-zhk-omega/"
+    }
+   ]
   },
   {
    "id": "orion",
@@ -6489,7 +9437,16 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-orion/"
+    }
+   ],
+   "builtQuarter": "2022-Q4"
   },
   {
    "id": "8-marta-villadzh",
@@ -6542,7 +9499,136 @@
      "match": "name~"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-8-marta-village/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILDING",
+     "quarter": "2026-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-8-marta-village/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILDING",
+     "quarter": "2026-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-8-marta-village/"
+    },
+    {
+     "house": "Корпус 5",
+     "status": "BUILDING",
+     "quarter": "2026-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-5-v-zhk-8-marta-village/"
+    },
+    {
+     "house": "Корпус 4",
+     "status": "BUILDING",
+     "quarter": "2026-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-8-marta-village/"
+    },
+    {
+     "house": "Корпус 6",
+     "status": "BUILT",
+     "quarter": "2026-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-6-v-zhk-8-marta-village/"
+    },
+    {
+     "house": "Литер 5",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-5-v-zhk-8-marta-village/"
+    },
+    {
+     "house": "Литер 1",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-8-marta-village/"
+    },
+    {
+     "house": "Литер 7",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-7-v-zhk-8-marta-village/"
+    },
+    {
+     "house": "Литер 8",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-8-v-zhk-8-marta-village/"
+    },
+    {
+     "house": "Литер 9",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-9-v-zhk-8-marta-village/"
+    },
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-8-marta-village/"
+    },
+    {
+     "house": "Литер 6",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-6-v-zhk-8-marta-village/"
+    },
+    {
+     "house": "Литер 10",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-10-v-zhk-8-marta-village/"
+    },
+    {
+     "house": "Литер 3",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-3-v-zhk-8-marta-village/"
+    },
+    {
+     "house": "Литер 4",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-4-v-zhk-8-marta-village/"
+    },
+    {
+     "house": "Литер 15",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-15-v-zhk-8-marta-village/"
+    },
+    {
+     "house": "Литер 12",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-12-v-zhk-8-marta-village/"
+    },
+    {
+     "house": "Литер 14",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-14-v-zhk-8-marta-village/"
+    },
+    {
+     "house": "Литер 11",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-11-v-zhk-8-marta-village/"
+    },
+    {
+     "house": "Литер 13",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-13-v-zhk-8-marta-village/"
+    }
+   ],
+   "builtQuarter": "2026-Q1"
   },
   {
    "id": "pt-balanovskaya-sloboda",
@@ -6650,7 +9736,148 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 4 квартал 7",
+     "status": "BUILDING",
+     "quarter": "2026-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-4-kvartal-7-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 4 квартал 6",
+     "status": "BUILDING",
+     "quarter": "2029-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-4-kvartal-6-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 5 квартал 6",
+     "status": "BUILDING",
+     "quarter": "2029-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-5-kvartal-6-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 10 квартал 6",
+     "status": "BUILDING",
+     "quarter": "2029-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-10-kvartal-6-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 11 квартал 6",
+     "status": "BUILDING",
+     "quarter": "2029-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-11-kvartal-6-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 12 квартал 6",
+     "status": "BUILDING",
+     "quarter": "2029-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-12-kvartal-6-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 8 квартал 6",
+     "status": "BUILDING",
+     "quarter": "2028-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-8-kvartal-6-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 9 квартал 6",
+     "status": "BUILDING",
+     "quarter": "2029-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-9-kvartal-6-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 13 квартал 6",
+     "status": "BUILDING",
+     "quarter": "2029-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-13-kvartal-6-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 6 квартал 6",
+     "status": "BUILDING",
+     "quarter": "2028-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-6-kvartal-6-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 7 квартал 6",
+     "status": "BUILDING",
+     "quarter": "2028-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-7-kvartal-6-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 16 квартал 6",
+     "status": "BUILDING",
+     "quarter": "2029-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-16-kvartal-6-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 14 квартал 6",
+     "status": "BUILDING",
+     "quarter": "2029-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-14-kvartal-6-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 3 квартал 6",
+     "status": "BUILDING",
+     "quarter": "2029-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-3-kvartal-6-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 2 квартал 6",
+     "status": "BUILDING",
+     "quarter": "2028-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-2-kvartal-6-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 15 квартал 6",
+     "status": "BUILDING",
+     "quarter": "2029-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-15-kvartal-6-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 1 квартал 6",
+     "status": "BUILDING",
+     "quarter": "2028-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-kvartal-6-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 3 квартал 7",
+     "status": "BUILT",
+     "quarter": "2026-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-3-kvartal-7-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 2 квартал 7",
+     "status": "BUILT",
+     "quarter": "2026-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-2-kvartal-7-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 5 квартал 7",
+     "status": "BUILDING",
+     "quarter": "2027-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-5-kvartal-7-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 1 квартал 7",
+     "status": "BUILDING",
+     "quarter": "2026-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-kvartal-7-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 6 квартал 7",
+     "status": "BUILDING",
+     "quarter": "2026-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-6-kvartal-7-v-zhk-parusa/"
+    },
+    {
+     "house": "Литер 7 квартал 7",
+     "status": "BUILDING",
+     "quarter": "2026-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-7-kvartal-7-v-zhk-parusa/"
+    }
+   ],
+   "builtQuarter": "2026-Q2"
   },
   {
    "id": "pervomajskij",
@@ -6790,7 +10017,21 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 2",
+     "status": "BUILDING",
+     "quarter": "2029-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-pervyj-ostrov/"
+    },
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2028-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-pervyj-ostrov/"
+    }
+   ]
   },
   {
    "id": "petropavlovskij",
@@ -6826,7 +10067,16 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2022-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-petropavlovskij/"
+    }
+   ],
+   "builtQuarter": "2022-Q3"
   },
   {
    "id": "planeta",
@@ -6898,7 +10148,22 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2025-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-platinum/"
+    },
+    {
+     "house": "Литер 1",
+     "status": "BUILT",
+     "quarter": "2021-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-platinum/"
+    }
+   ],
+   "builtQuarter": "2025-Q3"
   },
   {
    "id": "polese",
@@ -7002,7 +10267,15 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2026-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-the-prime/"
+    }
+   ]
   },
   {
    "id": "premer",
@@ -7112,7 +10385,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2028-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-permont/"
+    }
+   ]
   },
   {
    "id": "reka",
@@ -7273,7 +10554,33 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 4",
+     "status": "BUILDING",
+     "quarter": "2031-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-rodina-park/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILDING",
+     "quarter": "2029-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-rodina-park/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILDING",
+     "quarter": "2027-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-rodina-park/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILDING",
+     "quarter": "2026-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-rodina-park/"
+    }
+   ]
   },
   {
    "id": "skaj",
@@ -7308,22 +10615,7 @@
      "url": "https://ufa-jk.ru/zhk/skaj/"
     }
    ],
-   "chats": [
-    {
-     "title": "The Sky / Скай",
-     "url": "https://t.me/the_sky_zhk_ufa",
-     "kind": "TELEGRAM",
-     "via": "https://ufa.chatnovosela.ru/object/the_sky_skay",
-     "match": "name"
-    },
-    {
-     "title": "The Sky / Скай",
-     "url": "https://web.sosedi.chat/group/u0MyIhY8",
-     "kind": "SOSEDI",
-     "via": "https://ufa.chatnovosela.ru/object/the_sky_skay",
-     "match": "name"
-    }
-   ],
+   "chats": [],
    "verified": false
   },
   {
@@ -7375,7 +10667,16 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-sapfir/"
+    }
+   ],
+   "builtQuarter": "2025-Q4"
   },
   {
    "id": "sverdlovskij",
@@ -7447,7 +10748,28 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 4",
+     "status": "BUILT",
+     "quarter": "2021-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-4-v-zhk-svetlyj/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2021-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-svetlyj/"
+    },
+    {
+     "house": "Литер 3",
+     "status": "BUILT",
+     "quarter": "2018-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-3-v-zhk-svetlyj/"
+    }
+   ],
+   "builtQuarter": "2021-Q2"
   },
   {
    "id": "svoboda",
@@ -7500,7 +10822,28 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 3",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-3-v-zhk-svoboda/"
+    },
+    {
+     "house": "Дом 2",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-svoboda/"
+    },
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-svoboda/"
+    }
+   ],
+   "builtQuarter": "2025-Q4"
   },
   {
    "id": "severnaya-zvezda",
@@ -7536,7 +10879,22 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 7",
+     "status": "BUILT",
+     "quarter": "2024-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-7-v-zhk-severnaja-zvezda/"
+    },
+    {
+     "house": "Дом 5",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-5-v-zhk-severnaja-zvezda/"
+    }
+   ],
+   "builtQuarter": "2024-Q1"
   },
   {
    "id": "severnyj-park",
@@ -7572,7 +10930,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 1",
+     "status": "BUILDING",
+     "quarter": "2029-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-severnyj-park/"
+    }
+   ]
   },
   {
    "id": "semejnyj-zaton",
@@ -7623,7 +10989,22 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "2 очередь",
+     "status": "BUILT",
+     "quarter": "2025-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/2-ochered-v-zhk-semejnyj/"
+    },
+    {
+     "house": "1 очередь",
+     "status": "BUILT",
+     "quarter": "2023-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/1-ochered-v-zhk-semejnyj/"
+    }
+   ],
+   "builtQuarter": "2025-Q3"
   },
   {
    "id": "7-zvezd",
@@ -7674,7 +11055,28 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 1",
+     "status": "BUILDING",
+     "quarter": "2027-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-sem-zvezd/"
+    },
+    {
+     "house": "Литер 5/1",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-5-1-v-zhk-sem-zvezd/"
+    },
+    {
+     "house": "Дом 5",
+     "status": "BUILT",
+     "quarter": "2023-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-5-v-zhk-sem-zvezd/"
+    }
+   ],
+   "builtQuarter": "2023-Q2"
   },
   {
    "id": "semya",
@@ -7710,7 +11112,16 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 19",
+     "status": "BUILT",
+     "quarter": "2019-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-19-v-zhk-semja/"
+    }
+   ],
+   "builtQuarter": "2019-Q2"
   },
   {
    "id": "serdce-ufy",
@@ -7746,7 +11157,21 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 1; 2; 3",
+     "status": "BUILDING",
+     "quarter": "2029-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-2-3-v-zhk-serdce-ufy/"
+    },
+    {
+     "house": "Литер 4; 5",
+     "status": "BUILDING",
+     "quarter": "2030-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-4-5-v-zhk-serdce-ufy/"
+    }
+   ]
   },
   {
    "id": "serebryanyj-ruchej",
@@ -7818,7 +11243,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2030-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-serp-i-molot/"
+    }
+   ]
   },
   {
    "id": "simvol",
@@ -7869,7 +11302,22 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2021-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-simvol/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-simvol/"
+    }
+   ],
+   "builtQuarter": "2021-Q4"
   },
   {
    "id": "sirius",
@@ -7905,7 +11353,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2027-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-sirius/"
+    }
+   ]
   },
   {
    "id": "smart-plaza",
@@ -7956,7 +11412,22 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "блок-секция А",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/blok-sekcija-a-v-zhk-smart-plaza/"
+    },
+    {
+     "house": "блок-секция Б",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/blok-sekcija-b-v-zhk-smart-plaza/"
+    }
+   ],
+   "builtQuarter": "2021-Q4"
   },
   {
    "id": "edison",
@@ -8024,7 +11495,22 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "2 очередь",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/2-ochered-v-zhk-jedison/"
+    },
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-smart-kvartal-jedison/"
+    }
+   ],
+   "builtQuarter": "2025-Q4"
   },
   {
    "id": "sovetnik",
@@ -8168,7 +11654,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 1",
+     "status": "BUILDING",
+     "quarter": "2028-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-staraja-ufa/"
+    }
+   ]
   },
   {
    "id": "staryj-centr",
@@ -8219,7 +11713,40 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 5",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-5-v-zhk-staryj-centr/"
+    },
+    {
+     "house": "Литер 9.3",
+     "status": "BUILT",
+     "quarter": "2023-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-9-3-v-zhk-staryj-centr/"
+    },
+    {
+     "house": "Литер 9.2",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-9-2-v-zhk-staryj-centr/"
+    },
+    {
+     "house": "Литер 4",
+     "status": "BUILT",
+     "quarter": "2022-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-4-v-zhk-staryj-centr/"
+    },
+    {
+     "house": "Литер 9.1",
+     "status": "BUILT",
+     "quarter": "2022-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-9-1-v-zhk-staryj-centr/"
+    }
+   ],
+   "builtQuarter": "2023-Q4"
   },
   {
    "id": "status",
@@ -8255,7 +11782,16 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 34",
+     "status": "BUILT",
+     "quarter": "2023-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-34-v-zhk-status/"
+    }
+   ],
+   "builtQuarter": "2023-Q2"
   },
   {
    "id": "strizhi",
@@ -8291,7 +11827,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпуса 1; 2",
+     "status": "BUILDING",
+     "quarter": "2029-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpusa-1-2-v-zhk-strizhi/"
+    }
+   ]
   },
   {
    "id": "schastlivyj",
@@ -8342,7 +11886,16 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2020-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-schastlivyj/"
+    }
+   ],
+   "builtQuarter": "2020-Q1"
   },
   {
    "id": "talisman",
@@ -8465,7 +12018,16 @@
      "match": "name~"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2018-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-tihaja-roshha-2/"
+    }
+   ],
+   "builtQuarter": "2018-Q4"
   },
   {
    "id": "trilogiya",
@@ -8537,7 +12099,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпуса А; Б",
+     "status": "BUILDING",
+     "quarter": "2028-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpusa-a-b-v-zhk-ultra/"
+    }
+   ]
   },
   {
    "id": "umnyj",
@@ -8588,7 +12158,46 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2028-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-umnyj-dom/"
+    },
+    {
+     "house": "Дом 2",
+     "status": "BUILDING",
+     "quarter": "2028-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-umnyj-dom/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-umnyj-dom/"
+    },
+    {
+     "house": "Дом 5",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-5-v-zhk-umnyj-dom/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-umnyj-dom/"
+    },
+    {
+     "house": "Дом 5/3",
+     "status": "BUILT",
+     "quarter": "2024-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-5-3-v-zhk-umnyj-dom/"
+    }
+   ],
+   "builtQuarter": "2024-Q1"
   },
   {
    "id": "unikum-kommunisticheskoj-kommunisticheskaya",
@@ -8639,7 +12248,16 @@
      "match": "name~"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 117Г",
+     "status": "BUILT",
+     "quarter": "2024-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-117g-v-zhk-unikum-na-kommunisticheskoj/"
+    }
+   ],
+   "builtQuarter": "2024-Q1"
   },
   {
    "id": "urban-marten",
@@ -8690,7 +12308,21 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 2: Секции 1-6",
+     "status": "BUILDING",
+     "quarter": "2029-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-sekcii-1-6-v-zhk-urban-marten/"
+    },
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2027-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-urban-marten/"
+    }
+   ]
   },
   {
    "id": "urban-tau",
@@ -8741,7 +12373,15 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Секции 1-8",
+     "status": "BUILDING",
+     "quarter": "2029-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/sekcii-1-8-v-zhk-urban-tau/"
+    }
+   ]
   },
   {
    "id": "urban-yar",
@@ -8777,7 +12417,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Секции 1; 2; 3",
+     "status": "BUILDING",
+     "quarter": "2028-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/sekcii-1-2-3-v-zhk-urban-jar/"
+    }
+   ]
   },
   {
    "id": "urbanika",
@@ -8828,7 +12476,40 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 3",
+     "status": "BUILT",
+     "quarter": "2026-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-3-v-zhk-urbanica/"
+    },
+    {
+     "house": "Литер 4",
+     "status": "BUILDING",
+     "quarter": "2028-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-4-v-zhk-urbanica/"
+    },
+    {
+     "house": "Литер 5",
+     "status": "BUILDING",
+     "quarter": "2028-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-5-v-zhk-urbanica/"
+    },
+    {
+     "house": "Литер 1",
+     "status": "BUILT",
+     "quarter": "2025-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-urbanica/"
+    },
+    {
+     "house": "Литер 2",
+     "status": "BUILT",
+     "quarter": "2024-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-2-v-zhk-urbanica/"
+    }
+   ],
+   "builtQuarter": "2026-Q1"
   },
   {
    "id": "urman-siti",
@@ -8867,7 +12548,34 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 2",
+     "status": "BUILT",
+     "quarter": "2026-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-urman-city/"
+    },
+    {
+     "house": "Дом 4",
+     "status": "BUILDING",
+     "quarter": "2028-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-4-v-zhk-urman-city/"
+    },
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2026-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-urman-city/"
+    },
+    {
+     "house": "Дом 3",
+     "status": "BUILDING",
+     "quarter": "2029-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-3-v-zhk-urman-city/"
+    }
+   ],
+   "builtQuarter": "2026-Q2"
   },
   {
    "id": "ufimskij-kreml",
@@ -8918,7 +12626,58 @@
      "match": "name~"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 22",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-22-v-zhk-ufimskij-kreml/"
+    },
+    {
+     "house": "Секция Г подъезд 3",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/sekcija-g-podezd-3-v-zhk-ufimskij-kreml/"
+    },
+    {
+     "house": "Литер 1",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-ufimskij-kreml/"
+    },
+    {
+     "house": "Литер 22 Секция Д",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-22-sekcija-d-v-zhk-ufimskij-kreml/"
+    },
+    {
+     "house": "Литер 2",
+     "status": "BUILT",
+     "quarter": "2023-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-2-v-zhk-ufimskij-kreml/"
+    },
+    {
+     "house": "Литер 22 Секция Ж",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-22-sekcija-zh-v-zhk-ufimskij-kreml/"
+    },
+    {
+     "house": "Литер 22 Секция Е",
+     "status": "BUILT",
+     "quarter": "2022-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-22-sekcija-e-v-zhk-ufimskij-kreml/"
+    },
+    {
+     "house": "Литер 4 Клубный дом Соты",
+     "status": "BUILT",
+     "quarter": "2021-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-4-klubnyj-dom-soty-v-zhk-ufimskij-kreml/"
+    }
+   ],
+   "builtQuarter": "2025-Q4"
   },
   {
    "id": "ufimskij-krym",
@@ -8990,7 +12749,16 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-ujutnyj/"
+    }
+   ],
+   "builtQuarter": "2021-Q4"
   },
   {
    "id": "ferin",
@@ -9134,7 +12902,16 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-ferina-15/"
+    }
+   ],
+   "builtQuarter": "2021-Q3"
   },
   {
    "id": "festival",
@@ -9292,7 +13069,52 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 18",
+     "status": "BUILDING",
+     "quarter": "2028-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-18-v-zhk-holmogory/"
+    },
+    {
+     "house": "Литер 17",
+     "status": "BUILDING",
+     "quarter": "2028-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-17-v-zhk-holmogory/"
+    },
+    {
+     "house": "Литер 16",
+     "status": "BUILDING",
+     "quarter": "2027-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-16-v-zhk-holmogory/"
+    },
+    {
+     "house": "Литер 15",
+     "status": "BUILDING",
+     "quarter": "2026-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-15-v-zhk-holmogory/"
+    },
+    {
+     "house": "Литер 14",
+     "status": "BUILDING",
+     "quarter": "2027-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-14-v-zhk-holmogory/"
+    },
+    {
+     "house": "Литер 13",
+     "status": "BUILDING",
+     "quarter": "2028-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-13-v-zhk-holmogory/"
+    },
+    {
+     "house": "Литер 12",
+     "status": "BUILT",
+     "quarter": "2026-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-12-v-zhk-holmogory/"
+    }
+   ],
+   "builtQuarter": "2026-Q2"
   },
   {
    "id": "cvety-bashkirii",
@@ -9343,7 +13165,112 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 15",
+     "status": "BUILDING",
+     "quarter": "2027-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-15-v-zhk-cvety-bashkirii/"
+    },
+    {
+     "house": "Корпус 14",
+     "status": "BUILDING",
+     "quarter": "2027-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-14-v-zhk-cvety-bashkirii/"
+    },
+    {
+     "house": "Корпус 13",
+     "status": "BUILDING",
+     "quarter": "2027-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-13-v-zhk-cvety-bashkirii/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILDING",
+     "quarter": "2026-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-cvety-bashkirii/"
+    },
+    {
+     "house": "Корпус 16",
+     "status": "BUILT",
+     "quarter": "2025-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-16-v-zhk-cvety-bashkirii/"
+    },
+    {
+     "house": "Корпус 17",
+     "status": "BUILT",
+     "quarter": "2025-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-17-v-zhk-cvety-bashkirii/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2024-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-cvety-bashkirii/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILT",
+     "quarter": "2024-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-cvety-bashkirii/"
+    },
+    {
+     "house": "Корпус 6",
+     "status": "BUILT",
+     "quarter": "2020-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-6-v-zhk-cvety-bashkirii/"
+    },
+    {
+     "house": "Корпус 7",
+     "status": "BUILT",
+     "quarter": "2020-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-7-v-zhk-cvety-bashkirii/"
+    },
+    {
+     "house": "Корпус 12",
+     "status": "BUILT",
+     "quarter": "2021-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-12-v-zhk-cvety-bashkirii/"
+    },
+    {
+     "house": "Корпус 8",
+     "status": "BUILT",
+     "quarter": "2022-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-8-v-zhk-cvety-bashkirii/"
+    },
+    {
+     "house": "Корпус 4",
+     "status": "BUILT",
+     "quarter": "2023-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-cvety-bashkirii/"
+    },
+    {
+     "house": "Корпус 9",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-9-v-zhk-cvety-bashkirii/"
+    },
+    {
+     "house": "Корпус 5",
+     "status": "BUILT",
+     "quarter": "2023-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-5-v-zhk-cvety-bashkirii/"
+    },
+    {
+     "house": "Корпус 10",
+     "status": "BUILT",
+     "quarter": "2022-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-10-v-zhk-cvety-bashkirii/"
+    },
+    {
+     "house": "Корпус 11",
+     "status": "BUILT",
+     "quarter": "2021-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-11-v-zhk-cvety-bashkirii/"
+    }
+   ],
+   "builtQuarter": "2025-Q3"
   },
   {
    "id": "chajka",
@@ -9394,7 +13321,22 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2022-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-chajka/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2022-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-chajka/"
+    }
+   ],
+   "builtQuarter": "2022-Q1"
   },
   {
    "id": "cheremushki",
@@ -9430,7 +13372,22 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 2",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-2-v-zhk-cheremushki/"
+    },
+    {
+     "house": "Литер 3",
+     "status": "BUILT",
+     "quarter": "2023-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/liter-3-v-zhk-cheremushki/"
+    }
+   ],
+   "builtQuarter": "2023-Q4"
   },
   {
    "id": "chernika",
@@ -9481,7 +13438,46 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 1",
+     "status": "BUILT",
+     "quarter": "2026-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-semejnyj-kvartal-chernika/"
+    },
+    {
+     "house": "Литер 9/1",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-9-1-v-zhk-semejnyj-kvartal-chernika/"
+    },
+    {
+     "house": "Литер 9/2",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-9-2-v-zhk-semejnyj-kvartal-chernika/"
+    },
+    {
+     "house": "Литер 12",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-12-v-zhk-semejnyj-kvartal-chernika/"
+    },
+    {
+     "house": "Литер 9/3",
+     "status": "BUILT",
+     "quarter": "2023-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-9-3-v-zhk-semejnyj-kvartal-chernika/"
+    },
+    {
+     "house": "Литер 8",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-8-v-zhk-semejnyj-kvartal-chernika/"
+    }
+   ],
+   "builtQuarter": "2026-Q2"
   },
   {
    "id": "chernikovskie-vysotki",
@@ -9532,7 +13528,22 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-chernikovskie-vysotki/"
+    },
+    {
+     "house": "Дом 2",
+     "status": "BUILT",
+     "quarter": "2022-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-chernikovskie-vysotki/"
+    }
+   ],
+   "builtQuarter": "2022-Q2"
   },
   {
    "id": "chistoe-nebo",
@@ -9568,7 +13579,16 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 17а",
+     "status": "BUILT",
+     "quarter": "2020-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-17a-v-zhk-chistoe-nebo/"
+    }
+   ],
+   "builtQuarter": "2020-Q1"
   },
   {
    "id": "shervud",
@@ -9619,7 +13639,22 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "блок-секция Б",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/blok-sekcija-b-v-zhk-shervud/"
+    },
+    {
+     "house": "блок-секция А",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/blok-sekcija-a-v-zhk-shervud/"
+    }
+   ],
+   "builtQuarter": "2021-Q3"
   },
   {
    "id": "ego",
@@ -9656,6 +13691,216 @@
    ],
    "chats": [],
    "verified": false
+  },
+  {
+   "id": "kv-ab61d81609",
+   "name": "Эко",
+   "altNames": [],
+   "developer": "Третий Трест",
+   "district": "Дёмский р-н",
+   "microdistrict": "Дёма",
+   "address": "улица Архитектора Калимуллина",
+   "status": "PARTLY_BUILT",
+   "completion": "2027-Q4",
+   "housesTotal": 30,
+   "housesBuilt": 27,
+   "builtYear": 2026,
+   "nextDue": "2027-12",
+   "builtAt": null,
+   "apartments": null,
+   "lat": null,
+   "lon": null,
+   "sources": [
+    {
+     "title": "ufa.1kvartal.ru",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-20-v-zhk-jeko/"
+    }
+   ],
+   "houses": [
+    {
+     "house": "Корпус 20",
+     "status": "BUILDING",
+     "quarter": "2027-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-20-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 19",
+     "status": "BUILDING",
+     "quarter": "2027-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-19-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 21",
+     "status": "BUILDING",
+     "quarter": "2027-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-21-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 30",
+     "status": "BUILT",
+     "quarter": "2026-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-30-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 23",
+     "status": "BUILT",
+     "quarter": "2026-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-23-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 29",
+     "status": "BUILT",
+     "quarter": "2026-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-29-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 28",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-28-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 27",
+     "status": "BUILT",
+     "quarter": "2025-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-27-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 10",
+     "status": "BUILT",
+     "quarter": "2024-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-10-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 9",
+     "status": "BUILT",
+     "quarter": "2024-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-9-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 24",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-24-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 25",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-25-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 26",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-26-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 16",
+     "status": "BUILT",
+     "quarter": "2024-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-16-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 22",
+     "status": "BUILT",
+     "quarter": "2024-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-22-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 13",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-13-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 6",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-6-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 8",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-8-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 11",
+     "status": "BUILT",
+     "quarter": "2022-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-11-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 5",
+     "status": "BUILT",
+     "quarter": "2024-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-5-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 4",
+     "status": "BUILT",
+     "quarter": "2024-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 18",
+     "status": "BUILT",
+     "quarter": "2022-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-18-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 17",
+     "status": "BUILT",
+     "quarter": "2022-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-17-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 12",
+     "status": "BUILT",
+     "quarter": "2022-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-12-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 7",
+     "status": "BUILT",
+     "quarter": "2022-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-7-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 14",
+     "status": "BUILT",
+     "quarter": "2022-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-14-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILT",
+     "quarter": "2022-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-jeko/"
+    },
+    {
+     "house": "Корпус 15",
+     "status": "BUILT",
+     "quarter": "2024-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-15-v-zhk-jeko/"
+    }
+   ],
+   "chats": [],
+   "verified": false,
+   "builtQuarter": "2026-Q2"
   },
   {
    "id": "eko-park-sosny",
@@ -9708,7 +13953,106 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпус 2",
+     "status": "BUILT",
+     "quarter": "2018-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-2-v-zhk-jeko-park-sosny/"
+    },
+    {
+     "house": "Корпус 3",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-3-v-zhk-jeko-park-sosny/"
+    },
+    {
+     "house": "Корпус 4",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-4-v-zhk-jeko-park-sosny/"
+    },
+    {
+     "house": "Корпус 5",
+     "status": "BUILT",
+     "quarter": "2018-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-5-v-zhk-jeko-park-sosny/"
+    },
+    {
+     "house": "Корпус 6",
+     "status": "BUILT",
+     "quarter": "2018-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-6-v-zhk-jeko-park-sosny/"
+    },
+    {
+     "house": "Корпус 7",
+     "status": "BUILT",
+     "quarter": "2020-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-7-v-zhk-jeko-park-sosny/"
+    },
+    {
+     "house": "Корпус 8",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-8-v-zhk-jeko-park-sosny/"
+    },
+    {
+     "house": "Корпус 9",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-9-v-zhk-jeko-park-sosny/"
+    },
+    {
+     "house": "Корпус 1",
+     "status": "BUILT",
+     "quarter": "2019-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/korpus-1-v-zhk-jeko-park-sosny/"
+    },
+    {
+     "house": "Литер 25",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-25-v-zhk-jeko-park-sosny/"
+    },
+    {
+     "house": "Литер 21",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-21-v-zhk-jeko-park-sosny/"
+    },
+    {
+     "house": "Литер 22",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/liter-22-v-zhk-jeko-park-sosny/"
+    },
+    {
+     "house": "Литер 23",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-23-v-zhk-jeko-park-sosny/"
+    },
+    {
+     "house": "Литер 30",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-30-v-zhk-jeko-park-sosny/"
+    },
+    {
+     "house": "Литер 24",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-24-v-zhk-jeko-park-sosny/"
+    },
+    {
+     "house": "Литер 28",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-28-v-zhk-jeko-park-sosny/"
+    }
+   ],
+   "builtQuarter": "2021-Q4"
   },
   {
    "id": "yarkij",
@@ -9896,7 +14240,22 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 2",
+     "status": "BUILT",
+     "quarter": "2022-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-jelegija/"
+    },
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2021-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-jelegija/"
+    }
+   ],
+   "builtQuarter": "2022-Q2"
   },
   {
    "id": "elbrus",
@@ -9947,7 +14306,22 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Дом 2",
+     "status": "BUILDING",
+     "quarter": "2027-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/dom-2-v-zhk-jelbrus/"
+    },
+    {
+     "house": "Дом 1",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-jelbrus/"
+    }
+   ],
+   "builtQuarter": "2023-Q4"
   },
   {
    "id": "ermitazh-gorsovet",
@@ -10034,7 +14408,15 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 1",
+     "status": "BUILDING",
+     "quarter": null,
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-jermitazh-lenina/"
+    }
+   ]
   },
   {
    "id": "yuzhnye-vorota",
@@ -10070,7 +14452,21 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Корпуса Б; В; Д",
+     "status": "BUILDING",
+     "quarter": "2030-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpusa-b-v-d-v-zhk-juzhnye-vorota/"
+    },
+    {
+     "house": "Корпуса А; Е; Ж",
+     "status": "BUILDING",
+     "quarter": "2030-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/korpusa-a-e-zh-v-zhk-juzhnye-vorota/"
+    }
+   ]
   },
   {
    "id": "yuzhnyj",
@@ -10106,7 +14502,16 @@
     }
    ],
    "chats": [],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 2",
+     "status": "BUILT",
+     "quarter": "2021-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-2-v-zhk-juzhnyj/"
+    }
+   ],
+   "builtQuarter": "2021-Q3"
   },
   {
    "id": "yulaj",
@@ -10157,7 +14562,28 @@
      "match": "name"
     }
    ],
-   "verified": false
+   "verified": false,
+   "houses": [
+    {
+     "house": "1 этап — Секции Д и Е",
+     "status": "BUILT",
+     "quarter": "2020-Q2",
+     "url": "https://ufa.1kvartal.ru/realty/1-jetap-sekcii-d-i-e-v-zhk-julaj/"
+    },
+    {
+     "house": "3 этап — Секции А",
+     "status": "BUILT",
+     "quarter": "2023-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/3-jetap-sekcii-a-v-zhk-julaj/"
+    },
+    {
+     "house": "2 этап — Секции В и Г",
+     "status": "BUILT",
+     "quarter": "2021-Q4",
+     "url": "https://ufa.1kvartal.ru/realty/2-jetap-sekcii-v-i-g-v-zhk-julaj/"
+    }
+   ],
+   "builtQuarter": "2023-Q4"
   },
   {
    "id": "yuryuzan",
@@ -10226,6 +14652,50 @@
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
      "url": "https://ufa-jk.ru/zhk/yarkij-9a/"
+    }
+   ],
+   "chats": [],
+   "verified": false,
+   "houses": [
+    {
+     "house": "Литер 1",
+     "status": "BUILT",
+     "quarter": "2020-Q3",
+     "url": "https://ufa.1kvartal.ru/realty/liter-1-v-zhk-jarkij-9a/"
+    }
+   ],
+   "builtQuarter": "2020-Q3"
+  },
+  {
+   "id": "kv-d828c9dabf",
+   "name": "на Степана Злобина",
+   "altNames": [],
+   "developer": "ООО СЗ НПП АГРОИНВЕСТ",
+   "district": "Советский р-н",
+   "microdistrict": "Зелёная Роща",
+   "address": "улица Степана Злобина",
+   "status": "BUILDING",
+   "completion": "2027-Q1",
+   "housesTotal": 1,
+   "housesBuilt": 0,
+   "builtYear": null,
+   "nextDue": "2027-03",
+   "builtAt": null,
+   "apartments": null,
+   "lat": null,
+   "lon": null,
+   "sources": [
+    {
+     "title": "ufa.1kvartal.ru",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-na-stepana-zlobina/"
+    }
+   ],
+   "houses": [
+    {
+     "house": "Дом 1",
+     "status": "BUILDING",
+     "quarter": "2027-Q1",
+     "url": "https://ufa.1kvartal.ru/realty/dom-1-v-zhk-na-stepana-zlobina/"
     }
    ],
    "chats": [],

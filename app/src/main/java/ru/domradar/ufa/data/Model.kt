@@ -43,6 +43,10 @@ data class Complex(
     val nextDue: String? = null,
     /** Когда сборщик заметил, что в ЖК сдали дом, «2026-12-06». */
     val builtAt: String? = null,
+    /** Квартал сдачи последнего сданного дома, «2026-Q2» (по ufa.1kvartal.ru). */
+    val builtQuarter: String? = null,
+    /** Дома ЖК со статусом и кварталом сдачи. */
+    val houses: List<House> = emptyList(),
     /** Всего квартир в ЖК. */
     val apartments: Int? = null,
     val priceFromRub: Long? = null,
@@ -90,6 +94,14 @@ data class Building(
 )
 
 @Serializable
+data class House(
+    val house: String,
+    val status: Status = Status.UNKNOWN,
+    val quarter: String? = null,
+    val url: String? = null,
+)
+
+@Serializable
 data class Source(val title: String, val url: String)
 
 @Serializable
@@ -134,9 +146,10 @@ val Complex.hasMax: Boolean get() = chats.any { it.kind == "MAX" }
 /** В приложении показываем только чаты в MAX — остальные (Telegram и т.п.) отбрасываем. */
 fun Feed.onlyMaxChats(): Feed = copy(complexes = complexes.map { it.copy(chats = it.maxChats) })
 
-/** ЖК появляется за 2 недели до месяца сдачи дома и остаётся ещё год после сдачи. */
+/** ЖК появляется за 2 недели до месяца сдачи дома и остаётся, пока дом сдан в этом или прошлом году. */
 const val DAYS_BEFORE_DUE = 14L
 const val DAYS_AFTER_BUILT = 365L
+const val BUILT_YEARS_BACK = 1
 /** Если срок прошёл, а дом всё не сдан, держим ЖК в списке ещё полгода (сдают вот-вот). */
 const val OVERDUE_MONTHS = 6L
 
@@ -158,13 +171,16 @@ fun Complex.isSoon(today: LocalDate = LocalDate.now()): Boolean {
     return !today.isBefore(opens) && !today.isAfter(closes)
 }
 
-/** Сдан за последний год. Если известен только год сдачи — считаем по его последнему дню. */
+/** Квартал, когда сдали последний дом: из данных по домам, иначе — 4 квартал известного года сдачи. */
+val Complex.lastBuiltQuarter: Quarter?
+    get() = Quarter.parse(builtQuarter)
+        ?: builtYear?.takeIf { status != Status.BUILDING }?.let { Quarter(it, 4) }
+
+/** Сдан недавно: в этом или прошлом году (или сборщик сам заметил сдачу за последний год). */
 fun Complex.isRecentlyBuilt(today: LocalDate = LocalDate.now()): Boolean {
-    val from = today.minusDays(DAYS_AFTER_BUILT)
-    builtDate?.let { return !it.isAfter(today) && !it.isBefore(from) }
-    if (status != Status.BUILT) return false
-    val y = builtYear ?: return false
-    return !LocalDate.of(y, 12, 31).isBefore(from) && y <= today.year
+    builtDate?.let { if (!it.isAfter(today) && !it.isBefore(today.minusDays(DAYS_AFTER_BUILT))) return true }
+    val q = lastBuiltQuarter ?: return false
+    return q.year >= today.year - BUILT_YEARS_BACK && q <= Quarter.of(today)
 }
 
 /** Только такие ЖК и показываем в приложении. */
@@ -176,9 +192,10 @@ fun Complex.isOverdue(today: LocalDate = LocalDate.now()): Boolean {
     return status != Status.BUILT && due < YearMonth.from(today)
 }
 
-/** «Сдан 3 декабря» / «Сдан в 2025». */
+/** «Сдан 3 декабря» / «Сдан · 2 кв. 2026» / «Сдан в 2025». */
 fun Complex.builtTitle(today: LocalDate = LocalDate.now()): String? {
     builtDate?.let { return "Сдан " + dayTitle(it) + if (it.year != today.year) " ${it.year}" else "" }
+    Quarter.parse(builtQuarter)?.let { return "Сдан · ${it.title}" }
     return builtYear?.let { "Сдан в $it" }
 }
 

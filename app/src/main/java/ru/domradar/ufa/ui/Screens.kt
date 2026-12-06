@@ -74,6 +74,8 @@ import ru.domradar.ufa.data.Complex
 import ru.domradar.ufa.data.Quarter
 import ru.domradar.ufa.data.Source
 import ru.domradar.ufa.data.builtTitle
+import ru.domradar.ufa.data.House
+import ru.domradar.ufa.data.Status
 import ru.domradar.ufa.data.dueMonth
 import ru.domradar.ufa.data.hasMax
 import ru.domradar.ufa.data.isOverdue
@@ -141,7 +143,7 @@ private fun ListScreen(
                         )
                     }
                     Text(
-                        "Сдаются сейчас и сданы за год" +
+                        "Сдаются сейчас и сданы в ${java.time.LocalDate.now().year - 1}–${java.time.LocalDate.now().year}" +
                             (state.updatedAt?.let { " · ${prettyDate(it)}" } ?: ""),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -215,7 +217,7 @@ private fun ListScreen(
                     }
                     if (sections) item(key = "h-soon") { SectionTitle("Сдаются сейчас") }
                     items(soon, key = { it.id }) { ComplexCard(it, onClick = { onOpen(it) }) }
-                    if (sections) item(key = "h-built") { SectionTitle("Сданы за последний год") }
+                    if (sections) item(key = "h-built") { SectionTitle("Сданы недавно") }
                     items(built, key = { it.id }) { ComplexCard(it, onClick = { onOpen(it) }) }
                 }
             }
@@ -306,12 +308,12 @@ private fun MaxBadge() {
 
 private enum class Tone { Soon, Built, Warn }
 
-/** Плашка со сроком: «Сдача · декабрь 2026», «Сдан в 2025», «Срок был … · сдают». */
+/** Плашка со сроком: «Сдача · декабрь 2026», «Сдан в 2025», «Срок был сентябрь 2026». */
 @Composable
 private fun DatePill(c: Complex) {
     val due = c.dueMonth
     when {
-        c.isSoon() && c.isOverdue() && due != null -> Pill("Срок был ${monthTitle(due)} · сдают", Tone.Warn, Icons.Default.DateRange)
+        c.isSoon() && c.isOverdue() && due != null -> Pill("Срок был ${monthTitle(due)}", Tone.Warn, Icons.Default.DateRange)
         c.isSoon() && due != null -> Pill("Сдача · ${monthTitle(due)}", Tone.Soon, Icons.Default.DateRange)
         else -> Pill(c.builtTitle() ?: "Сдан", Tone.Built, Icons.Default.Done)
     }
@@ -446,6 +448,7 @@ private fun DetailScreen(c: Complex, onBack: () -> Unit) {
                 Fact("Этажность", c.floors)
                 Fact("Старт продаж", c.salesStart)
             }
+            HousesCard(c)
             c.note?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = WarnFg) }
 
             val links = buildList {
@@ -468,7 +471,7 @@ private fun DetailScreen(c: Complex, onBack: () -> Unit) {
                 }
             }
             Text(
-                "Данные собраны автоматически из открытых источников (ЕИСЖС через ufa-jk.ru) и могут содержать ошибки. Перед сделкой сверяйте с наш.дом.рф и застройщиком.",
+                "Данные собраны автоматически из открытых источников (ЕИСЖС через ufa-jk.ru, сроки домов — ufa.1kvartal.ru) и могут содержать ошибки. Перед сделкой сверяйте с наш.дом.рф и застройщиком.",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -476,6 +479,31 @@ private fun DetailScreen(c: Complex, onBack: () -> Unit) {
         }
     }
 }
+
+/** Дома ЖК по срокам: сначала строящиеся (ближайшие выше), потом сданные (свежие выше). */
+@Composable
+private fun HousesCard(c: Complex) {
+    if (c.houses.isEmpty()) return
+    val sorted = c.houses.sortedWith(
+        compareBy<House> { it.status == Status.BUILT }
+            .thenComparator { a, b ->
+                val qa = Quarter.parse(a.quarter); val qb = Quarter.parse(b.quarter)
+                val r = compareValues(qa, qb)
+                if (a.status == Status.BUILT) -r else r
+            }
+    )
+    val shown = sorted.take(MAX_HOUSES)
+    Text("Дома", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold)
+    InfoCard {
+        shown.forEach { h ->
+            val q = Quarter.parse(h.quarter)?.title
+            Fact(h.house, if (h.status == Status.BUILT) "Сдан" + (q?.let { " · $it" } ?: "") else "Сдача" + (q?.let { " · $it" } ?: " — срок уточняется"))
+        }
+        if (sorted.size > shown.size) Fact("И ещё", "${sorted.size - shown.size}")
+    }
+}
+
+private const val MAX_HOUSES = 12
 
 @Composable
 private fun InfoCard(content: @Composable () -> Unit) {

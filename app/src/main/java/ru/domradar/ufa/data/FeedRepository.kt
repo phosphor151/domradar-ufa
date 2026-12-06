@@ -69,6 +69,8 @@ class FeedRepository private constructor(private val context: Context) {
             val fresh = json.decodeFromString(Feed.serializer(), text).onlyMaxChats()
             mutex.withLock {
                 val old = _feed.value ?: withContext(Dispatchers.IO) { readBest() }
+                // Скачанный список старее того, что уже есть (например, встроенного в новую версию) — не откатываемся.
+                if (fresh.freshness < old.freshness) return@withLock RefreshResult.Updated(diff(old, old))
                 withContext(Dispatchers.IO) { cacheFile.writeText(text) }
                 _feed.value = fresh
                 RefreshResult.Updated(diff(old, fresh))

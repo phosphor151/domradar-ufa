@@ -19,11 +19,12 @@ import ru.domradar.ufa.data.hasMax
 import ru.domradar.ufa.data.isRecentlyBuilt
 import ru.domradar.ufa.data.isRelevant
 import ru.domradar.ufa.data.isSoon
+import ru.domradar.ufa.data.lastBuiltQuarter
 import ru.domradar.ufa.sync.Notifier
 import java.time.LocalDate
 
 enum class Filter(val title: String) {
-    ALL("Все"), SOON("Скоро сдача"), BUILT("Сданы за год"), WITH_MAX("Чат в MAX")
+    ALL("Все"), SOON("Скоро сдача"), BUILT("Сданы недавно"), WITH_MAX("Чат в MAX")
 }
 
 data class UiState(
@@ -43,7 +44,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
 
     val state: StateFlow<UiState> = combine(repo.feed, controls) { feed, c ->
         val today = LocalDate.now()
-        // В приложении только ЖК, где дом сдадут в ближайшие 2 недели (или уже сдают), либо сдали за последний год.
+        // В приложении только ЖК, где дом сдадут в ближайшие 2 недели (или уже сдают), либо сдали в этом или прошлом году.
         val all = feed?.complexes.orEmpty().filter { it.isRelevant(today) }
         fun match(f: Filter, cx: Complex) = when (f) {
             Filter.ALL -> true
@@ -61,7 +62,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             .sortedWith(
                 compareByDescending<Complex> { it.isSoon(today) }
                     .thenBy(nullsLast()) { if (it.isSoon(today)) it.dueMonth else null }
-                    .thenByDescending { it.builtDate ?: it.builtYear?.let { y -> LocalDate.of(y, 12, 31) } }
+                    .thenByDescending { it.builtDate ?: it.lastBuiltQuarter?.let { q -> LocalDate.of(q.year, q.q * 3, 1) } }
                     .thenBy { it.name }
             )
         c.copy(

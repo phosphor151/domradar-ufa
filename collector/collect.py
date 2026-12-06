@@ -353,6 +353,156 @@ def attach_by_name(complexes: list[dict], chats: list[dict]) -> int:
     return attached
 
 
+# ------------------------------------------------- ufa.1kvartal.ru (дома)
+
+KV_BASE = "https://ufa.1kvartal.ru"
+# Названия на 1kvartal, которые иначе не узнать: маркетинговое имя → как ЖК называется на ufa-jk.ru.
+KV_ALIASES = {"Семейный квартал Черника": "Черника"}
+def _kv_field(chunk: str, pattern: str) -> str | None:
+    m = re.search(pattern, chunk, re.S)
+    return clean(m.group(1)) if m else None
+
+
+def kvartal_houses(cache, max_age) -> list[dict]:
+    """Каталог домов ufa.1kvartal.ru: по каждому дому статус («Сдан»/«Строится») и квартал ввода.
+
+    Это единственный открытый источник, где у сданных домов указан квартал ввода, а не только год.
+    """
+    houses: list[dict] = []
+    for n in range(1, 400):
+        url = f"{KV_BASE}/categories/novostrojki/" + (f"page/{n}/" if n > 1 else "")
+        page = fetch(url, cache, max_age)
+        if not page:
+            break
+        for chunk in page.split('data-modal-title="')[1:]:
+            title = html.unescape(chunk.split('"', 1)[0]).strip()
+            link = _kv_field(chunk, r'data-modal-link="([^"]+)"')
+            status = _kv_field(chunk, r'action_tag_wrapper[^"]*">([^<]+)<')
+            place = _kv_field(chunk, r'property_card_categories_wrapper">(.*?)</div>')
+            due = _kv_field(chunk, r'Срок сдачи</div>\s*([^<]*)<')
+            dev = _kv_field(chunk, r'wpestate_card_agent_link" href="[^"]*">\s*([^<]+?)\s*<')
+            if not (title and link and place):
+                continue
+            parts = [x.strip() for x in place.split(",") if x.strip()]
+            if not parts or parts[0] != "Уфа":
+                continue
+            # «Литер 4 квартал 7 в ЖК Паруса» → дом «Литер 4 квартал 7», ЖК «Паруса»
+            house, sep, jk = title.partition(" в ЖК ")
+            if not sep:
+                house, sep, jk = title.partition(" в МФК ")
+            houses.append({
+                "url": link,
+                "house": house.strip() if sep else title,
+                "jk": KV_ALIASES.get(jk.strip(), jk.strip()) if sep else title,
+                "status": "BUILT" if (status or "").startswith("Сдан") else "BUILDING",
+                "quarter": quarter(due),
+                "district": (parts[1] + " р-н") if len(parts) > 1 else None,
+                "microdistrict": parts[2] if len(parts) > 3 else None,
+                "address": parts[-1] if len(parts) > 1 else None,
+                "developer": dev,
+            })
+        if f"/page/{n + 1}/" not in page:
+            break
+    return houses
+
+
+def attach_houses(complexes: list[dict], houses: list[dict]) -> tuple[int, list[str]]:
+    """Привязать дома к ЖК по названию (с учётом обрезанных «Уфимский ...» и латиницы)."""
+    def keyset(c):
+        return [tokens(n) for n in [c["name"], *c.get("altNames", [])] if tokens(n)]
+
+    keys = [(c, keyset(c)) for c in complexes]
+    unmatched: set[str] = set()
+    n = 0
+    for h in houses:
+        name = h["jk"]
+        cut = name.endswith("...") or name.endswith("…")
+        ht = tokens(name.rstrip(".…"))
+        if not ht:
+            continue
+        variants = [ht] + [tokens(x) for x in re.findall(r"\(([^)]+)\)", name)]
+        target = None
+        # Сначала точное совпадение (в т.ч. по названию в скобках), потом обрезанное, потом «содержит».
+        tests = [
+            lambda k, v: k == v,
+            lambda k, v: cut and len(v) >= 1 and k[: len(v)] == v,
+            lambda k, v: len(v) >= 2 and contains_seq(k, v),
+            lambda k, v: len(k) >= 2 and contains_seq(v, k),
+        ]
+        for test in tests:
+            for v in variants:
+                target = next((c for c, ks in keys if any(test(k, v) for k in ks)), None)
+                if target:
+                    break
+            if target:
+                break
+        if not target:
+            unmatched.add(name)
+            continue
+        target.setdefault("houses", [])
+        if all(x["url"] != h["url"] for x in target["houses"]):
+            target["houses"].append({k: h[k] for k in ("house", "status", "quarter", "url")})
+            n += 1
+    return n, sorted(unmatched)
+
+
+def apply_houses(c: dict, today: dt.date) -> None:
+    """Из домов ЖК: квартал последней сдачи (builtQuarter) и ближайший срок по строящимся домам."""
+    hs = c.get("houses") or []
+    built = sorted(h["quarter"] for h in hs if h["status"] == "BUILT" and h["quarter"])
+    if built:
+        c["builtQuarter"] = built[-1]
+    lo = f"{today.year - 1}-Q{(today.month - 1) // 3 + 1}"  # не старше года — иначе срок, скорее всего, устарел
+    soon = sorted(h["quarter"] for h in hs if h["status"] != "BUILT" and h["quarter"] and h["quarter"] >= lo)
+    if soon and c["status"] != "BUILT":
+        y, q = soon[0].split("-Q")
+        m = f"{y}-{int(q) * 3:02d}"
+        if not c.get("nextDue"):  # срок из ЕИСЖС (ufa-jk.ru) точнее — его не трогаем
+            c["nextDue"] = m
+
+
+def complexes_from_houses(houses: list[dict], names: list[str], today: dt.date) -> list[dict]:
+    """ЖК, которых нет на ufa-jk.ru, но на 1kvartal у них дом сдан недавно или сдаётся вот-вот."""
+    since = f"{today.year - 1}-Q1"
+    q_now = (today.month - 1) // 3 + 1
+    soon_till = f"{today.year + (q_now == 4)}-Q{q_now % 4 + 1}"  # текущий и следующий квартал
+    out = []
+    for name in names:
+        if "Гостиница" in name:
+            continue
+        hs = [h for h in houses if h["jk"] == name]
+        built = sorted(h["quarter"] for h in hs if h["status"] == "BUILT" and h["quarter"])
+        due = sorted(h["quarter"] for h in hs if h["status"] != "BUILT" and h["quarter"])
+        if not ((built and built[-1] >= since) or (due and due[0] <= soon_till)):
+            continue
+        n_built = sum(h["status"] == "BUILT" for h in hs)
+        first = hs[0]
+        out.append({
+            "id": "kv-" + hashlib.md5(name.encode()).hexdigest()[:10],
+            "name": name,
+            "altNames": [],
+            "developer": next((h["developer"] for h in hs if h["developer"]), None),
+            "district": first["district"],
+            "microdistrict": first["microdistrict"],
+            "address": first["address"],
+            "status": "BUILT" if n_built == len(hs) else ("PARTLY_BUILT" if n_built else "BUILDING"),
+            "completion": due[-1] if due else (built[-1] if built else None),
+            "housesTotal": len(hs),
+            "housesBuilt": n_built,
+            "builtYear": int(built[-1][:4]) if built else None,
+            "nextDue": None,
+            "builtAt": None,
+            "apartments": None,
+            "lat": None,
+            "lon": None,
+            "sources": [{"title": "ufa.1kvartal.ru", "url": first["url"]}],
+            "houses": [{k: h[k] for k in ("house", "status", "quarter", "url")} for h in hs],
+            "chats": [],
+            "verified": False,
+        })
+    return out
+
+
 # ------------------------------------------------------------------ match
 
 def norm(s: str) -> str:
@@ -364,6 +514,9 @@ def norm(s: str) -> str:
 SYNONYMS = {
     "village": "вилладж", "park": "парк", "house": "хаус", "city": "сити",
     "nebo": "небо", "atlantis": "атлантис", "urban": "урбан", "tau": "тау",
+    "urbanica": "урбаника", "urman": "урман", "veter": "ветер", "мередиан": "меридиан",
+    "new": "нью", "bridge": "бридж", "svoboda": "свобода", "elementum": "элементум",
+    "terle": "терле", "novaland": "новаленд", "йорт": "йорт", "cristal": "кристал",
 }
 
 
@@ -478,6 +631,18 @@ def main() -> int:
         if n % 25 == 0:
             print(f"  {n}/{len(slugs)}", file=sys.stderr)
 
+    try:
+        houses = kvartal_houses(cache, a.max_age_hours)
+    except Exception as e:  # noqa: BLE001 — дополнительный источник не должен ронять сбор
+        print(f"  ! 1kvartal: {e}", file=sys.stderr)
+        houses = []
+    n_h, kv_unmatched = attach_houses(complexes, houses)
+    added = complexes_from_houses(houses, kv_unmatched, dt.date.today())
+    complexes += added
+    for c in complexes:
+        apply_houses(c, dt.date.today())
+    print(f"1kvartal: {len(houses)} домов в Уфе, привязано {n_h}, не нашли ЖК: {len(kv_unmatched)}, добавили новых ЖК: {len(added)}", file=sys.stderr)
+
     objs = chat_objects(cache, a.max_age_hours)
     print(f"chatnovosela: {len(objs)} объектов на карте", file=sys.stderr)
     chats = []
@@ -496,6 +661,7 @@ def main() -> int:
         print(f"  ! novostroykachat: {e}", file=sys.stderr)
         nsc = []
     attached += attach_by_name(complexes, nsc)
+
     chats += nsc
     print(f"novostroykachat: {len(nsc)} ЖК с чатами", file=sys.stderr)
 
@@ -509,7 +675,7 @@ def main() -> int:
         print(f"сдано новых домов с прошлого сбора: {mark_built(complexes, prev, today)}", file=sys.stderr)
 
     feed = {
-        "schemaVersion": 3,
+        "schemaVersion": 4,
         "updatedAt": dt.date.today().isoformat(),
         "generatedAt": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "complexes": sorted(complexes, key=lambda c: c["name"]),
@@ -537,6 +703,7 @@ def main() -> int:
     }
     report = {
         "stats": stats,
+        "kvartal_unmatched": kv_unmatched,
         "unmatched_chats": sorted(c["name"] for c in chats if c.get("unmatched")),
         "status_unknown": sorted(c["name"] for c in complexes if c["status"] == "UNKNOWN"),
     }

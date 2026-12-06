@@ -36,7 +36,12 @@ data class UiState(
     val query: String = "",
     val refreshing: Boolean = false,
     val message: String? = null,
+    /** Вкладки: «Чат в MAX» появляется сама, когда чаты есть хотя бы у [MIN_MAX_CHATS] ЖК из списка. */
+    val filters: List<Filter> = Filter.entries - Filter.WITH_MAX,
 )
+
+/** Пока чатов в MAX единицы, отдельная вкладка для них не нужна. */
+const val MIN_MAX_CHATS = 5
 
 class MainViewModel(app: Application) : AndroidViewModel(app) {
     private val repo = FeedRepository.get(app)
@@ -52,8 +57,10 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             Filter.BUILT -> cx.isRecentlyBuilt(today) && !cx.isSoon(today)
             Filter.WITH_MAX -> cx.hasMax
         }
+        val withMax = all.count { it.hasMax }
+        val active = if (c.filter == Filter.WITH_MAX && withMax < MIN_MAX_CHATS) Filter.ALL else c.filter
         val filtered = all
-            .filter { match(c.filter, it) }
+            .filter { match(active, it) }
             .filter { cx ->
                 c.query.isBlank() || (listOfNotNull(cx.name, cx.developer, cx.address, cx.district, cx.microdistrict) + cx.altNames)
                     .any { it.contains(c.query.trim(), ignoreCase = true) }
@@ -65,9 +72,12 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                     .thenByDescending { it.builtDate ?: it.lastBuiltQuarter?.let { q -> LocalDate.of(q.year, q.q * 3, 1) } }
                     .thenBy { it.name }
             )
+        val counts = Filter.entries.associateWith { f -> all.count { match(f, it) } }
         c.copy(
             items = filtered,
-            counts = Filter.entries.associateWith { f -> all.count { match(f, it) } },
+            filter = active,
+            filters = Filter.entries.filter { it != Filter.WITH_MAX || (counts[it] ?: 0) >= MIN_MAX_CHATS },
+            counts = counts,
             updatedAt = feed?.updatedAt,
             loaded = feed != null,
         )

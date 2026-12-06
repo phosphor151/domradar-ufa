@@ -177,7 +177,7 @@ private fun ListScreen(
                 modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp),
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
             ) {
-                Filter.entries.forEach { f ->
+                state.filters.forEach { f ->
                     val sel = state.filter == f
                     FilterChip(
                         selected = sel,
@@ -418,15 +418,6 @@ private fun DetailScreen(c: Complex, onBack: () -> Unit) {
                         Spacer(Modifier.size(10.dp))
                         Text("Открыть чат в MAX", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
                     }
-                }
-            } else {
-                Surface(color = MaterialTheme.colorScheme.surfaceVariant, shape = RoundedCornerShape(16.dp)) {
-                    Text(
-                        "Чата в MAX пока нет. Появится — придёт уведомление.",
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.fillMaxWidth().padding(16.dp),
-                    )
                 }
             }
 

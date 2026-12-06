@@ -18,16 +18,19 @@ android {
         applicationId = "ru.domradar.ufa"
         minSdk = 26
         targetSdk = 37
-        versionCode = 4
-        versionName = "0.4.0"
+        versionCode = 5
+        versionName = "0.5.0"
 
         buildConfigField("String", "FEED_URL", "\"$feedUrl\"")
     }
 
     buildTypes {
         release {
-            isMinifyEnabled = false
+            isMinifyEnabled = true
+            isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+            // Подписываем тем же ключом, что и прежние APK: новая версия ставится поверх старой без ошибок.
+            signingConfig = signingConfigs.getByName("debug")
         }
     }
 

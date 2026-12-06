@@ -13,22 +13,24 @@ import kotlinx.coroutines.launch
 import ru.domradar.ufa.data.Complex
 import ru.domradar.ufa.data.FeedRepository
 import ru.domradar.ufa.data.RefreshResult
-import ru.domradar.ufa.data.hasMax
+import ru.domradar.ufa.data.builtDate
 import ru.domradar.ufa.data.dueMonth
-import ru.domradar.ufa.data.isJustBuilt
+import ru.domradar.ufa.data.hasMax
+import ru.domradar.ufa.data.isRecentlyBuilt
 import ru.domradar.ufa.data.isRelevant
 import ru.domradar.ufa.data.isSoon
-import java.time.LocalDate
 import ru.domradar.ufa.sync.Notifier
+import java.time.LocalDate
 
 enum class Filter(val title: String) {
-    ALL("Все"), SOON("Скоро сдача"), JUST_BUILT("Только что сданы"), WITH_MAX("Чат в MAX")
+    ALL("Все"), SOON("Скоро сдача"), BUILT("Сданы за год"), WITH_MAX("Чат в MAX")
 }
 
 data class UiState(
     val items: List<Complex> = emptyList(),
-    val total: Int = 0,
+    val counts: Map<Filter, Int> = emptyMap(),
     val updatedAt: String? = null,
+    val loaded: Boolean = false,
     val filter: Filter = Filter.ALL,
     val query: String = "",
     val refreshing: Boolean = false,
@@ -41,29 +43,33 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
 
     val state: StateFlow<UiState> = combine(repo.feed, controls) { feed, c ->
         val today = LocalDate.now()
-        // В приложении только ЖК, где дом сдали за последний месяц или сдадут в ближайшие 2 месяца.
+        // В приложении только ЖК, где дом сдадут в ближайшие 2 недели (или уже сдают), либо сдали за последний год.
         val all = feed?.complexes.orEmpty().filter { it.isRelevant(today) }
+        fun match(f: Filter, cx: Complex) = when (f) {
+            Filter.ALL -> true
+            Filter.SOON -> cx.isSoon(today)
+            Filter.BUILT -> cx.isRecentlyBuilt(today) && !cx.isSoon(today)
+            Filter.WITH_MAX -> cx.hasMax
+        }
         val filtered = all
-            .filter { cx ->
-                when (c.filter) {
-                    Filter.ALL -> true
-                    Filter.SOON -> cx.isSoon(today)
-                    Filter.JUST_BUILT -> cx.isJustBuilt(today)
-                    Filter.WITH_MAX -> cx.hasMax
-                }
-            }
+            .filter { match(c.filter, it) }
             .filter { cx ->
                 c.query.isBlank() || (listOfNotNull(cx.name, cx.developer, cx.address, cx.district, cx.microdistrict) + cx.altNames)
                     .any { it.contains(c.query.trim(), ignoreCase = true) }
             }
-            // Сначала только что сданные (свежие выше), потом по сроку сдачи.
+            // Сначала те, что сдаются сейчас (по сроку), потом сданные — свежие выше.
             .sortedWith(
-                compareByDescending<Complex> { it.isJustBuilt(today) }
-                    .thenByDescending { it.builtAt ?: "" }
-                    .thenBy(nullsLast()) { it.dueMonth }
+                compareByDescending<Complex> { it.isSoon(today) }
+                    .thenBy(nullsLast()) { if (it.isSoon(today)) it.dueMonth else null }
+                    .thenByDescending { it.builtDate ?: it.builtYear?.let { y -> LocalDate.of(y, 12, 31) } }
                     .thenBy { it.name }
             )
-        c.copy(items = filtered, total = all.size, updatedAt = feed?.updatedAt)
+        c.copy(
+            items = filtered,
+            counts = Filter.entries.associateWith { f -> all.count { match(f, it) } },
+            updatedAt = feed?.updatedAt,
+            loaded = feed != null,
+        )
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), UiState())
 
     init {
@@ -83,10 +89,10 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             val msg = when (val r = repo.refresh()) {
                 is RefreshResult.Updated -> {
                     Notifier.notifyDiff(getApplication(), r.diff)
-                    if (r.diff.isEmpty) (if (silent) null else "Список актуален") else null
+                    if (silent) null else "Список обновлён"
                 }
-                RefreshResult.NoSource -> if (silent) null else "Онлайн-источник ещё не подключён — показаны встроенные данные"
-                is RefreshResult.Failed -> "Не удалось обновить: ${r.message}"
+                RefreshResult.NoSource -> null
+                is RefreshResult.Failed -> if (silent) null else "Нет связи — показан сохранённый список"
             }
             controls.update { it.copy(refreshing = false, message = msg) }
         }

@@ -18,8 +18,8 @@ android {
         applicationId = "ru.domradar.ufa"
         minSdk = 26
         targetSdk = 37
-        versionCode = 8
-        versionName = "0.7.0"
+        versionCode = 9
+        versionName = "0.7.1"
 
         buildConfigField("String", "FEED_URL", "\"$feedUrl\"")
         // Карта (MapLibre) тянет нативные библиотеки: оставляем телефоны (ARM) и эмулятор (x86_64).

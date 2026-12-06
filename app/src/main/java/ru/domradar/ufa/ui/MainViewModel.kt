@@ -24,7 +24,7 @@ import ru.domradar.ufa.sync.Notifier
 import java.time.LocalDate
 
 enum class Filter(val title: String) {
-    ALL("Все"), SOON("Скоро сдача"), BUILT("Сданы недавно")
+    ALL("Все"), SOON("Скоро сдача"), BUILT("Сданы")
 }
 
 data class UiState(
@@ -47,7 +47,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         val today = LocalDate.now()
         // В приложении только ЖК, где дом сдадут в ближайшие 2 недели (или уже сдают), либо сдали в этом или прошлом году.
         // ЖК с центральным кондиционированием не показываем: приложение для монтажников кондиционеров.
-        val all = feed?.complexes.orEmpty().filter { it.isRelevant(today) && !it.hasCentralAc }
+        val all = feed?.complexes.orEmpty().filter { it.isRelevant(today) && !it.hasCentralAc && !it.address.isNullOrBlank() }
         fun match(f: Filter, cx: Complex) = when (f) {
             Filter.ALL -> true
             Filter.SOON -> cx.isSoon(today)

@@ -239,6 +239,8 @@ def parse_jk(slug: str, page: str) -> dict | None:
         "lon": geo.get("longitude"),
         "officialSite": ("https://" + site) if site and not site.startswith("http") else site,
         "domrfUrl": domrf.group(1) if domrf else None,
+        # Иллюстрация ЖК на ufa-jk.ru (сгенерирована нейросетью) — запасное фото, если нет рендера застройщика.
+        "illustration": (JK_BASE + ill.group(0)) if (ill := re.search(rf"/img/zhk/{re.escape(slug)}-960\.webp(?:\?v=[0-9a-f]+)?", page)) else None,
         "sources": [{"title": "ufa-jk.ru (данные ЕИСЖС)", "url": f"{JK_BASE}/zhk/{slug}/"}],
         "chats": [],
         "verified": False,
@@ -524,6 +526,12 @@ AC_SUBPAGES = re.compile(
     r'href="([^"#]*(?:about|o-proekte|o_proekte|proekt|project|advant|preimushch|tehnolog|osobenn|harakter|specif)[^"#]*)"',
     re.I,
 )
+# Фото со стройки вместо рендера — не показываем (берём рендер другого дома ЖК или иллюстрацию).
+BAD_PHOTOS = {"novostrojki-52684001"}
+# Адреса, сверенные вручную (у строящихся домов номера в OpenStreetMap часто ещё нет): id ЖК → адрес.
+ADDRESS_KNOWN = {
+    "nyu-jort": "улица Орджоникидзе, 34",  # 2ГИС: «Нью-Йорт, строящийся жилой комплекс, Орджоникидзе, 34»
+}
 # Проверено вручную, когда сайт застройщика не читается автоматически: id → (CENTRAL|NOT_FOUND, источник).
 AC_KNOWN: dict[str, tuple[str, str]] = {}
 
@@ -559,9 +567,13 @@ def street_address(lat: float, lon: float, cache) -> str | None:
             return f"{a['road']}, {a['house_number'].strip(' ?')}"
     except (json.JSONDecodeError, KeyError, ValueError):
         pass
-    q = f'[out:json][timeout:25];nwr(around:150,{lat},{lon})["addr:housenumber"]["addr:street"];out center tags 40;'
-    els = overpass(q, cache)
-    if els is None:
+    els = None
+    for radius in (150, 500):  # стройка в чистом поле — ищем ориентир подальше
+        q = f'[out:json][timeout:25];nwr(around:{radius},{lat},{lon})["addr:housenumber"]["addr:street"];out center tags 40;'
+        els = overpass(q, cache)
+        if els:
+            break
+    if not els:
         return None
     best = None
     for e in els:
@@ -587,7 +599,7 @@ def overpass(q: str, cache) -> list | None:
         try:
             time.sleep(DELAY)
             req = urllib.request.Request(url + "?data=" + urllib.parse.quote(q), headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with urllib.request.urlopen(req, timeout=15) as r:
                 els = json.loads(r.read().decode("utf-8")).get("elements")
             if els is None:
                 continue
@@ -698,14 +710,22 @@ def enrich(complexes: list[dict], prev: dict, cache, today: dt.date) -> dict:
             c["lat"], c["lon"] = mh["lat"], mh["lon"]
         elif not in_ufa(c.get("lat"), c.get("lon")):
             c["lat"] = c["lon"] = None
-        if mh and mh.get("address"):
+        if c["id"] in ADDRESS_KNOWN:
+            c["address"] = ADDRESS_KNOWN[c["id"]]
+        elif mh and mh.get("address"):
             c["address"] = mh["address"]
+        elif any(h.get("address") for h in c.get("houses", [])):
+            c["address"] = next(h["address"] for h in c["houses"] if h.get("address"))
         elif in_ufa(c.get("lat"), c.get("lon")):
             try:
                 c["address"] = street_address(c["lat"], c["lon"], cache) or c.get("address")
             except Exception as e:  # noqa: BLE001
                 print(f"  ! адрес {c['name']}: {e}", file=sys.stderr)
-        c["photo"] = (mh or {}).get("photo") or next((h["photo"] for h in c.get("houses", []) if h.get("photo")), None)
+        if c.get("address") and not re.search(r"\d", c["address"]):
+            c["address"] = None  # «Ленинский» — не адрес: без номера приложение такой ЖК не показывает
+        photos = [h.get("photo") for h in ([mh] if mh else []) + c.get("houses", [])]
+        good = [p for p in photos if p and not any(b in p for b in BAD_PHOTOS)]
+        c["photo"] = good[0] if good else c.get("illustration")
         ac_check(c, cache)
         stats["with_address"] += bool(c.get("address") and re.search(r"\d", c["address"]))
         stats["with_photo"] += bool(c.get("photo"))

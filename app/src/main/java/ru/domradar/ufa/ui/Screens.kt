@@ -17,9 +17,10 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.material.icons.filled.Apartment
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -168,7 +169,7 @@ private fun ListScreen(
         Column(Modifier.padding(padding).fillMaxSize()) {
             // Шапка
             Row(
-                Modifier.fillMaxWidth().padding(start = 20.dp, end = 8.dp, top = 12.dp),
+                Modifier.fillMaxWidth().padding(start = Gap, end = 4.dp, top = 12.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 Column(Modifier.weight(1f)) {
@@ -209,12 +210,13 @@ private fun ListScreen(
                     unfocusedContainerColor = MaterialTheme.colorScheme.surfaceVariant,
                     focusedContainerColor = MaterialTheme.colorScheme.surfaceVariant,
                 ),
-                modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 12.dp),
+                modifier = Modifier.fillMaxWidth().padding(horizontal = Gap, vertical = 12.dp),
             )
 
             // Категории (с количеством)
-            FlowRow(
-                modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp),
+            // Категории — в один ряд (если экран узкий, ряд прокручивается).
+            Row(
+                modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(horizontal = Gap),
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
             ) {
                 state.filters.forEach { f ->
@@ -246,8 +248,8 @@ private fun ListScreen(
                 val built = state.items.filterNot { it.isSoon() }
                 val sections = state.filter == Filter.ALL && soon.isNotEmpty() && built.isNotEmpty()
                 LazyColumn(
-                    contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 24.dp),
-                    verticalArrangement = Arrangement.spacedBy(10.dp),
+                    contentPadding = PaddingValues(start = Gap, end = Gap, top = 14.dp, bottom = 24.dp),
+                    verticalArrangement = Arrangement.spacedBy(12.dp),
                     modifier = Modifier.fillMaxSize(),
                 ) {
                     if (!state.loaded) {
@@ -271,7 +273,7 @@ private fun SectionTitle(text: String) {
         text,
         style = MaterialTheme.typography.titleSmall,
         color = MaterialTheme.colorScheme.onSurfaceVariant,
-        modifier = Modifier.padding(top = 6.dp, start = 4.dp),
+        modifier = Modifier.padding(top = 4.dp, start = 2.dp),
     )
 }
 
@@ -300,8 +302,8 @@ fun ComplexCard(c: Complex, onClick: () -> Unit) {
         border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
         modifier = Modifier.fillMaxWidth(),
     ) {
-        c.photo?.let { Photo(it, Modifier.fillMaxWidth().height(150.dp)) }
-        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        Photo(c.photo, Modifier.fillMaxWidth().height(160.dp))
+        Column(Modifier.padding(Gap), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
                     c.name,
@@ -345,16 +347,24 @@ private fun AddressLine(address: String?, modifier: Modifier = Modifier) {
     }
 }
 
-/** Фото ЖК; пока грузится — спокойный фон. */
+/** Фото ЖК. Пока грузится или если фото нет — спокойная заглушка с силуэтом дома, чтобы карточки были одинаковые. */
 @Composable
-private fun Photo(url: String, modifier: Modifier) {
-    AsyncImage(
-        model = url,
-        contentDescription = null,
-        contentScale = ContentScale.Crop,
-        modifier = modifier.background(MaterialTheme.colorScheme.surfaceVariant),
-    )
+private fun Photo(url: String?, modifier: Modifier) {
+    Box(modifier.background(MaterialTheme.colorScheme.primaryContainer), contentAlignment = Alignment.Center) {
+        Icon(
+            Icons.Default.Apartment,
+            null,
+            Modifier.size(48.dp),
+            tint = MaterialTheme.colorScheme.primary.copy(alpha = 0.35f),
+        )
+        if (url != null) {
+            AsyncImage(model = url, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.matchParentSize())
+        }
+    }
 }
+
+/** Единый отступ от краёв экрана и внутри карточек. */
+private val Gap = 16.dp
 
 private enum class Tone { Soon, Built, Warn }
 
@@ -449,10 +459,10 @@ private fun DetailScreen(c: Complex, onBack: () -> Unit) {
         },
     ) { padding ->
         Column(
-            Modifier.padding(padding).fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp),
-            verticalArrangement = Arrangement.spacedBy(14.dp),
+            Modifier.padding(padding).fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = Gap),
+            verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
-            c.photo?.let { Photo(it, Modifier.fillMaxWidth().height(220.dp).clip(RoundedCornerShape(22.dp))) }
+            Photo(c.photo, Modifier.fillMaxWidth().height(230.dp).clip(RoundedCornerShape(22.dp)))
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Text(c.name, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
                 AddressLine(

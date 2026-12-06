@@ -1,7 +1,7 @@
 {
  "schemaVersion": 5,
  "updatedAt": "2026-12-07",
- "generatedAt": "2026-12-06T19:09:37+00:00",
+ "generatedAt": "2026-12-06T20:00:53+00:00",
  "complexes": [
   {
    "id": "unikum",
@@ -30,6 +30,7 @@
    "lon": 55.9653,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/61987",
+   "illustration": "https://ufa-jk.ru/img/zhk/unikum-960.webp?v=1251e18a",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -95,6 +96,7 @@
    "lon": 55.9653,
    "officialSite": "https://gkaci.ru/projects/8m",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/64453",
+   "illustration": "https://ufa-jk.ru/img/zhk/8-marta-960.webp?v=ec002e56",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -244,6 +246,7 @@
    "lon": 56.0252,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/61938",
+   "illustration": "https://ufa-jk.ru/img/zhk/8-nebo-960.webp?v=a8d9a759",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -345,6 +348,7 @@
    "lon": 55.9926,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/art-plaza-960.webp?v=319065f7",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -383,6 +387,7 @@
    "lon": 55.9487,
    "officialSite": "https://centralparkufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/39981",
+   "illustration": "https://ufa-jk.ru/img/zhk/central-park-960.webp?v=cef87381",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -434,6 +439,7 @@
    "lon": 55.9829,
    "officialSite": "https://семейный-жк.рф",
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/semejnyj-960.webp?v=3808a9ec",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -473,6 +479,7 @@
    "lon": 55.9877,
    "officialSite": "https://divo-residence.ru",
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/divo-960.webp?v=461de243",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -542,6 +549,7 @@
    "lon": 55.9978,
    "officialSite": "https://element-um.ru",
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/elementum-960.webp?v=78372160",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -666,6 +674,7 @@
    "lon": 56.0048,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/grand-family-960.webp?v=a77f5bb2",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -711,6 +720,7 @@
    "lon": 55.9705,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/grand-960.webp?v=b232910d",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -762,6 +772,7 @@
    "lon": 56.0234,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/green-park-960.webp?v=7e67dbab",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -798,6 +809,7 @@
    "lon": 55.9825,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/green-960.webp?v=a4dcad50",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -836,6 +848,7 @@
    "lon": 56.0115,
    "officialSite": "https://greenwich-ufa.ru",
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/greenwich-960.webp?v=8adf73c3",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -874,6 +887,7 @@
    "lon": 56.0569,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/56930",
+   "illustration": "https://ufa-jk.ru/img/zhk/ideya-960.webp?v=b65cffa6",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -910,6 +924,7 @@
    "lon": 55.9853,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/lifepark-960.webp?v=573c5334",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -972,6 +987,7 @@
    "lon": 56.098,
    "officialSite": "https://novaland.iskufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/73407",
+   "illustration": "https://ufa-jk.ru/img/zhk/novaland-960.webp?v=3e3ac01c",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -1277,6 +1293,7 @@
    "lon": 56.0265,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/tau-house-960.webp?v=4a7330f0",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -1351,6 +1368,7 @@
    "lon": 56.0126,
    "officialSite": "https://sadovoe-kolco.ru/projects/ufa/terlepark",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/51915",
+   "illustration": "https://ufa-jk.ru/img/zhk/terle-park-960.webp?v=9297589f",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -1428,6 +1446,7 @@
    "lon": 56.1408,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/aviator-960.webp?v=8dd4542b",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -1494,6 +1513,7 @@
    "lon": 55.9603,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/agidel-960.webp?v=c742fc82",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -1530,6 +1550,7 @@
    "lon": 56.1325,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/65964",
+   "illustration": "https://ufa-jk.ru/img/zhk/akvarel-960.webp?v=207d06ec",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -1710,6 +1731,7 @@
    "lon": 55.9358,
    "officialSite": "https://psk6.ru/objects/under-construction/aksakovskiy",
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/aksakovskij-960.webp?v=f47d819a",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -1782,6 +1804,7 @@
    "lon": 55.9849,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/alpijskij-park-960.webp?v=5f882136",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -1949,6 +1972,7 @@
    "lon": 55.9476,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/arbat-960.webp?v=03da1d39",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -1994,6 +2018,7 @@
    "lon": 55.9555,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/aristokrat-960.webp?v=13a4272f",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -2060,6 +2085,7 @@
    "lon": 56.0622,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/70729",
+   "illustration": "https://ufa-jk.ru/img/zhk/art-kvartal-960.webp?v=43639527",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -2110,6 +2136,7 @@
    "lon": 56.0653,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/62410",
+   "illustration": "https://ufa-jk.ru/img/zhk/atlantis-960.webp?v=187ad1a4",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -2184,6 +2211,7 @@
    "lon": 55.8601,
    "officialSite": "https://veter-ufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/55049",
+   "illustration": "https://ufa-jk.ru/img/zhk/veter-960.webp?v=d846757c",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -2261,6 +2289,7 @@
    "lon": 56.0261,
    "officialSite": "https://auricaufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/67968",
+   "illustration": "https://ufa-jk.ru/img/zhk/aurika-960.webp?v=78e9ebd2",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -2305,6 +2334,7 @@
    "lon": 56.0275,
    "officialSite": "https://aurum-ufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/53789",
+   "illustration": "https://ufa-jk.ru/img/zhk/aurum-960.webp?v=e07e1a5b",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -2349,6 +2379,7 @@
    "lon": 55.9867,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/belaya-reka-960.webp?v=069a1ccb",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -2421,6 +2452,7 @@
    "lon": 55.8104,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/belye-rosy-960.webp?v=bed740f5",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -2546,6 +2578,7 @@
    "lon": 56.0316,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/bio-park-960.webp?v=36a10609",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -2593,6 +2626,7 @@
    "lon": 56.0221,
    "officialSite": "https://talan.ru/ufa/apartment-complex/bionika-park",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/52697",
+   "illustration": "https://ufa-jk.ru/img/zhk/bionika-park-960.webp?v=a7ecbd90",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -2670,6 +2704,7 @@
    "lon": 56.0348,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/biosfera-960.webp?v=d5ed7698",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -2730,6 +2765,7 @@
    "lon": 56.0339,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/biosfera-vysota-960.webp?v=54a83ae7",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -2790,6 +2826,7 @@
    "lon": 56.0514,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/botanika-960.webp?v=30a1b36c",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -2862,6 +2899,7 @@
    "lon": 56.0097,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/botanicheskij-sad-960.webp?v=25c3c294",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -2913,6 +2951,7 @@
    "lon": 56.0394,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/bulvar-960.webp?v=ab17adc3",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -2949,6 +2988,7 @@
    "lon": 55.959,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/kvartale-533-960.webp?v=c2e2d4cd",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -2985,6 +3025,7 @@
    "lon": 56.0207,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/venskij-les-960.webp?v=d4acccea",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -3042,6 +3083,7 @@
    "lon": 56.0469,
    "officialSite": "https://vershina-ufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/61824",
+   "illustration": "https://ufa-jk.ru/img/zhk/vershina-960.webp?v=2db29531",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -3086,6 +3128,7 @@
    "lon": 56.131,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/vesennij-960.webp?v=a3b7ebb9",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -3122,6 +3165,7 @@
    "lon": 55.9588,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": null,
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -3160,6 +3204,7 @@
    "lon": 55.969,
    "officialSite": "https://vidineevsky.ru",
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/vidineevskij-960.webp?v=3b92881a",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -3196,6 +3241,7 @@
    "lon": 56.0411,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/vidnyj-960.webp?v=89655e1d",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -3280,6 +3326,7 @@
    "lon": 55.9143,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/vishnya-960.webp?v=0e880083",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -3400,6 +3447,7 @@
    "lon": 55.8863,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/59049",
+   "illustration": "https://ufa-jk.ru/img/zhk/volna-960.webp?v=952a4547",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -3471,6 +3519,7 @@
    "lon": 56.0328,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/voskresenskij-960.webp?v=ff41772f",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -3516,6 +3565,7 @@
    "lon": 55.9792,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/vremena-goda-960.webp?v=9cae903d",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -3600,6 +3650,7 @@
    "lon": 55.9757,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/vybor-pervyh-960.webp?v=0e7afadc",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -3645,6 +3696,7 @@
    "lon": 55.9756,
    "officialSite": "https://geos-ufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/68481",
+   "illustration": "https://ufa-jk.ru/img/zhk/geos-960.webp?v=33840546",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -3689,6 +3741,7 @@
    "lon": 56.0389,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/glumilino-960.webp?v=ce3b31c6",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -3725,6 +3778,7 @@
    "lon": 56.0334,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/glumilino-2-mkr-960.webp?v=0e33ab20",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -3770,6 +3824,7 @@
    "lon": 56.0708,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/gollandskij-dvorik-960.webp?v=78c7b407",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -3806,6 +3861,7 @@
    "lon": 55.8166,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/72549",
+   "illustration": "https://ufa-jk.ru/img/zhk/gorod-prirody-960.webp?v=1efd343c",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -3838,7 +3894,7 @@
      "lat": 54.7398,
      "lon": 55.807,
      "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-72548001.jpg",
-     "address": null
+     "address": "Ольховая улица, рядом с д. 7А"
     },
     {
      "house": "Дом 7.11",
@@ -3848,7 +3904,7 @@
      "lat": 54.7395,
      "lon": 55.8058,
      "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-72549001.jpg",
-     "address": null
+     "address": "Ольховая улица, рядом с д. 7А"
     },
     {
      "house": "Дом 11.1",
@@ -3908,7 +3964,7 @@
      "lat": 54.7396,
      "lon": 55.8019,
      "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-59849001.jpg",
-     "address": null
+     "address": "улица Ивана Спатара, рядом с д. 3"
     },
     {
      "house": "Дом 15",
@@ -4028,6 +4084,7 @@
    "lon": 55.9669,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/59963",
+   "illustration": "https://ufa-jk.ru/img/zhk/grand-avenyu-960.webp?v=61811ee3",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -4064,6 +4121,7 @@
    "lon": 55.9281,
    "officialSite": "https://aisrb.ru/grany",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/70945",
+   "illustration": "https://ufa-jk.ru/img/zhk/grani-960.webp?v=2429b6b2",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -4121,6 +4179,7 @@
    "lon": 55.9899,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/gurevskij-960.webp?v=6a7d3b3b",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -4157,6 +4216,7 @@
    "lon": 55.8289,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/dema-magistralnaya-960.webp?v=4da6fdbb",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -4193,6 +4253,7 @@
    "lon": 55.8051,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/dema-960.webp?v=3ed98bea",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -4229,6 +4290,7 @@
    "lon": 55.9917,
    "officialSite": "https://dinamica-ufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/71648",
+   "illustration": "https://ufa-jk.ru/img/zhk/dinamika-960.webp?v=b292580a",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -4415,6 +4477,7 @@
    "lon": 55.9693,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/dostoevskij-960.webp?v=6df23c82",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -4451,6 +4514,7 @@
    "lon": 55.9755,
    "officialSite": "https://dostoyanieufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/70276",
+   "illustration": "https://ufa-jk.ru/img/zhk/dostoyanie-960.webp?v=babeb31d",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -4495,6 +4559,7 @@
    "lon": 55.9929,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/73524",
+   "illustration": "https://ufa-jk.ru/img/zhk/dualist-960.webp?v=1e1addd0",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -4531,6 +4596,7 @@
    "lon": 55.9999,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/duvanskij-960.webp?v=c99c4d25",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -4609,6 +4675,7 @@
    "lon": 55.8434,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/72947",
+   "illustration": "https://ufa-jk.ru/img/zhk/zapadnyj-zaton-960.webp?v=6e2b2213",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -4645,6 +4712,7 @@
    "lon": 56.0464,
    "officialSite": "https://zarya-ufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/70308",
+   "illustration": "https://ufa-jk.ru/img/zhk/zarya-960.webp?v=d17692a2",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -4689,6 +4757,7 @@
    "lon": 55.8443,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/zaton-960.webp?v=a8ca0e89",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -4740,6 +4809,7 @@
    "lon": 55.853,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/zatonskie-zori-960.webp?v=98dcba5a",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -4806,6 +4876,7 @@
    "lon": 56.0128,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/zelenyj-bereg-960.webp?v=89ea98c4",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -4844,6 +4915,7 @@
    "lon": 56.0043,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/kondi-nova-960.webp?v=594a6e57",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -4920,6 +4992,7 @@
    "lon": 55.9569,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/zolotoj-bereg-960.webp?v=ea582d20",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -4983,6 +5056,7 @@
    "lon": 55.9822,
    "officialSite": "https://зорге-парк3.рф",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/72726",
+   "illustration": "https://ufa-jk.ru/img/zhk/zorge-park-3-960.webp?v=21eb4918",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -5049,6 +5123,7 @@
    "lon": 56.0149,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/63827",
+   "illustration": "https://ufa-jk.ru/img/zhk/zorge-premer-960.webp?v=2ba85591",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -5100,6 +5175,7 @@
    "lon": 56.031,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/idel-tauer-idel-tower-960.webp?v=4d7e69ae",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -5136,6 +5212,7 @@
    "lon": 56.0772,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/izumrudnyj-960.webp?v=b24da868",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -5208,6 +5285,7 @@
    "lon": 55.9345,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/imperial-960.webp?v=cf8991eb",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -5292,6 +5370,7 @@
    "lon": 55.9808,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/iremel-960.webp?v=eae2ab7d",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -5339,6 +5418,7 @@
    "lon": 55.9921,
    "officialSite": "https://iremel-tower.ru",
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/iremel-tauer-960.webp?v=58b60ebd",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -5384,6 +5464,7 @@
    "lon": 56.0296,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/iskra-960.webp?v=4b5c11a8",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -5420,6 +5501,7 @@
    "lon": 56.0071,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/iyun-960.webp?v=ddb1899a",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -5480,6 +5562,7 @@
    "lon": 55.9749,
    "officialSite": "https://xn--80apg1alg.xn--p1ai/novostrojki-ot-zastrojshchika/zhk-yondoz",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/66570",
+   "illustration": "https://ufa-jk.ru/img/zhk/jondoz-960.webp?v=ccd3e223",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -5595,6 +5678,7 @@
    "lon": 56.1293,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/jort-960.webp?v=5696cae7",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -5661,6 +5745,7 @@
    "lon": 56.1291,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/jort-zh-2-960.webp?v=6c29cecc",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -5697,6 +5782,7 @@
    "lon": 55.9337,
    "officialSite": "https://karetnaya51.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/56936",
+   "illustration": "https://ufa-jk.ru/img/zhk/karetnaya-51-960.webp?v=01e79840",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -5741,6 +5827,7 @@
    "lon": 56.1378,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/kvartal-mira-960.webp?v=c14b813e",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -5887,6 +5974,7 @@
    "lon": 55.845,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/kvartal-novatorov-novaya-dema-960.webp?v=78c8d978",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -5944,6 +6032,7 @@
    "lon": 55.8505,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/kvartal-romantikov-novaya-dema-960.webp?v=186fd962",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -6057,6 +6146,7 @@
    "lon": 56.0132,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/samocvety-960.webp?v=b43ae8e2",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -6143,6 +6233,7 @@
    "lon": 55.8447,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/kvartal-talantov-960.webp?v=90812958",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -6206,6 +6297,7 @@
    "lon": 55.8446,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/kvartal-chempionov-960.webp?v=b551c2eb",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -6267,6 +6359,7 @@
    "lon": 56.0292,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/kvartal-entuziastov-960.webp?v=7946b771",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -6353,6 +6446,7 @@
    "lon": 55.9351,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/63638",
+   "illustration": "https://ufa-jk.ru/img/zhk/progress-960.webp?v=58822547",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -6403,6 +6497,7 @@
    "lon": 56.0766,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/kolco-960.webp?v=9458dee9",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -6439,6 +6534,7 @@
    "lon": 56.0092,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/komsomolskij-960.webp?v=f52d46b5",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -6475,6 +6571,7 @@
    "lon": 56.0041,
    "officialSite": "https://talan.ru/ufa/apartment-complex/kondi-loft",
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/kondi-loft-960.webp?v=3d516aa0",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -6520,6 +6617,7 @@
    "lon": 55.9818,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/57379",
+   "illustration": "https://ufa-jk.ru/img/zhk/kosmos-960.webp?v=06c34551",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -6564,6 +6662,7 @@
    "lon": 55.9332,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/krasinskij-960.webp?v=a6d6bc6a",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -6623,6 +6722,7 @@
    "lon": 55.8686,
    "officialSite": "https://cvet-ufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/59615",
+   "illustration": "https://ufa-jk.ru/img/zhk/cvet-960.webp?v=f20719c9",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -6697,6 +6797,7 @@
    "lon": 55.9954,
    "officialSite": "https://lecristal.ru",
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/kristall-960.webp?v=5c99fc7e",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -6765,6 +6866,7 @@
    "lon": 56.0379,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/67652",
+   "illustration": "https://ufa-jk.ru/img/zhk/krylya-960.webp?v=c0beabdb",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -6809,6 +6911,7 @@
    "lon": 55.9833,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/kuznecovskij-960.webp?v=8ae0063a",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -6875,6 +6978,7 @@
    "lon": 55.9808,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/kuznecovskij-zaton-960.webp?v=d769113d",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -7121,6 +7225,7 @@
    "lon": 55.9419,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/65924",
+   "illustration": "https://ufa-jk.ru/img/zhk/kultura-960.webp?v=4f6dc595",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -7165,6 +7270,7 @@
    "lon": 55.9695,
    "officialSite": "https://safronovski.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/69719",
+   "illustration": "https://ufa-jk.ru/img/zhk/kupecheskij-960.webp?v=c2570db3",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -7209,6 +7315,7 @@
    "lon": 56.1077,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/lazurnyj-960.webp?v=51de8591",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -7245,6 +7352,7 @@
    "lon": 55.9826,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/lajt-960.webp?v=61ecc0b4",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -7290,6 +7398,7 @@
    "lon": 55.837,
    "officialSite": "https://lifedema.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/63739",
+   "illustration": "https://ufa-jk.ru/img/zhk/lajf-dema-960.webp?v=5bbfb6d7",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -7334,6 +7443,7 @@
    "lon": 55.9847,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/lajfpark-2-0-960.webp?v=4e76663b",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -7394,6 +7504,7 @@
    "lon": 55.9618,
    "officialSite": "https://xn----dtbhaoadlecxbs0bfr4m.xn--p1ai",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/65202",
+   "illustration": "https://ufa-jk.ru/img/zhk/leninskie-vysotki-960.webp?v=045e2178",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -7441,6 +7552,7 @@
    "lon": 56.0225,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/54678",
+   "illustration": "https://ufa-jk.ru/img/zhk/lesnaya-simfoniya-960.webp?v=846342bc",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -7508,6 +7620,7 @@
    "lon": 56.0269,
    "officialSite": "https://xn----itbabaae0bgolc2ag9o.xn--p1ai",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/69448",
+   "illustration": "https://ufa-jk.ru/img/zhk/lesnoe-ozherele-960.webp?v=9e2fac48",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -7552,6 +7665,7 @@
    "lon": 56.0262,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/lesotehnikuma-960.webp?v=98535532",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -7588,6 +7702,7 @@
    "lon": 55.9311,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/liliya-960.webp?v=e950329e",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -7678,6 +7793,7 @@
    "lon": 56.0179,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/limonarij-960.webp?v=2fb8ba01",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -7714,6 +7830,7 @@
    "lon": 55.9822,
    "officialSite": "https://luna-ufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/66660",
+   "illustration": "https://ufa-jk.ru/img/zhk/luna-960.webp?v=fbfa0a45",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -7750,6 +7867,7 @@
    "lon": 56.0234,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/71388",
+   "illustration": "https://ufa-jk.ru/img/zhk/maksimus-960.webp?v=78bea3fd",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -7794,6 +7912,7 @@
    "lon": 55.8909,
    "officialSite": "https://gk-matur.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/73305",
+   "illustration": "https://ufa-jk.ru/img/zhk/matur-960.webp?v=2ed650f1",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -7866,6 +7985,7 @@
    "lon": 56.0476,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/mayak-960.webp?v=6606027a",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -7926,6 +8046,7 @@
    "lon": 56.074,
    "officialSite": "https://mayakovski.iskufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/69772",
+   "illustration": "https://ufa-jk.ru/img/zhk/mayakovskij-960.webp?v=80bb4e06",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -7972,6 +8093,7 @@
    "lon": 56.1181,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/73026",
+   "illustration": "https://ufa-jk.ru/img/zhk/megapolis-960.webp?v=e812652f",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -8016,6 +8138,7 @@
    "lon": 55.9862,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/mendeleev-siti-960.webp?v=ec76ba38",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -8052,6 +8175,7 @@
    "lon": 55.9995,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/mendeleevskij-960.webp?v=2c4da16a",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -8130,6 +8254,7 @@
    "lon": 55.9899,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/59786",
+   "illustration": "https://ufa-jk.ru/img/zhk/meridian-960.webp?v=fd5251f1",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -8246,6 +8371,7 @@
    "lon": 55.8452,
    "officialSite": "https://мечтателей.рф",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/55385",
+   "illustration": "https://ufa-jk.ru/img/zhk/mechtatelej-960.webp?v=c3532c09",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -8308,7 +8434,7 @@
    "developer": "Уфимское городское АИК",
    "district": "Ленинский р-н",
    "microdistrict": null,
-   "address": "Ленинский",
+   "address": null,
    "status": "BUILT",
    "completion": "2025-Q4",
    "housesTotal": 1,
@@ -8370,6 +8496,7 @@
    "lon": 55.9243,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/69457",
+   "illustration": "https://ufa-jk.ru/img/zhk/ministr-960.webp?v=693e4094",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -8378,7 +8505,7 @@
    ],
    "chats": [],
    "verified": false,
-   "photo": null,
+   "photo": "https://ufa-jk.ru/img/zhk/ministr-960.webp?v=693e4094",
    "ac": "UNKNOWN"
   },
   {
@@ -8408,6 +8535,7 @@
    "lon": 55.99,
    "officialSite": "https://xn----8sbwpvth.xn--p1ai",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/71353",
+   "illustration": "https://ufa-jk.ru/img/zhk/mir-960.webp?v=e5e0e1aa",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -8452,6 +8580,7 @@
    "lon": 55.9812,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/appart-otelem-avtoparkovkoj-960.webp?v=4f17409a",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -8488,6 +8617,7 @@
    "lon": 56.0314,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/zhilishchno-delovoj-smart-park-960.webp?v=415416b7",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -8548,6 +8678,7 @@
    "lon": 55.977,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/moskovskij-960.webp?v=de17b4e9",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -8584,6 +8715,7 @@
    "lon": 56.1146,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/kremlevskoj-960.webp?v=b153c75d",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -8629,6 +8761,7 @@
    "lon": 55.9664,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/na-parhomenko-960.webp?v=edc9adf3",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -8707,6 +8840,7 @@
    "lon": 55.9629,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/na-uspenskoj-960.webp?v=d39a6326",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -8760,6 +8894,7 @@
    "lon": 55.9792,
    "officialSite": "https://nekrasovskii-prostor.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/52684",
+   "illustration": "https://ufa-jk.ru/img/zhk/nekrasovskij-960.webp?v=530f16d4",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -8828,7 +8963,7 @@
     }
    ],
    "builtQuarter": "2026-Q1",
-   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-52684001.jpg",
+   "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-52682001.jpg",
    "ac": "NOT_FOUND",
    "acSource": "https://nekrasovskii-prostor.ru"
   },
@@ -8859,6 +8994,7 @@
    "lon": 55.9817,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/69466",
+   "illustration": "https://ufa-jk.ru/img/zhk/neositi-960.webp?v=4dd177fb",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -8895,6 +9031,7 @@
    "lon": 55.9362,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/nesterovskij-960.webp?v=63c5860b",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -9001,6 +9138,7 @@
    "lon": 55.9299,
    "officialSite": "https://nikolskaya-collection.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/64032",
+   "illustration": "https://ufa-jk.ru/img/zhk/nikolskaya-960.webp?v=a6647522",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -9037,6 +9175,7 @@
    "lon": 56.0281,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/69998",
+   "illustration": "https://ufa-jk.ru/img/zhk/novator-960.webp?v=1962c611",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -9151,6 +9290,7 @@
    "lon": 55.846,
    "officialSite": "https://новаядема.рф",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/59930",
+   "illustration": "https://ufa-jk.ru/img/zhk/novaya-dema-960.webp?v=0a5ea7f9",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -9236,6 +9376,7 @@
    "lon": 56.1717,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/novaya-maksimovka-960.webp?v=05ac180f",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -9272,6 +9413,7 @@
    "lon": 55.976,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/71558",
+   "illustration": "https://ufa-jk.ru/img/zhk/novaya-ufa-960.webp?v=851d2bdd",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -9316,6 +9458,7 @@
    "lon": 56.14,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/69527",
+   "illustration": "https://ufa-jk.ru/img/zhk/novella-960.webp?v=bc2997c8",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -9360,6 +9503,7 @@
    "lon": 56.1209,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/novoselov-960.webp?v=51809d5a",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -9420,6 +9564,7 @@
    "lon": 55.9334,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/58732",
+   "illustration": "https://ufa-jk.ru/img/zhk/novyj-imperial-960.webp?v=d6f2202c",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -9464,6 +9609,7 @@
    "lon": 56.1222,
    "officialSite": "https://szvisota1.ru",
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/novyj-inors-960.webp?v=e2aec1c8",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -9537,6 +9683,7 @@
    "lon": 55.9994,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/novyj-familnyj-960.webp?v=1fa75dec",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -9590,6 +9737,7 @@
    "lon": 55.9518,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/nyu-bridzh-960.webp?v=b4144908",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -9641,6 +9789,7 @@
    "lon": 55.9849,
    "officialSite": "https://жкньюлайф.com",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/64295",
+   "illustration": "https://ufa-jk.ru/img/zhk/nyu-lajf-960.webp?v=513d090e",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -9683,7 +9832,7 @@
    "developer": "КПД-ДЕВЕЛОПМЕНТ",
    "district": "Калининский р-н",
    "microdistrict": "Черниковка",
-   "address": "улица Орджоникидзе, 4",
+   "address": "улица Орджоникидзе, 34",
    "housingClass": "комфорт",
    "floors": "до 21 этажей",
    "status": "PARTLY_BUILT",
@@ -9703,6 +9852,7 @@
    "lon": 56.1147,
    "officialSite": "https://жк-нью-йорт.рф",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/68376",
+   "illustration": "https://ufa-jk.ru/img/zhk/nyu-jort-960.webp?v=3f8b74ab",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -9775,6 +9925,7 @@
    "lon": 56.1084,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/71513",
+   "illustration": "https://ufa-jk.ru/img/zhk/omega-960.webp?v=3bce3e19",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -9819,6 +9970,7 @@
    "lon": 55.9826,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/orion-960.webp?v=f20e7106",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -9881,6 +10033,7 @@
    "lon": 55.9547,
    "officialSite": "https://8villa.ru",
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/8-marta-villadzh-960.webp?v=f57c38f2",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -10087,6 +10240,7 @@
    "lon": 55.7979,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/pt-balanovskaya-sloboda-960.webp?v=4e1243a9",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -10123,6 +10277,7 @@
    "lon": 56.031,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/panorama-960.webp?v=2b6c35ea",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -10159,6 +10314,7 @@
    "lon": 55.936362,
    "officialSite": "https://parusa.iskufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/73103",
+   "illustration": "https://ufa-jk.ru/img/zhk/parusa-960.webp?v=8b1052b5",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -10186,7 +10342,7 @@
      "lat": 54.7618,
      "lon": 55.9318,
      "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-72381001.jpg",
-     "address": null
+     "address": "проспект Дружбы Народов, рядом с д. 31"
     },
     {
      "house": "Литер 5 квартал 6",
@@ -10365,7 +10521,7 @@
      "lat": 54.7648,
      "lon": 55.9354,
      "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-58590001.jpg",
-     "address": null
+     "address": "проспект Дружбы Народов, рядом с д. 29"
     },
     {
      "house": "Литер 1 квартал 7",
@@ -10430,6 +10586,7 @@
    "lon": 56.0624,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/pervomajskij-960.webp?v=7ea61f14",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -10481,6 +10638,7 @@
    "lon": 56.1058,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/pervomajskij-chernikovskaya-960.webp?v=2a8533f8",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -10519,6 +10677,7 @@
    "lon": 55.99,
    "officialSite": "https://xn----ctbbjv5aackekm6i.xn--p1ai",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/72285",
+   "illustration": "https://ufa-jk.ru/img/zhk/pervyj-ostrov-960.webp?v=3aa718da",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -10584,6 +10743,7 @@
    "lon": 55.9652,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/petropavlovskij-960.webp?v=ebc5653f",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -10629,6 +10789,7 @@
    "lon": 56.031,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/planeta-960.webp?v=9cbd1cdf",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -10665,6 +10826,7 @@
    "lon": 55.9928,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/platinum-960.webp?v=4b87c25f",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -10722,6 +10884,7 @@
    "lon": 56.1369,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/polese-960.webp?v=caec7443",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -10775,6 +10938,7 @@
    "lon": 56.0196,
    "officialSite": "https://theprimeufa.ru",
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/prajm-960.webp?v=e1366752",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -10834,6 +10998,7 @@
    "lon": 55.96,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/69458",
+   "illustration": "https://ufa-jk.ru/img/zhk/premer-960.webp?v=3a33f9ae",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -10842,7 +11007,7 @@
    ],
    "chats": [],
    "verified": false,
-   "photo": null,
+   "photo": "https://ufa-jk.ru/img/zhk/premer-960.webp?v=3a33f9ae",
    "ac": "UNKNOWN"
   },
   {
@@ -10874,6 +11039,7 @@
    "lon": 55.8243,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/73064",
+   "illustration": "https://ufa-jk.ru/img/zhk/dom-960.webp?v=a2bdefe5",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -10910,6 +11076,7 @@
    "lon": 55.979,
    "officialSite": "https://piermont.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/64221",
+   "illustration": "https://ufa-jk.ru/img/zhk/permont-960.webp?v=ddbbe78b",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -10954,6 +11121,7 @@
    "lon": 55.8981,
    "officialSite": "https://river-ufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/63234",
+   "illustration": "https://ufa-jk.ru/img/zhk/reka-960.webp?v=38f4f08b",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -10990,6 +11158,7 @@
    "lon": 56.0471,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/respublika-960.webp?v=16d66404",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -11041,6 +11210,7 @@
    "lon": 55.9662,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/riversajd-960.webp?v=0c01597b",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -11079,6 +11249,7 @@
    "lon": 56.0492,
    "officialSite": "https://tretiitrest.ru/projects/rodina-park",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/63610",
+   "illustration": "https://ufa-jk.ru/img/zhk/rodina-park-960.webp?v=d3658861",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -11160,6 +11331,7 @@
    "lon": 55.9267,
    "officialSite": "https://the-sky.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/58368",
+   "illustration": "https://ufa-jk.ru/img/zhk/skaj-960.webp?v=181db5bd",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -11196,6 +11368,7 @@
    "lon": 55.9937,
    "officialSite": "https://gkufa.ru/complexes/sapfir",
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/sapfir-960.webp?v=b29a521e",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -11263,6 +11436,7 @@
    "lon": 55.9265,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/sverdlovskij-960.webp?v=6ade15fd",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -11299,6 +11473,7 @@
    "lon": 55.9937,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/svetlyj-960.webp?v=7255302b",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -11358,6 +11533,7 @@
    "lon": 55.9829,
    "officialSite": "https://жксвобода.рф",
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/svoboda-960.webp?v=013c5a03",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -11437,6 +11613,7 @@
    "lon": 56.112,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/severnaya-zvezda-960.webp?v=24c425e4",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -11488,6 +11665,7 @@
    "lon": 56.0972,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/71434",
+   "illustration": "https://ufa-jk.ru/img/zhk/severnyj-park-960.webp?v=149a4165",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -11532,6 +11710,7 @@
    "lon": 55.851,
    "officialSite": "https://семейный-жк.рф",
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/semejnyj-zaton-960.webp?v=c4f11997",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -11605,6 +11784,7 @@
    "lon": 55.833,
    "officialSite": "https://7starsufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/56068",
+   "illustration": "https://ufa-jk.ru/img/zhk/7-zvezd-960.webp?v=4f5dbb86",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -11677,6 +11857,7 @@
    "lon": 56.0036,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/semya-960.webp?v=8061bd2a",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -11722,6 +11903,7 @@
    "lon": 56.0111,
    "officialSite": "https://serdce-ufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/68824",
+   "illustration": "https://ufa-jk.ru/img/zhk/serdce-ufy-960.webp?v=51663e6f",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -11772,6 +11954,7 @@
    "lon": 55.846,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/serebryanyj-ruchej-960.webp?v=caf89de9",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -11808,6 +11991,7 @@
    "lon": 55.9964,
    "officialSite": "https://serp-molot.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/58211",
+   "illustration": "https://ufa-jk.ru/img/zhk/serp-molot-960.webp?v=69173108",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -11852,6 +12036,7 @@
    "lon": 55.9688,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/simvol-960.webp?v=085e737b",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -11918,6 +12103,7 @@
    "lon": 55.967,
    "officialSite": "https://siriusufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/59751",
+   "illustration": "https://ufa-jk.ru/img/zhk/sirius-960.webp?v=e9fa3d11",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -11962,6 +12148,7 @@
    "lon": 55.9945,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/smart-plaza-960.webp?v=76415d2b",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -12031,6 +12218,7 @@
    "lon": 55.9871,
    "officialSite": "https://tretiitrest.ru/projects/edison",
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/edison-960.webp?v=78808eee",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -12118,6 +12306,7 @@
    "lon": null,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/70149",
+   "illustration": "https://ufa-jk.ru/img/zhk/sovetnik-960.webp?v=ce2e210a",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -12126,7 +12315,7 @@
    ],
    "chats": [],
    "verified": false,
-   "photo": null,
+   "photo": "https://ufa-jk.ru/img/zhk/sovetnik-960.webp?v=ce2e210a",
    "ac": "UNKNOWN"
   },
   {
@@ -12156,6 +12345,7 @@
    "lon": 55.9695,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/sochinskij-960.webp?v=1a5332c8",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -12192,6 +12382,7 @@
    "lon": 55.8684,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/soyuznyj-960.webp?v=ecf02cb8",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -12228,6 +12419,7 @@
    "lon": 55.9767,
    "officialSite": "https://старая-уфа.рф",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/69632",
+   "illustration": "https://ufa-jk.ru/img/zhk/staraya-ufa-960.webp?v=030f6338",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -12272,6 +12464,7 @@
    "lon": 55.9281,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/staryj-centr-960.webp?v=e54b7c88",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -12356,6 +12549,7 @@
    "lon": 56.0151,
    "officialSite": "https://psk6.ru/objects/under-construction/Status",
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/status-960.webp?v=d5628136",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -12401,6 +12595,7 @@
    "lon": 56.1269,
    "officialSite": "https://стрижи-жк.рф",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/72720",
+   "illustration": "https://ufa-jk.ru/img/zhk/strizhi-960.webp?v=94783844",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -12445,6 +12640,7 @@
    "lon": 55.8312,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/schastlivyj-960.webp?v=361f525b",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -12505,6 +12701,7 @@
    "lon": 54.241,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/talisman-960.webp?v=4e8ee978",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -12541,6 +12738,7 @@
    "lon": 55.8363,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/teplyj-960.webp?v=78e5f84a",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -12577,6 +12775,7 @@
    "lon": 56.0099,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/tihaya-roshcha-960.webp?v=3c9d4a2c",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -12637,6 +12836,7 @@
    "lon": 55.9309,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/trilogiya-960.webp?v=89073260",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -12673,6 +12873,7 @@
    "lon": 55.9935,
    "officialSite": "https://ультражк.рф",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/68339",
+   "illustration": "https://ufa-jk.ru/img/zhk/ultra-960.webp?v=37107694",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -12717,6 +12918,7 @@
    "lon": 55.992,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/umnyj-960.webp?v=4d9c6cf8",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -12807,6 +13009,7 @@
    "lon": 55.9646,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": null,
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -12867,6 +13070,7 @@
    "lon": 55.8542,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/69545",
+   "illustration": "https://ufa-jk.ru/img/zhk/urban-marten-960.webp?v=2fd01f4d",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -12932,6 +13136,7 @@
    "lon": 55.999,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/67423",
+   "illustration": "https://ufa-jk.ru/img/zhk/urban-tau-960.webp?v=400fe47c",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -12991,6 +13196,7 @@
    "lon": 55.9475,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/69134",
+   "illustration": "https://ufa-jk.ru/img/zhk/urban-yar-960.webp?v=2533a815",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -13035,6 +13241,7 @@
    "lon": 55.992,
    "officialSite": "https://urbanicaufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/70437",
+   "illustration": "https://ufa-jk.ru/img/zhk/urbanika-960.webp?v=a4b8d5fd",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -13141,6 +13348,7 @@
    "lon": 56.0365,
    "officialSite": "https://sadovoe-kolco.ru/projects/ufa/urmancity",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/55058",
+   "illustration": "https://ufa-jk.ru/img/zhk/urman-siti-960.webp?v=052af127",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -13223,6 +13431,7 @@
    "lon": 55.9587,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/ufimskij-kreml-960.webp?v=2ab4868d",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -13335,6 +13544,7 @@
    "lon": 56.0379,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/ufimskij-krym-960.webp?v=243128de",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -13371,6 +13581,7 @@
    "lon": 55.8207,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/uyutnyj-960.webp?v=0deccb85",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -13416,6 +13627,7 @@
    "lon": 56.1318,
    "officialSite": "https://ferin-ufa.ru",
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/ferin-960.webp?v=d71d72d0",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -13452,6 +13664,7 @@
    "lon": 56.0515,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/70985",
+   "illustration": "https://ufa-jk.ru/img/zhk/familiya-960.webp?v=a9991d78",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -13488,6 +13701,7 @@
    "lon": 55.9994,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/familnyj-960.webp?v=1fa8a82a",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -13524,6 +13738,7 @@
    "lon": 56.132,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/ferina-15-1-960.webp?v=6ba024a3",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -13569,6 +13784,7 @@
    "lon": 55.9907,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/festival-960.webp?v=7f6d3e37",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -13605,6 +13821,7 @@
    "lon": 55.9943,
    "officialSite": "https://formula-ufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/62097",
+   "illustration": "https://ufa-jk.ru/img/zhk/formula-960.webp?v=f0297144",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -13621,7 +13838,7 @@
    "developer": "Стратег",
    "district": "Октябрьский р-н",
    "microdistrict": "Глумилино",
-   "address": null,
+   "address": "Зеленогорская улица, рядом с д. 3",
    "housingClass": "бизнес",
    "floors": "до 26 этажей",
    "status": "PARTLY_BUILT",
@@ -13641,6 +13858,7 @@
    "lon": 56.0417,
    "officialSite": "https://gkstrateg.ru/project/zhk-holmogory",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/56112",
+   "illustration": "https://ufa-jk.ru/img/zhk/holmogory-960.webp?v=4e128687",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -13708,7 +13926,7 @@
      "lat": 54.7709,
      "lon": 56.0451,
      "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-56112001.jpg",
-     "address": null
+     "address": "Зеленогорская улица, рядом с д. 3"
     },
     {
      "house": "Литер 17",
@@ -13758,7 +13976,7 @@
      "lat": 54.7709,
      "lon": 56.0426,
      "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-52363001.jpg",
-     "address": null
+     "address": "Южная улица, рядом с д. 19"
     },
     {
      "house": "Литер 12",
@@ -13768,7 +13986,7 @@
      "lat": 54.7708,
      "lon": 56.0425,
      "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-52362001.jpg",
-     "address": null
+     "address": "Южная улица, рядом с д. 19"
     }
    ],
    "builtQuarter": "2026-Q2",
@@ -13803,6 +14021,7 @@
    "lon": 55.9129,
    "officialSite": "https://gkaci.ru/projects/cb",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/65788",
+   "illustration": "https://ufa-jk.ru/img/zhk/cvety-bashkirii-960.webp?v=8b6f1e65",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -13986,6 +14205,7 @@
    "lon": 55.9856,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/chajka-960.webp?v=58b60206",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -14052,6 +14272,7 @@
    "lon": 55.9969,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/cheremushki-960.webp?v=9cf179d0",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -14103,6 +14324,7 @@
    "lon": 56.1123,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/chernika-960.webp?v=3df5480f",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -14199,6 +14421,7 @@
    "lon": 56.1297,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/chernikovskie-vysotki-960.webp?v=0957eb39",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -14265,6 +14488,7 @@
    "lon": 55.9748,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/chistoe-nebo-960.webp?v=12c983c5",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -14310,6 +14534,7 @@
    "lon": 56.0002,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/shervud-960.webp?v=56ec01c6",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -14376,6 +14601,7 @@
    "lon": 55.9939,
    "officialSite": "https://ego-ufa.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/62838",
+   "illustration": "https://ufa-jk.ru/img/zhk/ego-960.webp?v=eece4fac",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -14438,7 +14664,7 @@
      "lat": 54.6967,
      "lon": 55.8648,
      "photo": "https://cdn.1kvartal.ru/ufa/novostrojki-62911001.jpg",
-     "address": null
+     "address": "Архитектора Калимуллина, рядом с д. 4"
     },
     {
      "house": "Корпус 30",
@@ -14658,6 +14884,7 @@
    "lon": 55.957,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/eko-park-sosny-960.webp?v=7f39e50a",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -14810,6 +15037,7 @@
    "lon": 55.8565,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/62913",
+   "illustration": "https://ufa-jk.ru/img/zhk/yarkij-960.webp?v=5b3901e0",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -14945,6 +15173,7 @@
    "lon": 55.8262,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/elegiya-960.webp?v=598357fe",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -15011,6 +15240,7 @@
    "lon": 55.9791,
    "officialSite": "https://ufa-elbrus.ru",
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/59333",
+   "illustration": "https://ufa-jk.ru/img/zhk/elbrus-960.webp?v=4d6da8f2",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -15077,6 +15307,7 @@
    "lon": 56.0334,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/ermitazh-gorsovet-960.webp?v=c4c64385",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -15128,6 +15359,7 @@
    "lon": 55.962,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/ermitazh-lenina-960.webp?v=c3408086",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -15172,6 +15404,7 @@
    "lon": 55.9237,
    "officialSite": null,
    "domrfUrl": "https://наш.дом.рф/сервисы/каталог-новостроек/объект/73773",
+   "illustration": "https://ufa-jk.ru/img/zhk/yuzhnye-vorota-960.webp?v=4a8ae241",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -15222,6 +15455,7 @@
    "lon": 55.9897,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/yuzhnyj-960.webp?v=c680c6f1",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -15267,6 +15501,7 @@
    "lon": 55.9754,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/yulaj-960.webp?v=05b1f43e",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -15339,6 +15574,7 @@
    "lon": 55.9793,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/yuryuzan-960.webp?v=2d009ec3",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
@@ -15375,6 +15611,7 @@
    "lon": 55.8562,
    "officialSite": null,
    "domrfUrl": null,
+   "illustration": "https://ufa-jk.ru/img/zhk/yarkij-9a-960.webp?v=7358ff5d",
    "sources": [
     {
      "title": "ufa-jk.ru (данные ЕИСЖС)",
